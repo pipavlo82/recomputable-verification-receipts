@@ -1,0 +1,69 @@
+{
+  "identical_top_level_ast_counts": [
+    0,
+    0,
+    0
+  ],
+  "method": "Static import graph and function bodies. AST equality preserves names and literals.",
+  "sha256_and_imports": [
+    {
+      "imports": [
+        "hashlib",
+        "json",
+        "sys"
+      ],
+      "label": "prior_lexer",
+      "sha256": "95ecf6a83ebe9aa867565701f85b976f942da87ed6ed67bde4e141a62c590e4f"
+    },
+    {
+      "imports": [
+        "base64",
+        "hashlib",
+        "json",
+        "jsonschema",
+        "os",
+        "rvr_cold",
+        "sys"
+      ],
+      "label": "reader1",
+      "sha256": "04112890f5f22be9196fc9e01cd972d3d61c534ee65f1386f052ba43b5e70477"
+    },
+    {
+      "imports": [
+        "contextlib",
+        "hashlib",
+        "importlib.util",
+        "io",
+        "json",
+        "os",
+        "sys"
+      ],
+      "label": "reader2_driver",
+      "sha256": "4598302867464c981b2fca4f7b0ee85470d91676491ad54f872a79bea449b395"
+    },
+    {
+      "imports": [
+        "base64",
+        "hashlib",
+        "json",
+        "os",
+        "re",
+        "sys"
+      ],
+      "label": "reader2",
+      "sha256": "4d16d4c8dd25de1745c3299f703e6e398da02e43a18af03fa7f61828cec32676"
+    },
+    {
+      "imports": [
+        "base64",
+        "hashlib",
+        "json",
+        "os",
+        "re",
+        "sys"
+      ],
+      "label": "reader3",
+      "sha256": "a16e3b00d261e93b51d6f3d4989e96bfb4f7a869d739ee30680df396c9ec3077"
+    }
+  ]
+}

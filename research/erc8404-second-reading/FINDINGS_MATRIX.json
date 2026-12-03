@@ -1,0 +1,110 @@
+{
+  "authority": {
+    "erc_commit": "9952d15e9791afe661e6e6d2510009d00e14035f",
+    "erc_sha256": "2a3937f28fe36ec3962183608ae7af85e03fbaeb9e011d35603a4d67780b075d",
+    "pr11": "b46c9b8d08f65fb8884074a793ac4f7ae59f9fa3",
+    "pr15": "5dbdb0fd0798a508eb473543d812afa8d9a23a5d"
+  },
+  "findings": [
+    {
+      "authority": "ERC Dependency resolution, lines 327\u2013337. The supplied bootstrap bytes are authoritative for matching the profile declaration. The text does not identify how the verifier selects those bytes. Packet READ-ME question 1 carries a proposed pin alongside the pinned bytes.",
+      "boundary": "A publisher-controlled archive and its internal manifest establish consistency. The selected generic schema policy needs its own provenance.",
+      "controls": [
+        "bootstrap-pin-conflict",
+        "bootstrap-bytes-wrong",
+        "bootstrap-missing",
+        "bad-bootstrap-and-result"
+      ],
+      "evidence": "Readers 2 and 3 distinguish declaration conflict from file mismatch. Reader 1 rejects the new identity under its fixed selection. All prioritize mismatched supplied dependency bytes over a wrong original result digest.",
+      "finding": "Independent source for the generic bootstrap schema identity",
+      "id": "F1",
+      "minimal_witness": "Change the profile declaration and reidentify the synthetic profile, or preserve the declaration and change only supplied bytes.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "authority": "ERC Identity rules and steps 4, 9 and 10, lines 121\u2013139 and 346\u2013361. Validation of stored result identity is already required. Step 4's examples omit an explicit wrong-digest disposition. Lab step 4 has an exact reason.",
+      "boundary": "Clarify the stage and gate. The laboratory reason string has local scope.",
+      "controls": [
+        "result-digest-only",
+        "result-digest-and-payload-missing",
+        "bad-bootstrap-and-result"
+      ],
+      "evidence": "All readers gate on the digest alone and report unavailability first on combined controls. Both native Python PR snapshots gate early in the combined cases. PR15 records historical DIVERGED in the typed RC2 Rust helper.",
+      "finding": "Original canonical-result digest mismatch disposition",
+      "id": "F2",
+      "minimal_witness": "Keep A's canonical result and projections, change receipt resultDigest. Then also omit committed PRESENT bytes.",
+      "verdict": "PARTIAL"
+    },
+    {
+      "authority": "ERC Recomputation procedure, lines 348\u2013352, starts with a supplied package. Step 3 explicitly handles dependencies and PRESENT payloads. The lab schema assigns PROFILE_UNAVAILABLE to COMPLETED / CANNOT_RECOMPUTE.",
+      "boundary": "Missing profile bytes, malformed supplied bytes, and missing implementation support are separate conditions.",
+      "controls": [
+        "profile-missing",
+        "profile-and-payload-missing"
+      ],
+      "evidence": "All readers report PROFILE_UNAVAILABLE. The native helper throws KeyError. The PR11 dispatcher on a known selected route emits HOLD / CANNOT_RECOMPUTE / PROFILE_NOT_SUPPLIED.",
+      "finding": "Unavailable profile classification",
+      "id": "F3",
+      "minimal_witness": "Omit the profile from an otherwise valid receipt bundle. Combine with missing payload bytes.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "authority": "ERC steps 1\u20132, lines 350\u2013351, put generic schema shape first. The delivered lab readers defer it until after identity checks. Profile-specific constraints are a separate check.",
+      "controls": [
+        "schema-only-invalid",
+        "schema-and-digest-invalid",
+        "digest-only-invalid",
+        "schema-invalid-and-dependency-missing"
+      ],
+      "evidence": "All three pick PROFILE_DIGEST_MISMATCH when both are invalid. With schema-invalid plus absent dependency, Reader 1 stops at its fixed identity, Reader 2 reports DEPENDENCY_UNAVAILABLE, and Reader 3 reports PROFILE_CONTRACT_INVALID.",
+      "finding": "Generic manifest schema validation versus profile digest order",
+      "id": "F4",
+      "minimal_witness": "Add an unexpected profile property with and without rebinding its digest. Add a missing dependency to the independently selected schema-invalid identity.",
+      "verdict": "CONFIRMED"
+    },
+    {
+      "authority": "ERC Canonical byte contract and dependency resolution, lines 85\u201391 and 327\u2013337, scope number exclusion to canonical identity JSON. Dependency identity binds exact file bytes.",
+      "boundary": "An explanatory cross-reference can remove a practical misreading.",
+      "controls": [
+        "baseline",
+        "identity-number",
+        "wrong-schema-bytes-other-dialect"
+      ],
+      "evidence": "All readers admit the healthy schema and reject the numeric identity input. Applying the identity rule to schema files breaks healthy evaluation.",
+      "finding": "JSON Schema numbers versus identity-bearing numbers",
+      "id": "F5",
+      "minimal_witness": "Use the supplied schema's minLength/minItems and a separate instance with numeric profileId.",
+      "verdict": "NOT_CONFIRMED"
+    },
+    {
+      "authority": "ERC Verification Profile and step 6. Lab REPORT-CONTRACT.md steps 1, 2 and 6, and report.schema.json.",
+      "boundary": "The lab names the main cases. The unresolved scope includes caller disagreement and late capability mapping.",
+      "controls": [
+        "other-profile",
+        "other-dialect",
+        "wrong-schema-bytes-other-dialect",
+        "caller-selection-differs"
+      ],
+      "evidence": "Readers 2 and 3 distinguish installed support and dialect. Reader 1's fixed pin gates earlier. Reader 2 gates on caller/receipt disagreement while Reader 3 reports unsupported profile.",
+      "finding": "Unsupported profile versus unsupported dialect",
+      "id": "F6",
+      "minimal_witness": "Compare a caller-selected unknown profile with a recognized profile whose authenticated role schema declares an unsupported dialect. Include changed bytes without repinning.",
+      "verdict": "PARTIAL"
+    },
+    {
+      "authority": "ERC Independent status axes, Evidence set and Canonical result, lines 44\u201365, 163\u2013184 and 338\u2013344. The profile specifies the exact result. The lab text does not print the bytes.",
+      "boundary": "observedDigest null and the verification reason are specific to SHA256_EQUALS in this lab profile.",
+      "controls": [
+        "unavailable-changed",
+        "unavailable-identical",
+        "unavailable-with-payload"
+      ],
+      "evidence": "All readers match the exact DIVERGED and REPRODUCED reports, both with UNVERIFIABLE and result SHA-256 7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1. All gate on a contradictory payload.",
+      "finding": "Full canonical output for committed UNAVAILABLE",
+      "id": "F7",
+      "minimal_witness": "Switch an evidence descriptor to UNAVAILABLE, remove payload and compare both a verified and a reconstructed unavailable original. Add a contradictory payload.",
+      "verdict": "PARTIAL"
+    }
+  ],
+  "interpretation": "The control oracle is a separately authored proposed mapping where the ERC leaves report vocabulary unspecified. Matching it is finite evidence."
+}

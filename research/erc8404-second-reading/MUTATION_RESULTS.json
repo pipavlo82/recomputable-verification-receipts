@@ -1,0 +1,1380 @@
+{
+  "historical_initial": {
+    "accept-legacy-draft-07-dialect": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 0,
+            "ERROR": 0,
+            "MATCH": 21
+          },
+          "nonmatching": [],
+          "verdict": "SURVIVED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 0,
+            "ERROR": 0,
+            "MATCH": 21
+          },
+          "nonmatching": [],
+          "verdict": "SURVIVED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 0,
+            "ERROR": 0,
+            "MATCH": 21
+          },
+          "nonmatching": [],
+          "verdict": "SURVIVED"
+        }
+      },
+      "source_sha256": "01a0aebd48d30469fd2d8c65fdaba7b469ea6e55576690d48c3f97421e94813e"
+    },
+    "allow-contradictory-unavailable-payload": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "unavailable-with-payload",
+              "report": {
+                "diagnostics": {
+                  "outcome": "UNVERIFIABLE",
+                  "reasonCode": "rvr.v0.required_evidence_unavailable",
+                  "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "unavailable-with-payload",
+              "report": {
+                "diagnostics": {
+                  "outcome": "UNVERIFIABLE",
+                  "reasonCode": "rvr.v0.required_evidence_unavailable",
+                  "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "unavailable-with-payload",
+              "report": {
+                "diagnostics": {
+                  "outcome": "UNVERIFIABLE",
+                  "reasonCode": "rvr.v0.required_evidence_unavailable",
+                  "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "7e79df45619be9336848b4c6093327b332f62f48484007512714bfb20ab46f81"
+    },
+    "apply-identity-number-rule-to-schema": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 8,
+            "ERROR": 0,
+            "MATCH": 13
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "baseline",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "other-dialect",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "result-digest-and-payload-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "result-digest-only",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-changed",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-identical",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-with-payload",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "wrong-schema-bytes-other-dialect",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 8,
+            "ERROR": 0,
+            "MATCH": 13
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "baseline",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "other-dialect",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "result-digest-and-payload-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "result-digest-only",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-changed",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-identical",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-with-payload",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "wrong-schema-bytes-other-dialect",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 8,
+            "ERROR": 0,
+            "MATCH": 13
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "baseline",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "other-dialect",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "result-digest-and-payload-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "result-digest-only",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-changed",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-identical",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-with-payload",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "wrong-schema-bytes-other-dialect",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "52742fd6ccec2ce5f4274ca2c4caf0e34cdd868d4d1351b2f74737eefed41e21"
+    },
+    "baseline": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 0,
+            "ERROR": 0,
+            "MATCH": 21
+          },
+          "nonmatching": [],
+          "verdict": "SURVIVED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 0,
+            "ERROR": 0,
+            "MATCH": 21
+          },
+          "nonmatching": [],
+          "verdict": "SURVIVED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 0,
+            "ERROR": 0,
+            "MATCH": 21
+          },
+          "nonmatching": [],
+          "verdict": "SURVIVED"
+        }
+      },
+      "source_sha256": "e0e52529aa30d39e5f44ac92b7c284c3a096df71abe3ae2ef40199c4cb247bb4"
+    },
+    "bootstrap-pin-conflict-as-dependency": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "bootstrap-pin-conflict",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "DEPENDENCY_DIGEST_MISMATCH",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "bootstrap-pin-conflict",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "DEPENDENCY_DIGEST_MISMATCH",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "bootstrap-pin-conflict",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "DEPENDENCY_DIGEST_MISMATCH",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "cf643c4e2dc518b2a0f1fc7113eb871b7c6f4aa739e4ef9a07f6a53bfc442098"
+    },
+    "collapse-dialect-to-profile": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "other-dialect",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "UNSUPPORTED_PROFILE",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "other-dialect",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "UNSUPPORTED_PROFILE",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "other-dialect",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "UNSUPPORTED_PROFILE",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "b793f702182f2555c10c841bf453ba3bcdfedeee9fb2d8046b18e9589ada2666"
+    },
+    "ignore-caller-profile-pin": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "caller-selection-differs",
+              "report": {
+                "diagnostics": {
+                  "outcome": "VERIFIED",
+                  "reasonCode": "rvr.v0.digest_match",
+                  "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "IDENTICAL",
+                "recomputationStatus": "REPRODUCED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "caller-selection-differs",
+              "report": {
+                "diagnostics": {
+                  "outcome": "VERIFIED",
+                  "reasonCode": "rvr.v0.digest_match",
+                  "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "IDENTICAL",
+                "recomputationStatus": "REPRODUCED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "caller-selection-differs",
+              "report": {
+                "diagnostics": {
+                  "outcome": "VERIFIED",
+                  "reasonCode": "rvr.v0.digest_match",
+                  "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "IDENTICAL",
+                "recomputationStatus": "REPRODUCED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "5718055fa704ccb7c6821de67d1d5af3afb95c65d149ebb6be3318a2db55793f"
+    },
+    "original-result-mismatch-as-divergence": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "result-digest-only",
+              "report": {
+                "diagnostics": {
+                  "outcome": "VERIFIED",
+                  "reasonCode": "rvr.v0.digest_match",
+                  "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "result-digest-only",
+              "report": {
+                "diagnostics": {
+                  "outcome": "VERIFIED",
+                  "reasonCode": "rvr.v0.digest_match",
+                  "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "result-digest-only",
+              "report": {
+                "diagnostics": {
+                  "outcome": "VERIFIED",
+                  "reasonCode": "rvr.v0.digest_match",
+                  "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "b29c3cb7f274bd21ca93d279239c38a84cc8429c4cc14af4f53e54286a45aa15"
+    },
+    "profile-absence-as-gate": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 2,
+            "ERROR": 0,
+            "MATCH": 19
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "profile-and-payload-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "profile-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 2,
+            "ERROR": 0,
+            "MATCH": 19
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "profile-and-payload-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "profile-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 2,
+            "ERROR": 0,
+            "MATCH": 19
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "profile-and-payload-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "profile-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "MALFORMED_INPUT",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "fb63f799199155b3600b52656de8ee73d775ee65f7d3a1ffbb87c0da0591493a"
+    },
+    "profile-digest-before-schema": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "schema-and-digest-invalid",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "PROFILE_DIGEST_MISMATCH",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "schema-and-digest-invalid",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "PROFILE_DIGEST_MISMATCH",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "schema-and-digest-invalid",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "PROFILE_DIGEST_MISMATCH",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "5a597de496520f6b99b3c64ba26e54d5608c47c8c84232dd6046fae14ae46789"
+    },
+    "result-before-payload": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "result-digest-and-payload-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "result-digest-and-payload-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 1,
+            "ERROR": 0,
+            "MATCH": 20
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "result-digest-and-payload-missing",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "GATE_REJECTED",
+                "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+                "recomputationStatus": null
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "1535e3d2853b709dcc7cc115e4f932d1c64d20fdaac63a71de432863128ef9db"
+    },
+    "unavailable-as-missing-bytes": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 2,
+            "ERROR": 0,
+            "MATCH": 19
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "unavailable-changed",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "PAYLOAD_UNAVAILABLE",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-identical",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "PAYLOAD_UNAVAILABLE",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 2,
+            "ERROR": 0,
+            "MATCH": 19
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "unavailable-changed",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "PAYLOAD_UNAVAILABLE",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-identical",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "PAYLOAD_UNAVAILABLE",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 2,
+            "ERROR": 0,
+            "MATCH": 19
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "unavailable-changed",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "PAYLOAD_UNAVAILABLE",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-identical",
+              "report": {
+                "diagnostics": null,
+                "evaluationPerformed": false,
+                "kind": "COMPLETED",
+                "reason": "PAYLOAD_UNAVAILABLE",
+                "recomputationStatus": "CANNOT_RECOMPUTE"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "da721b518094a963f566ddc202a2abbc5b61d5e4991ab6fc2b5dd7ed8796f5c7"
+    },
+    "unavailable-observed-zero": {
+      "modes": {
+        "normal": {
+          "counts": {
+            "DIFFERS": 2,
+            "ERROR": 0,
+            "MATCH": 19
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "unavailable-changed",
+              "report": {
+                "diagnostics": {
+                  "outcome": "REFUTED",
+                  "reasonCode": "rvr.v0.digest_mismatch",
+                  "resultDigest": "8f7b40153926e4c3127f7b5dc6c504482fcb5348c016f30d2b1d37e11befeb12"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-identical",
+              "report": {
+                "diagnostics": {
+                  "outcome": "REFUTED",
+                  "reasonCode": "rvr.v0.digest_mismatch",
+                  "resultDigest": "8f7b40153926e4c3127f7b5dc6c504482fcb5348c016f30d2b1d37e11befeb12"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "optimized": {
+          "counts": {
+            "DIFFERS": 2,
+            "ERROR": 0,
+            "MATCH": 19
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "unavailable-changed",
+              "report": {
+                "diagnostics": {
+                  "outcome": "REFUTED",
+                  "reasonCode": "rvr.v0.digest_mismatch",
+                  "resultDigest": "8f7b40153926e4c3127f7b5dc6c504482fcb5348c016f30d2b1d37e11befeb12"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-identical",
+              "report": {
+                "diagnostics": {
+                  "outcome": "REFUTED",
+                  "reasonCode": "rvr.v0.digest_mismatch",
+                  "resultDigest": "8f7b40153926e4c3127f7b5dc6c504482fcb5348c016f30d2b1d37e11befeb12"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        },
+        "repeat": {
+          "counts": {
+            "DIFFERS": 2,
+            "ERROR": 0,
+            "MATCH": 19
+          },
+          "nonmatching": [
+            {
+              "exit": 0,
+              "id": "unavailable-changed",
+              "report": {
+                "diagnostics": {
+                  "outcome": "REFUTED",
+                  "reasonCode": "rvr.v0.digest_mismatch",
+                  "resultDigest": "8f7b40153926e4c3127f7b5dc6c504482fcb5348c016f30d2b1d37e11befeb12"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            },
+            {
+              "exit": 0,
+              "id": "unavailable-identical",
+              "report": {
+                "diagnostics": {
+                  "outcome": "REFUTED",
+                  "reasonCode": "rvr.v0.digest_mismatch",
+                  "resultDigest": "8f7b40153926e4c3127f7b5dc6c504482fcb5348c016f30d2b1d37e11befeb12"
+                },
+                "evaluationPerformed": true,
+                "kind": "COMPLETED",
+                "reason": "DERIVATION_DIFFERS",
+                "recomputationStatus": "DIVERGED"
+              },
+              "status": "DIFFERS"
+            }
+          ],
+          "verdict": "KILLED"
+        }
+      },
+      "source_sha256": "0458b051498de1becf8159434d7381eab43d649059186c0547fc6a9e439480df"
+    }
+  },
+  "separate_draft07_followup": {
+    "modes": {
+      "normal": {
+        "accept-legacy-draft-07-dialect": {
+          "equal": false,
+          "exit": 0,
+          "result": {
+            "diagnostics": {
+              "outcome": "VERIFIED",
+              "reasonCode": "rvr.v0.digest_match",
+              "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+            },
+            "evaluationPerformed": true,
+            "kind": "COMPLETED",
+            "reason": "IDENTICAL",
+            "recomputationStatus": "REPRODUCED"
+          }
+        },
+        "baseline": {
+          "equal": true,
+          "exit": 0,
+          "result": {
+            "diagnostics": null,
+            "evaluationPerformed": false,
+            "kind": "COMPLETED",
+            "reason": "UNSUPPORTED_DIALECT",
+            "recomputationStatus": "CANNOT_RECOMPUTE"
+          }
+        }
+      },
+      "optimized": {
+        "accept-legacy-draft-07-dialect": {
+          "equal": false,
+          "exit": 0,
+          "result": {
+            "diagnostics": {
+              "outcome": "VERIFIED",
+              "reasonCode": "rvr.v0.digest_match",
+              "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+            },
+            "evaluationPerformed": true,
+            "kind": "COMPLETED",
+            "reason": "IDENTICAL",
+            "recomputationStatus": "REPRODUCED"
+          }
+        },
+        "baseline": {
+          "equal": true,
+          "exit": 0,
+          "result": {
+            "diagnostics": null,
+            "evaluationPerformed": false,
+            "kind": "COMPLETED",
+            "reason": "UNSUPPORTED_DIALECT",
+            "recomputationStatus": "CANNOT_RECOMPUTE"
+          }
+        }
+      },
+      "repeat": {
+        "accept-legacy-draft-07-dialect": {
+          "equal": false,
+          "exit": 0,
+          "result": {
+            "diagnostics": {
+              "outcome": "VERIFIED",
+              "reasonCode": "rvr.v0.digest_match",
+              "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+            },
+            "evaluationPerformed": true,
+            "kind": "COMPLETED",
+            "reason": "IDENTICAL",
+            "recomputationStatus": "REPRODUCED"
+          }
+        },
+        "baseline": {
+          "equal": true,
+          "exit": 0,
+          "result": {
+            "diagnostics": null,
+            "evaluationPerformed": false,
+            "kind": "COMPLETED",
+            "reason": "UNSUPPORTED_DIALECT",
+            "recomputationStatus": "CANNOT_RECOMPUTE"
+          }
+        }
+      }
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "UNSUPPORTED_DIALECT",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "UNSUPPORTED_DIALECT",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  }
+}
