@@ -1,0 +1,106 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "bun": "1.3.14",
+  "rust": "1.97.1",
+  "public_replay_comparisons": 56,
+  "status": "RECORDED_PUBLIC_OBSERVATIONS_REPRODUCED",
+  "mutations": [
+    {
+      "name": "healthy",
+      "mode": "normal",
+      "status": "PASS",
+      "passed": 16,
+      "total": 16,
+      "source_sha256": "15e34e657acd33040a38912dbad489ec8e0c6fe72896d03a1f744f3434c95ed0"
+    },
+    {
+      "name": "early_result_before_dependencies",
+      "mode": "normal",
+      "status": "KILLED",
+      "passed": 11,
+      "total": 16,
+      "source_sha256": "24f7b0ae53b6af64974da9b35cc3d0c97a4c10c30226845c041134db9126ba54"
+    },
+    {
+      "name": "early_result_before_payload",
+      "mode": "normal",
+      "status": "KILLED",
+      "passed": 13,
+      "total": 16,
+      "source_sha256": "006e2360cefb8466eb06433a2fd46217134e29ab3eacc460b6fa1413a99ff846"
+    },
+    {
+      "name": "availability_before_profile",
+      "mode": "normal",
+      "status": "KILLED",
+      "passed": 15,
+      "total": 16,
+      "source_sha256": "fe6f3ca4da0eee0821b6a438dcf93e9c3cb0aa22e9a4ee3131c558b48f8c1ffc"
+    },
+    {
+      "name": "healthy",
+      "mode": "repeat",
+      "status": "PASS",
+      "passed": 16,
+      "total": 16,
+      "source_sha256": "15e34e657acd33040a38912dbad489ec8e0c6fe72896d03a1f744f3434c95ed0"
+    },
+    {
+      "name": "early_result_before_dependencies",
+      "mode": "repeat",
+      "status": "KILLED",
+      "passed": 11,
+      "total": 16,
+      "source_sha256": "24f7b0ae53b6af64974da9b35cc3d0c97a4c10c30226845c041134db9126ba54"
+    },
+    {
+      "name": "early_result_before_payload",
+      "mode": "repeat",
+      "status": "KILLED",
+      "passed": 13,
+      "total": 16,
+      "source_sha256": "006e2360cefb8466eb06433a2fd46217134e29ab3eacc460b6fa1413a99ff846"
+    },
+    {
+      "name": "availability_before_profile",
+      "mode": "repeat",
+      "status": "KILLED",
+      "passed": 15,
+      "total": 16,
+      "source_sha256": "fe6f3ca4da0eee0821b6a438dcf93e9c3cb0aa22e9a4ee3131c558b48f8c1ffc"
+    },
+    {
+      "name": "healthy",
+      "mode": "optimized",
+      "status": "PASS",
+      "passed": 16,
+      "total": 16,
+      "source_sha256": "15e34e657acd33040a38912dbad489ec8e0c6fe72896d03a1f744f3434c95ed0"
+    },
+    {
+      "name": "early_result_before_dependencies",
+      "mode": "optimized",
+      "status": "KILLED",
+      "passed": 11,
+      "total": 16,
+      "source_sha256": "24f7b0ae53b6af64974da9b35cc3d0c97a4c10c30226845c041134db9126ba54"
+    },
+    {
+      "name": "early_result_before_payload",
+      "mode": "optimized",
+      "status": "KILLED",
+      "passed": 13,
+      "total": 16,
+      "source_sha256": "006e2360cefb8466eb06433a2fd46217134e29ab3eacc460b6fa1413a99ff846"
+    },
+    {
+      "name": "availability_before_profile",
+      "mode": "optimized",
+      "status": "KILLED",
+      "passed": 15,
+      "total": 16,
+      "source_sha256": "fe6f3ca4da0eee0821b6a438dcf93e9c3cb0aa22e9a4ee3131c558b48f8c1ffc"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "status": "PASS",
+  "private_original_hash_matches": 0,
+  "scope": "All public payloads and nested source archive members checked against withheld originals; curated own code and observations only. This is a content/provenance check, not a permission grant.",
+  "checked_payloads": 331
+}

@@ -1,0 +1,368 @@
+{
+  "profile": "invinoveritas-signed-verdict-v1",
+  "profileDigest": "2db93340724fb1f03d8954c6801b197cd5fd3b7a9fde32b19b6d9047444e2cae",
+  "gate": {
+    "gate": "RVR_INVINO_SIGNED_VERDICT_V1_PASS",
+    "profileId": "rvr-invinoveritas-signed-verdict-v1",
+    "proposition": "rvr.invinoveritas.v1.signed_verdict_artifact_bindings",
+    "verificationProfileDigest": "2db93340724fb1f03d8954c6801b197cd5fd3b7a9fde32b19b6d9047444e2cae",
+    "packageDigest": "a4c04bf2b8ec9347b7fdfa6f9865bc4612c66d6a890bc63abb1a4ee459b7ae88",
+    "packageMembers": 11,
+    "upstream": {
+      "repository": "babyblueviper1/invinoveritas",
+      "revision": "0e4f1f7b2d24924fc51c9d8c037448ffefaca4f1",
+      "path": "examples/rvr-verdict-worked-example/verdict_proof_v17.json",
+      "gitBlob": "2b30c729503f96f5545f8d8875e3d473d884a9eb",
+      "byteLength": "14210",
+      "sha256": "7f83f9bd8b2c6cba0631d642043510ace279fa76d97515eec336277c7829233b"
+    },
+    "cryptography": {
+      "eventIdentity": "NIP-01",
+      "signature": "BIP-340",
+      "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7"
+    },
+    "semanticFailures": {
+      "passed": 7,
+      "total": 7,
+      "results": {
+        "artifact-digest-mismatch": "rvr.invinoveritas.v1.artifact_digest_mismatch",
+        "policy-commitment-mismatch": "rvr.invinoveritas.v1.policy_commitment_mismatch",
+        "issuer-pubkey-mismatch": "rvr.invinoveritas.v1.issuer_pubkey_mismatch",
+        "event-id-mismatch": "rvr.invinoveritas.v1.event_id_mismatch",
+        "signature-invalid": "rvr.invinoveritas.v1.signature_invalid",
+        "decision-binding-mismatch": "rvr.invinoveritas.v1.event_decision_binding_mismatch",
+        "freshness-beacon-binding-mismatch": "rvr.invinoveritas.v1.freshness_beacon_binding_mismatch"
+      }
+    },
+    "cases": {
+      "REPRODUCED": {
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.invinoveritas.v1.signed_verdict_bindings_verified",
+        "canonicalResult": {
+          "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v1",
+          "proposition": "rvr.invinoveritas.v1.signed_verdict_artifact_bindings",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.invinoveritas.v1.signed_verdict_bindings_verified",
+          "evaluation": {
+            "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V1",
+            "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+            "freshnessSemantics": "COMMITMENT_REPRODUCED_CANONICALITY_NOT_ESTABLISHED",
+            "artifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "policyDigest": "4f09fa9bd2acc638aaed6c833a863c20763fe14a092d5604c2009146415e73aa",
+            "declaredPolicyDigest": "4f09fa9bd2acc638aaed6c833a863c20763fe14a092d5604c2009146415e73aa",
+            "decisionDigest": "fd54fc11f98353f8357716dbebd676e1e86f7f2fb14410fc70731f45523ebb10",
+            "declaredDecisionDigest": "fd54fc11f98353f8357716dbebd676e1e86f7f2fb14410fc70731f45523ebb10",
+            "freshnessBeaconDigest": "b7dfdbf3276e76fe989e5afd002967705478b80df4ebedb1725406d23f08ce5b",
+            "declaredFreshnessBeaconDigest": "b7dfdbf3276e76fe989e5afd002967705478b80df4ebedb1725406d23f08ce5b",
+            "eventDigest": "c573e7124eedff4d364ced76acfcb6e12402feeab8a37fc8b1380a6f08b6e220",
+            "declaredEventDigest": "c573e7124eedff4d364ced76acfcb6e12402feeab8a37fc8b1380a6f08b6e220",
+            "contentDigest": "127e577076b8214ad5715aaa4ade2bc642bbb724edfa8f92110c1922cec67e2b",
+            "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+            "producerVerdict": "reject",
+            "signatureCheck": "VALID"
+          }
+        }
+      },
+      "DIVERGED": {
+        "recomputationStatus": "DIVERGED",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "evaluationPerformed": true,
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.invinoveritas.v1.artifact_digest_mismatch",
+        "canonicalResult": {
+          "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v1",
+          "proposition": "rvr.invinoveritas.v1.signed_verdict_artifact_bindings",
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.invinoveritas.v1.artifact_digest_mismatch",
+          "evaluation": {
+            "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V1",
+            "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+            "freshnessSemantics": "COMMITMENT_REPRODUCED_CANONICALITY_NOT_ESTABLISHED",
+            "artifactDigest": "e6e85f6811b75835ee558e7365220aabaf5964aae8b39af68bf1251e618f0b91",
+            "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "policyDigest": "4f09fa9bd2acc638aaed6c833a863c20763fe14a092d5604c2009146415e73aa",
+            "declaredPolicyDigest": "4f09fa9bd2acc638aaed6c833a863c20763fe14a092d5604c2009146415e73aa",
+            "decisionDigest": "fd54fc11f98353f8357716dbebd676e1e86f7f2fb14410fc70731f45523ebb10",
+            "declaredDecisionDigest": "fd54fc11f98353f8357716dbebd676e1e86f7f2fb14410fc70731f45523ebb10",
+            "freshnessBeaconDigest": "b7dfdbf3276e76fe989e5afd002967705478b80df4ebedb1725406d23f08ce5b",
+            "declaredFreshnessBeaconDigest": "b7dfdbf3276e76fe989e5afd002967705478b80df4ebedb1725406d23f08ce5b",
+            "eventDigest": "c573e7124eedff4d364ced76acfcb6e12402feeab8a37fc8b1380a6f08b6e220",
+            "declaredEventDigest": "c573e7124eedff4d364ced76acfcb6e12402feeab8a37fc8b1380a6f08b6e220",
+            "contentDigest": "127e577076b8214ad5715aaa4ade2bc642bbb724edfa8f92110c1922cec67e2b",
+            "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+            "producerVerdict": "reject",
+            "signatureCheck": "VALID"
+          }
+        }
+      },
+      "UNVERIFIABLE_REPRODUCED": {
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "verificationOutcome": "UNVERIFIABLE",
+        "verificationReasonCode": "rvr.invinoveritas.v1.required_artifact_unavailable",
+        "canonicalResult": {
+          "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v1",
+          "proposition": "rvr.invinoveritas.v1.signed_verdict_artifact_bindings",
+          "outcome": "UNVERIFIABLE",
+          "reasonCode": "rvr.invinoveritas.v1.required_artifact_unavailable",
+          "evaluation": {
+            "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V1",
+            "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+            "freshnessSemantics": "COMMITMENT_REPRODUCED_CANONICALITY_NOT_ESTABLISHED",
+            "artifactDigest": null,
+            "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "policyDigest": null,
+            "declaredPolicyDigest": "4f09fa9bd2acc638aaed6c833a863c20763fe14a092d5604c2009146415e73aa",
+            "decisionDigest": null,
+            "declaredDecisionDigest": "fd54fc11f98353f8357716dbebd676e1e86f7f2fb14410fc70731f45523ebb10",
+            "freshnessBeaconDigest": null,
+            "declaredFreshnessBeaconDigest": "b7dfdbf3276e76fe989e5afd002967705478b80df4ebedb1725406d23f08ce5b",
+            "eventDigest": null,
+            "declaredEventDigest": "c573e7124eedff4d364ced76acfcb6e12402feeab8a37fc8b1380a6f08b6e220",
+            "contentDigest": null,
+            "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+            "producerVerdict": null,
+            "signatureCheck": "NOT_PERFORMED"
+          }
+        }
+      },
+      "CANNOT_RECOMPUTE": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+        "evaluationPerformed": false
+      },
+      "NORMATIVE_DEPENDENCY_CANNOT_RECOMPUTE": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+        "evaluationPerformed": false
+      },
+      "TAMPERED_PROFILE_CONSTRAINTS_PIN": {
+        "gateStatus": "REJECTED",
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "constraintsApplied": false
+      },
+      "PROJECTION_NEGATIVE_CONTROL": {
+        "gateStatus": "REJECTED",
+        "reasonCode": "rvr.gate.result_projection_mismatch"
+      },
+      "HIDDEN_STATE_NEGATIVE_CONTROL": {
+        "gateStatus": "REJECTED",
+        "reasonCode": "rvr.gate.evidence_closure_incomplete",
+        "evaluationPerformed": false
+      },
+      "JUDGMENT_BOUNDARY": {
+        "verificationOutcome": "VERIFIED",
+        "producerVerdict": "reject",
+        "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+        "producerVerdictEqualsRvrOutcome": false
+      },
+      "FRESHNESS_BOUNDARY": {
+        "verificationOutcome": "VERIFIED",
+        "freshnessSemantics": "COMMITMENT_REPRODUCED_CANONICALITY_NOT_ESTABLISHED",
+        "freshnessCommitmentMatches": true,
+        "bitcoinCanonicalityEstablished": false
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "positive",
+      "expected": "REPRODUCED",
+      "actual": "REPRODUCED",
+      "result": {
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.invinoveritas.v1.signed_verdict_bindings_verified",
+        "canonicalResult": {
+          "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v1",
+          "proposition": "rvr.invinoveritas.v1.signed_verdict_artifact_bindings",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.invinoveritas.v1.signed_verdict_bindings_verified",
+          "evaluation": {
+            "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V1",
+            "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+            "freshnessSemantics": "COMMITMENT_REPRODUCED_CANONICALITY_NOT_ESTABLISHED",
+            "artifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "policyDigest": "4f09fa9bd2acc638aaed6c833a863c20763fe14a092d5604c2009146415e73aa",
+            "declaredPolicyDigest": "4f09fa9bd2acc638aaed6c833a863c20763fe14a092d5604c2009146415e73aa",
+            "decisionDigest": "fd54fc11f98353f8357716dbebd676e1e86f7f2fb14410fc70731f45523ebb10",
+            "declaredDecisionDigest": "fd54fc11f98353f8357716dbebd676e1e86f7f2fb14410fc70731f45523ebb10",
+            "freshnessBeaconDigest": "b7dfdbf3276e76fe989e5afd002967705478b80df4ebedb1725406d23f08ce5b",
+            "declaredFreshnessBeaconDigest": "b7dfdbf3276e76fe989e5afd002967705478b80df4ebedb1725406d23f08ce5b",
+            "eventDigest": "c573e7124eedff4d364ced76acfcb6e12402feeab8a37fc8b1380a6f08b6e220",
+            "declaredEventDigest": "c573e7124eedff4d364ced76acfcb6e12402feeab8a37fc8b1380a6f08b6e220",
+            "contentDigest": "127e577076b8214ad5715aaa4ade2bc642bbb724edfa8f92110c1922cec67e2b",
+            "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+            "producerVerdict": "reject",
+            "signatureCheck": "VALID"
+          }
+        }
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "outcome-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "reason-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "result-digest-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "dependency-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "dependency-mismatch",
+      "actual": "NOT_APPLICABLE",
+      "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+    },
+    {
+      "id": "payload-mismatch",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "outcome+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "reason+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "result-digest+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+dependency-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+dependency-mismatch",
+      "actual": "NOT_APPLICABLE",
+      "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+    },
+    {
+      "id": "outcome+payload-mismatch",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "malformed+payload-missing",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.schema_invalid",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "profile+payload-missing",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    }
+  ]
+}

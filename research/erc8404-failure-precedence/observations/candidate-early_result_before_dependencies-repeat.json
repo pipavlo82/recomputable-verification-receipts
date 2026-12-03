@@ -1,0 +1,190 @@
+{
+  "rows": [
+    {
+      "id": "positive",
+      "expected": "REPRODUCED",
+      "actual": "REPRODUCED",
+      "result": {
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match",
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "outcome-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "reason-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "result-digest-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reasonCode": "research.present_payload_unresolved"
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "dependency-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reasonCode": "research.required_dependency_unresolved"
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "dependency-mismatch",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "evaluationPerformed": false,
+        "reasonCode": "research.required_dependency_identity_mismatch"
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "payload-mismatch",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "outcome+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "reason+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "result-digest+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+dependency-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+dependency-mismatch",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+payload-mismatch",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "malformed+payload-missing",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.schema_invalid",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "profile+payload-missing",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    }
+  ],
+  "passed": 11,
+  "total": 16,
+  "crashes": 0
+}
