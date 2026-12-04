@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "wsl",
+    "-d",
+    "Ubuntu",
+    "--cd",
+    "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\accf",
+    "--exec",
+    "bash",
+    "scripts/setup.sh"
+  ],
+  "cwd": "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\accf",
+  "exit": 0
+}

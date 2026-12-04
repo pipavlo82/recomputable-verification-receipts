@@ -1,0 +1,57 @@
+{
+  "alternate_state_same_original": {
+    "expected": "DIVERGED",
+    "observed": "DIVERGED",
+    "pass": true
+  },
+  "duplicate_descriptor": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "embedded_foreign_profile": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "member_order": {
+    "expected": "REPRODUCED",
+    "observed": "REPRODUCED",
+    "pass": true
+  },
+  "stored_complete": {
+    "expected": "REPRODUCED",
+    "observed": "REPRODUCED",
+    "pass": true
+  },
+  "stored_negative-open": {
+    "expected": "REPRODUCED",
+    "observed": "REPRODUCED",
+    "pass": true
+  },
+  "stored_snapshot": {
+    "expected": "REPRODUCED",
+    "observed": "REPRODUCED",
+    "pass": true
+  },
+  "tampered_byteLength": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "tampered_digest": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "tampered_id": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "unavailable_with_bytes": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  }
+}

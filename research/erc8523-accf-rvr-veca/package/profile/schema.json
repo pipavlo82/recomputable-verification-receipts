@@ -1,0 +1,275 @@
+{
+  "$defs": {
+    "claim": {
+      "additionalProperties": false,
+      "properties": {
+        "accfProfile": {
+          "pattern": "^0x[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "allocationSha256": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "authorizationRevision": {
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "type": "string"
+        },
+        "block": {
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "type": "string"
+        },
+        "captureDigest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "chain": {
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "type": "string"
+        },
+        "kind": {
+          "const": "accf.cell-complete.v0.1.4"
+        },
+        "policy": {
+          "pattern": "^0x[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "registries": {
+          "items": {
+            "pattern": "^0x[0-9a-f]{40}$",
+            "type": "string"
+          },
+          "maxItems": 3,
+          "minItems": 3,
+          "type": "array"
+        },
+        "runtimeHashes": {
+          "items": {
+            "pattern": "^0x[0-9a-f]{64}$",
+            "type": "string"
+          },
+          "maxItems": 3,
+          "minItems": 3,
+          "type": "array"
+        },
+        "timepoint": {
+          "pattern": "^(0|[1-9][0-9]*)$",
+          "type": "string"
+        },
+        "unit": {
+          "pattern": "^0x[0-9a-f]{64}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "policy",
+        "unit",
+        "accfProfile",
+        "chain",
+        "block",
+        "timepoint",
+        "authorizationRevision",
+        "registries",
+        "runtimeHashes",
+        "captureDigest",
+        "allocationSha256"
+      ],
+      "type": "object"
+    },
+    "decimalLength": {
+      "pattern": "^(0|[1-9][0-9]*)$",
+      "type": "string"
+    },
+    "digest": {
+      "pattern": "^[0-9a-f]{64}$",
+      "type": "string"
+    },
+    "evidenceSet": {
+      "additionalProperties": false,
+      "properties": {
+        "members": {
+          "items": {
+            "oneOf": [
+              {
+                "$ref": "#/$defs/presentEvidenceMember"
+              },
+              {
+                "$ref": "#/$defs/unavailableEvidenceMember"
+              }
+            ]
+          },
+          "minItems": 1,
+          "type": "array"
+        },
+        "schema": {
+          "const": "rvr.evidence-set.v0"
+        }
+      },
+      "required": [
+        "schema",
+        "members"
+      ],
+      "type": "object"
+    },
+    "identifier": {
+      "pattern": "^[a-z][a-z0-9._-]*$",
+      "type": "string"
+    },
+    "presentEvidenceMember": {
+      "additionalProperties": false,
+      "properties": {
+        "byteLength": {
+          "$ref": "#/$defs/decimalLength"
+        },
+        "digest": {
+          "$ref": "#/$defs/digest"
+        },
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "mediaType": {
+          "type": "string"
+        },
+        "status": {
+          "const": "PRESENT"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "mediaType",
+        "byteLength",
+        "digest"
+      ],
+      "type": "object"
+    },
+    "result": {
+      "additionalProperties": false,
+      "properties": {
+        "claimDigest": {
+          "pattern": "^[0-9a-f]{64}$",
+          "type": "string"
+        },
+        "outcome": {
+          "enum": [
+            "VERIFIED",
+            "REFUTED",
+            "UNVERIFIABLE"
+          ]
+        },
+        "reasonCode": {
+          "enum": [
+            "accf.v0.current_complete",
+            "accf.v0.applicable_negative",
+            "accf.v0.current_support_insufficient"
+          ]
+        },
+        "schema": {
+          "const": "accf.external.result.v0"
+        },
+        "view": {
+          "additionalProperties": false,
+          "properties": {
+            "axes": {
+              "items": {
+                "pattern": "^(0|[1-9][0-9]*)$",
+                "type": "string"
+              },
+              "maxItems": 3,
+              "minItems": 3,
+              "type": "array"
+            },
+            "baseline": {
+              "type": "boolean"
+            },
+            "cellComplete": {
+              "type": "boolean"
+            },
+            "consulted": {
+              "items": {
+                "items": {
+                  "type": "string"
+                },
+                "maxItems": 5,
+                "minItems": 5,
+                "type": "array"
+              },
+              "type": "array"
+            },
+            "flags": {
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "type": "string"
+            },
+            "open": {
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "type": "string"
+            },
+            "overall": {
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "type": "string"
+            },
+            "receiptHash": {
+              "pattern": "^0x[0-9a-f]{64}$",
+              "type": "string"
+            },
+            "state": {
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "type": "string"
+            },
+            "stateAccepted": {
+              "type": "boolean"
+            },
+            "timepoint": {
+              "pattern": "^(0|[1-9][0-9]*)$",
+              "type": "string"
+            }
+          },
+          "required": [
+            "overall",
+            "axes",
+            "cellComplete",
+            "baseline",
+            "stateAccepted",
+            "state",
+            "flags",
+            "timepoint",
+            "open",
+            "receiptHash",
+            "consulted"
+          ],
+          "type": "object"
+        }
+      },
+      "required": [
+        "schema",
+        "outcome",
+        "reasonCode",
+        "view",
+        "claimDigest"
+      ],
+      "type": "object"
+    },
+    "unavailableEvidenceMember": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/identifier"
+        },
+        "reasonCode": {
+          "const": "rvr.v0.evidence_unavailable"
+        },
+        "status": {
+          "const": "UNAVAILABLE"
+        }
+      },
+      "required": [
+        "id",
+        "status",
+        "reasonCode"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

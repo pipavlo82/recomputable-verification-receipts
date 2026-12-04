@@ -1,0 +1,1 @@
+{"answer":{"id":1,"jsonrpc":"2.0","result":"0x"},"host":"sepolia.rpc.thirdweb.com","http":200,"method":"eth_getCode","params":["0x0000000000000000000000000000000000000000",{"blockHash":"0x7722120612c41d75d633bdea522d82fc934df60d5968912d80ec93ddf3b6bf0b","requireCanonical":true}]}

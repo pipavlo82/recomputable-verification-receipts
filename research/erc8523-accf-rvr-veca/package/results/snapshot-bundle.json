@@ -1,0 +1,405 @@
+{
+  "canonicalResult": {
+    "claimDigest": "94eb196883dd95153f7b50b30dc7f359a10bd3c67a0b39fb1f2ce81d2d960852",
+    "outcome": "UNVERIFIABLE",
+    "reasonCode": "accf.v0.current_support_insufficient",
+    "schema": "accf.external.result.v0",
+    "view": {
+      "axes": [
+        "1",
+        "1",
+        "1"
+      ],
+      "baseline": true,
+      "cellComplete": false,
+      "consulted": [
+        [
+          "0",
+          "0",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "1",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "2",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "3",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "4",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "5",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "6",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "7",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "8",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "9",
+          "0x15b479e7a847a30bf9fd3ec8862b041db799818456423882d6e63707121cca2d",
+          "4096",
+          "1"
+        ],
+        [
+          "0",
+          "10",
+          "0xb2656f15d08c23ebc7325be4374f859a026010c736ecde647df4469325f44697",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "11",
+          "0xb2656f15d08c23ebc7325be4374f859a026010c736ecde647df4469325f44697",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "12",
+          "0xb2656f15d08c23ebc7325be4374f859a026010c736ecde647df4469325f44697",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "13",
+          "0xb2656f15d08c23ebc7325be4374f859a026010c736ecde647df4469325f44697",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "14",
+          "0xb2656f15d08c23ebc7325be4374f859a026010c736ecde647df4469325f44697",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "15",
+          "0xb2656f15d08c23ebc7325be4374f859a026010c736ecde647df4469325f44697",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "16",
+          "0xb2656f15d08c23ebc7325be4374f859a026010c736ecde647df4469325f44697",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "17",
+          "0xb2656f15d08c23ebc7325be4374f859a026010c736ecde647df4469325f44697",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "18",
+          "0xb2656f15d08c23ebc7325be4374f859a026010c736ecde647df4469325f44697",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "19",
+          "0xc3f1a57749952a33d6b1030f5a3345e147051edddeb05daafdcfe4bb2f03fae9",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "20",
+          "0xc3f1a57749952a33d6b1030f5a3345e147051edddeb05daafdcfe4bb2f03fae9",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "21",
+          "0xc3f1a57749952a33d6b1030f5a3345e147051edddeb05daafdcfe4bb2f03fae9",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "22",
+          "0xc3f1a57749952a33d6b1030f5a3345e147051edddeb05daafdcfe4bb2f03fae9",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "23",
+          "0xc3f1a57749952a33d6b1030f5a3345e147051edddeb05daafdcfe4bb2f03fae9",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "24",
+          "0xc3f1a57749952a33d6b1030f5a3345e147051edddeb05daafdcfe4bb2f03fae9",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "25",
+          "0xc3f1a57749952a33d6b1030f5a3345e147051edddeb05daafdcfe4bb2f03fae9",
+          "0",
+          "1"
+        ],
+        [
+          "0",
+          "26",
+          "0xc3f1a57749952a33d6b1030f5a3345e147051edddeb05daafdcfe4bb2f03fae9",
+          "0",
+          "1"
+        ]
+      ],
+      "flags": "4096",
+      "open": "0",
+      "overall": "1",
+      "receiptHash": "0xcc3d21932dc55a3cfae0807a353f87e01859d0537b8595bc23a486a5a862a6bb",
+      "state": "1",
+      "stateAccepted": true,
+      "timepoint": "1800000000"
+    }
+  },
+  "claim": {
+    "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+    "allocationSha256": "a5fa15396afe25f37fdd1f778e29611df9f404259b2cd1dce693f1a1c82ffc5e",
+    "authorizationRevision": "0",
+    "block": "1",
+    "captureDigest": "4436aff9706a3bb115f334cf6d1548575397af4c4d6d8a5609cf1e3705e7b439",
+    "chain": "31337",
+    "kind": "accf.cell-complete.v0.1.4",
+    "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+    "registries": [
+      "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+      "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+      "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+    ],
+    "runtimeHashes": [
+      "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+      "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+      "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+    ],
+    "timepoint": "1800000000",
+    "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+  },
+  "evidenceSet": {
+    "members": [
+      {
+        "byteLength": "121045",
+        "digest": "a5fa15396afe25f37fdd1f778e29611df9f404259b2cd1dce693f1a1c82ffc5e",
+        "id": "allocation",
+        "mediaType": "application/octet-stream",
+        "status": "PRESENT"
+      },
+      {
+        "byteLength": "288",
+        "digest": "769e2e10289d0e0bb4085b82a94f48712f920e1b703cd37114f1871499f410aa",
+        "id": "context",
+        "mediaType": "application/octet-stream",
+        "status": "PRESENT"
+      },
+      {
+        "byteLength": "544",
+        "digest": "c8f31fd386fe33cb67b4a7afa45c3919b376e6bcf1e9a0fb34f364a1b5e44f30",
+        "id": "policy",
+        "mediaType": "application/octet-stream",
+        "status": "PRESENT"
+      },
+      {
+        "byteLength": "24320",
+        "digest": "e6215c35ec07b7f8ff1d38b0f6e51e43005b3b458286ba32f60bc35fd1fcf940",
+        "id": "rows",
+        "mediaType": "application/octet-stream",
+        "status": "PRESENT"
+      },
+      {
+        "byteLength": "480",
+        "digest": "a5844d7b6fe09fa9523f0bd5f95da48e13fa62c49b3512b8b7b5bf364313cdde",
+        "id": "unit",
+        "mediaType": "application/octet-stream",
+        "status": "PRESENT"
+      }
+    ],
+    "schema": "rvr.evidence-set.v0"
+  },
+  "receipt": {
+    "claimDigest": "94eb196883dd95153f7b50b30dc7f359a10bd3c67a0b39fb1f2ce81d2d960852",
+    "evidenceSetDigest": "4436aff9706a3bb115f334cf6d1548575397af4c4d6d8a5609cf1e3705e7b439",
+    "outcome": "UNVERIFIABLE",
+    "reasonCode": "accf.v0.current_support_insufficient",
+    "resultDigest": "40d8feaca44ef3a63819ca4f30c369a0b6ad087c51517ecc51868a30152a0f37",
+    "verificationProfileDigest": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2"
+  },
+  "verificationProfile": {
+    "canonicalByteContract": {
+      "arrayOrder": "preserved-with-duplicates",
+      "domain": "null-boolean-unicode-scalar-string-array-object",
+      "encoding": "UTF-8",
+      "id": "rvr-canonical-json-v0",
+      "lineSeparators": "U+2028-and-U+2029-literal",
+      "numbers": "forbidden",
+      "objectKeyOrder": "unicode-scalar-value-ascending",
+      "solidus": "literal",
+      "stringEscaping": "rvr-json-string-escaping-v0",
+      "unicode": "scalar-values-only-no-normalization",
+      "whitespace": "none"
+    },
+    "canonicalResultContract": {
+      "outcomeProjection": "/outcome",
+      "reasonCodeProjection": "/reasonCode",
+      "schemaPath": "schema.json",
+      "schemaPointer": "#/$defs/result",
+      "schemaSha256": "b9c7a4e97d73e86bc0a5113d7d1b7ab2c200e6946b0faf76a42c6c84f562fe06"
+    },
+    "conformanceVectorSet": {
+      "digest": "6b99a8ecec625201a13bd240a9d8b123c7e944f7608f76c37a378b8c3727b624",
+      "digestRule": "sha256-utf8-sorted-path-tab-file-sha256-lf-rows",
+      "id": "external-accf-lab",
+      "members": [
+        {
+          "id": "lab-outcomes",
+          "path": "outcomes.json",
+          "requiredForRecomputation": false,
+          "sha256": "6a39e556e43dcf427699bea7119cd7ea12243fb58e5999ef16d5c52db95e0075"
+        }
+      ]
+    },
+    "dependencyResolution": {
+      "base": "SUPPLIED_PROFILE_PACKAGE_ROOT",
+      "locatorRole": "NORMATIVE_PACKAGE_RELATIVE_PATH",
+      "pathFormat": "relative-posix-no-empty-dot-dotdot-or-colon-segments",
+      "verificationOrder": "resolve-read-sha256-match-use"
+    },
+    "evidenceSetContract": {
+      "digestRule": "sha256-utf8-rvr-canonical-json-v0-normalized-member-order",
+      "schemaPath": "schema.json",
+      "schemaPointer": "#/$defs/evidenceSet",
+      "schemaSha256": "b9c7a4e97d73e86bc0a5113d7d1b7ab2c200e6946b0faf76a42c6c84f562fe06"
+    },
+    "externalContextPolicy": {
+      "ambientInputs": "FORBIDDEN",
+      "immutableCommitments": [
+        "claim.captureDigest",
+        "claim.policy",
+        "claim.unit",
+        "claim.accfProfile",
+        "claim.authorizationRevision",
+        "claim.chain",
+        "claim.block",
+        "claim.timepoint",
+        "claim.registries",
+        "claim.runtimeHashes",
+        "claim.allocationSha256"
+      ],
+      "mode": "COMMITTED_SNAPSHOTS_ONLY"
+    },
+    "profileId": "accf-cell-completeness-experimental-v0",
+    "profileSchemaContract": {
+      "constraints": {
+        "id": "profile-constraints",
+        "path": "constraints.schema.json",
+        "requiredForRecomputation": true,
+        "sha256": "957439142df35f4d5dda6d08e79785b4b9d483813148c5da5cce88852df0dbe6"
+      },
+      "manifest": {
+        "id": "manifest-schema",
+        "path": "generic.schema.json",
+        "requiredForRecomputation": true,
+        "sha256": "148afeb484d3866c1caae82e574182c1b748dd461dfaeb1d8095ecf4905690c1"
+      }
+    },
+    "reasonCodeNamespace": {
+      "gateRejections": [
+        "rvr.gate.schema_invalid",
+        "rvr.gate.identity_mismatch",
+        "rvr.gate.result_projection_mismatch",
+        "rvr.gate.evidence_closure_incomplete"
+      ],
+      "recomputation": [
+        "rvr.recompute.identical",
+        "rvr.recompute.canonical_result_diverged",
+        "rvr.recompute.normative_dependency_unavailable",
+        "rvr.recompute.normative_dependency_identity_mismatch",
+        "rvr.recompute.committed_evidence_unavailable"
+      ],
+      "verification": [
+        "accf.v0.current_complete",
+        "accf.v0.applicable_negative",
+        "accf.v0.current_support_insufficient"
+      ]
+    },
+    "resultHashRules": {
+      "algorithm": "SHA-256",
+      "encoding": "UTF-8-exactly-once",
+      "input": "rvr-canonical-json-v0(canonicalResult)",
+      "output": "lowercase-hex-no-prefix"
+    },
+    "schema": "rvr.verification-profile.v0",
+    "schemaContracts": [
+      {
+        "id": "external-accf-schema",
+        "path": "schema.json",
+        "requiredForRecomputation": true,
+        "sha256": "b9c7a4e97d73e86bc0a5113d7d1b7ab2c200e6946b0faf76a42c6c84f562fe06"
+      }
+    ],
+    "verificationSpecification": {
+      "id": "external-accf-spec",
+      "path": "SPEC.md",
+      "requiredForRecomputation": true,
+      "sha256": "67fc9f1b0b57387b5804a02e856d2d148668aafdcee396d2f019694431f3e51a"
+    }
+  }
+}

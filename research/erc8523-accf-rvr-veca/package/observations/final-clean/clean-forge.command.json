@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "wsl",
+    "-d",
+    "Ubuntu",
+    "--cd",
+    "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\fresh-final-allocations",
+    "--exec",
+    "/home/msi/.foundry/bin/forge",
+    "test",
+    "--fuzz-seed",
+    "0x8523"
+  ],
+  "cwd": "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\fresh-final-allocations",
+  "exit": 0
+}

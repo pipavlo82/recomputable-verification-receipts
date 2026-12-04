@@ -1,0 +1,32 @@
+{
+  "ok": true,
+  "archiveSHA256": "1244c32c27260fa2dce0483b00eaafa21eef760f7578af1c1dcc389c2fc9da91",
+  "size": 2573753,
+  "manifestFiles": 232,
+  "checks": [
+    {
+      "check": "extracted manifest",
+      "exit": 0,
+      "stdout": "files: 232 changed: [] missing/extra: []\r\n",
+      "stderr": ""
+    },
+    {
+      "check": "stored replay and mutations",
+      "exit": 0,
+      "stdout": "Successful: True checks: 38 failures: []\r\n",
+      "stderr": ""
+    },
+    {
+      "check": "restore EVM from extracted allocations",
+      "exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "check": "manifest after replay",
+      "exit": 0,
+      "stdout": "files: 232 changed: [] missing/extra: []\r\n",
+      "stderr": ""
+    }
+  ]
+}

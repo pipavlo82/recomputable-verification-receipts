@@ -1,0 +1,1307 @@
+[
+  {
+    "inputs": [
+      {
+        "components": [
+          {
+            "internalType": "bytes32",
+            "name": "subjectKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "scopeKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "specRegistry",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "specId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint32",
+            "name": "version",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "contentHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "paramsHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "string",
+            "name": "paramsLocator",
+            "type": "string"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "authorityRef",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint16",
+            "name": "enforcement",
+            "type": "uint16"
+          },
+          {
+            "internalType": "uint64",
+            "name": "validFrom",
+            "type": "uint64"
+          },
+          {
+            "internalType": "uint64",
+            "name": "validUntil",
+            "type": "uint64"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "parentBindingId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "salt",
+            "type": "bytes32"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "account",
+                "type": "address"
+              },
+              {
+                "internalType": "uint8",
+                "name": "rights",
+                "type": "uint8"
+              }
+            ],
+            "internalType": "struct ASFTypes.Intervener[]",
+            "name": "interveners",
+            "type": "tuple[]"
+          }
+        ],
+        "internalType": "struct ASFTypes.BindingInput",
+        "name": "input",
+        "type": "tuple"
+      }
+    ],
+    "name": "adopt",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "bindingOf",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "address",
+            "name": "adopter",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "subjectKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "scopeKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "specRegistry",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "specId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint32",
+            "name": "version",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "contentHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "paramsHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "string",
+            "name": "paramsLocator",
+            "type": "string"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "authorityRef",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint16",
+            "name": "enforcement",
+            "type": "uint16"
+          },
+          {
+            "internalType": "uint64",
+            "name": "validFrom",
+            "type": "uint64"
+          },
+          {
+            "internalType": "uint64",
+            "name": "validUntil",
+            "type": "uint64"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "parentBindingId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint8",
+            "name": "depth",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint64",
+            "name": "createdAt",
+            "type": "uint64"
+          },
+          {
+            "internalType": "uint64",
+            "name": "stateChangedAt",
+            "type": "uint64"
+          },
+          {
+            "internalType": "enum ASFTypes.BindingState",
+            "name": "state",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint8",
+            "name": "restrictions",
+            "type": "uint8"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "responseRef",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "suspendedBy",
+            "type": "address"
+          }
+        ],
+        "internalType": "struct ASFTypes.Binding",
+        "name": "",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "scopeKey",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      },
+      {
+        "internalType": "uint256",
+        "name": "offset",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "limit",
+        "type": "uint256"
+      }
+    ],
+    "name": "bindingsByScope",
+    "outputs": [
+      {
+        "internalType": "bytes32[]",
+        "name": "",
+        "type": "bytes32[]"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "subjectKey",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      },
+      {
+        "internalType": "uint256",
+        "name": "offset",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "limit",
+        "type": "uint256"
+      }
+    ],
+    "name": "bindingsBySubject",
+    "outputs": [
+      {
+        "internalType": "bytes32[]",
+        "name": "",
+        "type": "bytes32[]"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "components": [
+          {
+            "internalType": "enum ASFTypes.Combinator",
+            "name": "combinator",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint16",
+            "name": "k",
+            "type": "uint16"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "specRegistry",
+                "type": "address"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "specId",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "uint32[]",
+                "name": "versions",
+                "type": "uint32[]"
+              },
+              {
+                "internalType": "address",
+                "name": "adopter",
+                "type": "address"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "subjectKey",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "scopeKey",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "uint16",
+                "name": "enforcement",
+                "type": "uint16"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "address",
+                    "name": "account",
+                    "type": "address"
+                  },
+                  {
+                    "internalType": "uint8",
+                    "name": "rights",
+                    "type": "uint8"
+                  }
+                ],
+                "internalType": "struct ASFTypes.Intervener[]",
+                "name": "interveners",
+                "type": "tuple[]"
+              }
+            ],
+            "internalType": "struct ASFTypes.Clause[]",
+            "name": "clauses",
+            "type": "tuple[]"
+          }
+        ],
+        "internalType": "struct ASFTypes.RequirementSet",
+        "name": "",
+        "type": "tuple"
+      },
+      {
+        "internalType": "bytes32[]",
+        "name": "",
+        "type": "bytes32[]"
+      }
+    ],
+    "name": "check",
+    "outputs": [
+      {
+        "internalType": "enum ASFTypes.Verdict",
+        "name": "verdict",
+        "type": "uint8"
+      },
+      {
+        "internalType": "enum ASFTypes.Reason[]",
+        "name": "reasons",
+        "type": "uint8[]"
+      },
+      {
+        "internalType": "uint8[]",
+        "name": "restrictions",
+        "type": "uint8[]"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      },
+      {
+        "components": [
+          {
+            "internalType": "address",
+            "name": "specRegistry",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "specId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint32[]",
+            "name": "versions",
+            "type": "uint32[]"
+          },
+          {
+            "internalType": "address",
+            "name": "adopter",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "subjectKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "scopeKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint16",
+            "name": "enforcement",
+            "type": "uint16"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "account",
+                "type": "address"
+              },
+              {
+                "internalType": "uint8",
+                "name": "rights",
+                "type": "uint8"
+              }
+            ],
+            "internalType": "struct ASFTypes.Intervener[]",
+            "name": "interveners",
+            "type": "tuple[]"
+          }
+        ],
+        "internalType": "struct ASFTypes.Clause",
+        "name": "",
+        "type": "tuple"
+      }
+    ],
+    "name": "checkBinding",
+    "outputs": [
+      {
+        "internalType": "enum ASFTypes.Verdict",
+        "name": "verdict",
+        "type": "uint8"
+      },
+      {
+        "internalType": "enum ASFTypes.Reason",
+        "name": "reason",
+        "type": "uint8"
+      },
+      {
+        "internalType": "uint8",
+        "name": "restrictions",
+        "type": "uint8"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      },
+      {
+        "components": [
+          {
+            "internalType": "bytes32",
+            "name": "subjectKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "scopeKey",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "specRegistry",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "specId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint32",
+            "name": "version",
+            "type": "uint32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "contentHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "paramsHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "string",
+            "name": "paramsLocator",
+            "type": "string"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "authorityRef",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint16",
+            "name": "enforcement",
+            "type": "uint16"
+          },
+          {
+            "internalType": "uint64",
+            "name": "validFrom",
+            "type": "uint64"
+          },
+          {
+            "internalType": "uint64",
+            "name": "validUntil",
+            "type": "uint64"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "parentBindingId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "salt",
+            "type": "bytes32"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "account",
+                "type": "address"
+              },
+              {
+                "internalType": "uint8",
+                "name": "rights",
+                "type": "uint8"
+              }
+            ],
+            "internalType": "struct ASFTypes.Intervener[]",
+            "name": "interveners",
+            "type": "tuple[]"
+          }
+        ],
+        "internalType": "struct ASFTypes.BindingInput",
+        "name": "input",
+        "type": "tuple"
+      }
+    ],
+    "name": "computeBindingId",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "scopeKey",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      }
+    ],
+    "name": "countByScope",
+    "outputs": [
+      {
+        "internalType": "uint256",
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "subjectKey",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      }
+    ],
+    "name": "countBySubject",
+    "outputs": [
+      {
+        "internalType": "uint256",
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "intervenersOf",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "address",
+            "name": "account",
+            "type": "address"
+          },
+          {
+            "internalType": "uint8",
+            "name": "rights",
+            "type": "uint8"
+          }
+        ],
+        "internalType": "struct ASFTypes.Intervener[]",
+        "name": "",
+        "type": "tuple[]"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "subjectKey",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "specRegistry",
+        "type": "address"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "specId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "intervener",
+        "type": "address"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "reasonRef",
+        "type": "bytes32"
+      }
+    ],
+    "name": "liftStop",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "components": [
+          {
+            "internalType": "enum ASFTypes.Combinator",
+            "name": "combinator",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint16",
+            "name": "k",
+            "type": "uint16"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "specRegistry",
+                "type": "address"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "specId",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "uint32[]",
+                "name": "versions",
+                "type": "uint32[]"
+              },
+              {
+                "internalType": "address",
+                "name": "adopter",
+                "type": "address"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "subjectKey",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "scopeKey",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "uint16",
+                "name": "enforcement",
+                "type": "uint16"
+              },
+              {
+                "components": [
+                  {
+                    "internalType": "address",
+                    "name": "account",
+                    "type": "address"
+                  },
+                  {
+                    "internalType": "uint8",
+                    "name": "rights",
+                    "type": "uint8"
+                  }
+                ],
+                "internalType": "struct ASFTypes.Intervener[]",
+                "name": "interveners",
+                "type": "tuple[]"
+              }
+            ],
+            "internalType": "struct ASFTypes.Clause[]",
+            "name": "clauses",
+            "type": "tuple[]"
+          }
+        ],
+        "internalType": "struct ASFTypes.RequirementSet",
+        "name": "requirement",
+        "type": "tuple"
+      }
+    ],
+    "name": "requirementId",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "pure",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "reasonRef",
+        "type": "bytes32"
+      }
+    ],
+    "name": "resume",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "account",
+        "type": "address"
+      }
+    ],
+    "name": "rightsOf",
+    "outputs": [
+      {
+        "internalType": "uint8",
+        "name": "",
+        "type": "uint8"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "string",
+        "name": "locator",
+        "type": "string"
+      }
+    ],
+    "name": "setParamsLocator",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "lifter",
+        "type": "address"
+      }
+    ],
+    "name": "setStopLifter",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "intervener",
+        "type": "address"
+      }
+    ],
+    "name": "stopLifterOf",
+    "outputs": [
+      {
+        "internalType": "address",
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "subjectKey",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "specRegistry",
+        "type": "address"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "specId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "intervener",
+        "type": "address"
+      }
+    ],
+    "name": "stopOf",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "bytes32",
+            "name": "bindingId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint8",
+            "name": "restrictions",
+            "type": "uint8"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "responseRef",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint64",
+            "name": "since",
+            "type": "uint64"
+          }
+        ],
+        "internalType": "struct ASFTypes.Stop",
+        "name": "",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes4",
+        "name": "interfaceId",
+        "type": "bytes4"
+      }
+    ],
+    "name": "supportsInterface",
+    "outputs": [
+      {
+        "internalType": "bool",
+        "name": "",
+        "type": "bool"
+      }
+    ],
+    "stateMutability": "pure",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "uint8",
+        "name": "restrictions",
+        "type": "uint8"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "responseRef",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "reasonRef",
+        "type": "bytes32"
+      }
+    ],
+    "name": "suspend",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "reasonRef",
+        "type": "bytes32"
+      }
+    ],
+    "name": "terminate",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      },
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "subjectKey",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "scopeKey",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "specRegistry",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "specId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint32",
+        "name": "version",
+        "type": "uint32"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "contentHash",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "parentBindingId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "BindingCreated",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "string",
+        "name": "locator",
+        "type": "string"
+      }
+    ],
+    "name": "BindingParamsLocatorUpdated",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "enum ASFTypes.BindingState",
+        "name": "previous",
+        "type": "uint8"
+      },
+      {
+        "indexed": false,
+        "internalType": "enum ASFTypes.BindingState",
+        "name": "current",
+        "type": "uint8"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint8",
+        "name": "restrictions",
+        "type": "uint8"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "responseRef",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "actor",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "reasonRef",
+        "type": "bytes32"
+      }
+    ],
+    "name": "BindingStateChanged",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      },
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "subjectKey",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "specRegistry",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "specId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "intervener",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "actor",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "reasonRef",
+        "type": "bytes32"
+      }
+    ],
+    "name": "StopLifted",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "intervener",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "lifter",
+        "type": "address"
+      }
+    ],
+    "name": "StopLifterSet",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "adopter",
+        "type": "address"
+      },
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "subjectKey",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "specRegistry",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "specId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "intervener",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "bindingId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint8",
+        "name": "restrictions",
+        "type": "uint8"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "responseRef",
+        "type": "bytes32"
+      }
+    ],
+    "name": "StopRecorded",
+    "type": "event"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidRequirement",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidState",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "NotAdopter",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UnknownBinding",
+    "type": "error"
+  }
+]

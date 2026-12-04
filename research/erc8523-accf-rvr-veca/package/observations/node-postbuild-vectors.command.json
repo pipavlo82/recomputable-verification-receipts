@@ -1,0 +1,9 @@
+{
+  "argv": [
+    "node",
+    "accf.mjs",
+    "vectors"
+  ],
+  "cwd": "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\accf\\tools",
+  "exit": 0
+}

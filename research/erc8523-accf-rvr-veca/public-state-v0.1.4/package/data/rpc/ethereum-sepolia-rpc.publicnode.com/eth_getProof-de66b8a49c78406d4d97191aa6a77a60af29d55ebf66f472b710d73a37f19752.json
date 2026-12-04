@@ -1,0 +1,1 @@
+{"answer":{"error":{"code":4444,"message":"distance to target block exceeds maximum proof window"},"id":1,"jsonrpc":"2.0"},"host":"ethereum-sepolia-rpc.publicnode.com","http":200,"method":"eth_getProof","params":["0x522438e8101edbb0e3f32964ef2ecc6b0898e5f5",[],{"blockHash":"0x7722120612c41d75d633bdea522d82fc934df60d5968912d80ec93ddf3b6bf0b","requireCanonical":true}]}

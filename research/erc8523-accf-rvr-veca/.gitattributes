@@ -1,0 +1,5 @@
+# Keep the distributed review package byte-identical on every checkout.
+package/** -text !eol
+evidence/** -text !eol
+*.zip binary
+*.tgz binary

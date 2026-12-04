@@ -1,0 +1,1 @@
+{"answer":{"error":{"code":-32000,"message":"Blast API is no longer available. Please update your integration to use Alchemy's API instead: https://alchemy.com"},"id":null,"jsonrpc":"2.0"},"host":"eth-sepolia.public.blastapi.io","http":403,"method":"eth_chainId","params":[]}
