@@ -1,0 +1,37 @@
+name: ERC-8404 V5 public review
+
+on:
+  push:
+    branches: [research/erc8404-consolidated-normative-review]
+    paths:
+      - 'post-disclosure/consolidated-v5/**'
+      - 'conformance/erc-8404-v5/**'
+      - '.github/workflows/erc8404-v5-public-review.yml'
+  pull_request:
+    paths:
+      - 'post-disclosure/consolidated-v5/**'
+      - 'conformance/erc-8404-v5/**'
+      - '.github/workflows/erc8404-v5-public-review.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  public-candidate-and-corpus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12.10'
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+        with:
+          bun-version: '1.3.14'
+      - name: Verify the public ZIP, exact candidate and nightly corpus
+        run: python -B post-disclosure/consolidated-v5/verify_publication.py
+      - name: Verify the tracked tree remains clean
+        run: git diff --exit-code

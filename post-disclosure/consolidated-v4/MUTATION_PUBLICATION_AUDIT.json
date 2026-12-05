@@ -1,0 +1,483 @@
+{
+  "counts": {
+    "EQUIVALENT_SURVIVOR": 2,
+    "FIRST_FAILURE_STAGE_AND_REASON": 2,
+    "REPORT_CONTRACT_REASON_ONLY": 2,
+    "RESULT_OR_REQUIRED_REPORT_SCOPE": 30,
+    "TRACE_ONLY": 2
+  },
+  "records": [
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "accept-package-bootstrap",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "accept-package-bootstrap",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "FIRST_FAILURE_STAGE_AND_REASON",
+      "engine": "python",
+      "fields": [
+        "reason",
+        "trace"
+      ],
+      "name": "omit-bootstrap-agreement",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "FIRST_FAILURE_STAGE_AND_REASON",
+      "engine": "typescript",
+      "fields": [
+        "reason",
+        "trace"
+      ],
+      "name": "omit-bootstrap-agreement",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "parse-unpinned-dependencies",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "parse-unpinned-dependencies",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "disposition",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "per-descriptor-availability",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "disposition",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "per-descriptor-availability",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "disposition",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "dialect-support-before-parsing-all",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "disposition",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "dialect-support-before-parsing-all",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "disposition",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "ignore-conflicting-dialect",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "disposition",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "ignore-conflicting-dialect",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "trace"
+      ],
+      "name": "round-dialect-numbers",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "trace"
+      ],
+      "name": "round-dialect-numbers",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "trace"
+      ],
+      "name": "last-wins-schema-decode",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "trace"
+      ],
+      "name": "last-wins-schema-decode",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "candidateOutcome",
+        "candidateReason",
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "policy-all-absent-hold",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "candidateOutcome",
+        "candidateReason",
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "policy-all-absent-hold",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "bypass-committed-raw-required",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "status",
+        "trace"
+      ],
+      "name": "bypass-committed-raw-required",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "bypass-committed-delivery-evidence",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "bypass-committed-delivery-evidence",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "rawOriginal",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "supplied-null-is-absent",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "disposition",
+        "evaluationPerformed",
+        "originalChecks",
+        "rawOriginal",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "supplied-null-is-absent",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "candidateOutcome",
+        "candidateReason",
+        "disposition",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "skip-witness-projections",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "candidateOutcome",
+        "candidateReason",
+        "disposition",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "skip-witness-projections",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "candidateOutcome",
+        "candidateReason",
+        "disposition",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "claim-difference-masks-witness-contradiction",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "candidateOutcome",
+        "candidateReason",
+        "disposition",
+        "originalChecks",
+        "reason",
+        "resultHex",
+        "status",
+        "trace"
+      ],
+      "name": "claim-difference-masks-witness-contradiction",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "originalChecks"
+      ],
+      "name": "label-divergent-original-as-validated",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "originalChecks"
+      ],
+      "name": "label-divergent-original-as-validated",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "python",
+      "fields": [
+        "evaluationPerformed"
+      ],
+      "name": "deny-postevaluation-invocation",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "RESULT_OR_REQUIRED_REPORT_SCOPE",
+      "engine": "typescript",
+      "fields": [
+        "evaluationPerformed"
+      ],
+      "name": "deny-postevaluation-invocation",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "REPORT_CONTRACT_REASON_ONLY",
+      "engine": "python",
+      "fields": [
+        "reason"
+      ],
+      "name": "profile-report-overrides-opt-in",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "REPORT_CONTRACT_REASON_ONLY",
+      "engine": "typescript",
+      "fields": [
+        "reason"
+      ],
+      "name": "profile-report-overrides-opt-in",
+      "recorded": "KILLED_BY_CONTRACT_OUTPUT"
+    },
+    {
+      "category": "TRACE_ONLY",
+      "engine": "python",
+      "fields": [
+        "trace"
+      ],
+      "name": "trace-rename-schema-ingress",
+      "recorded": "TRACE_ONLY"
+    },
+    {
+      "category": "TRACE_ONLY",
+      "engine": "typescript",
+      "fields": [
+        "trace"
+      ],
+      "name": "trace-rename-schema-ingress",
+      "recorded": "TRACE_ONLY"
+    },
+    {
+      "category": "EQUIVALENT_SURVIVOR",
+      "engine": "python",
+      "fields": [],
+      "name": "equivalent-recheck-matching-digest",
+      "recorded": "EQUIVALENT_SURVIVOR"
+    },
+    {
+      "category": "EQUIVALENT_SURVIVOR",
+      "engine": "typescript",
+      "fields": [],
+      "name": "equivalent-recheck-matching-digest",
+      "recorded": "EQUIVALENT_SURVIVOR"
+    }
+  ]
+}

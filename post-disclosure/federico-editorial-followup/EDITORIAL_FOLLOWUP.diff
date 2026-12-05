@@ -1,0 +1,26 @@
+diff --git a/research/erc8404-consolidated-normative-review/ERC8404_CANDIDATE.md b/research/erc8404-consolidated-normative-review/ERC8404_CANDIDATE.md
+index 5c996bd..f6aaddc 100644
+--- a/research/erc8404-consolidated-normative-review/ERC8404_CANDIDATE.md
++++ b/research/erc8404-consolidated-normative-review/ERC8404_CANDIDATE.md
+@@ -559,6 +559,8 @@ A producer can commit misleading `UNAVAILABLE` state. Reproduction proves correc
+ 
+ Withholding a required dependency or a committed-present payload can prevent later checks from exposing a contradictory original receipt. A `CANNOT_RECOMPUTE` disposition establishes neither receipt validity nor the absence of a contradiction.
+ 
++After successful ERC-8404 canonicalization of a locally supplied original result, a verifier can compare the digest of those canonical bytes with the committed `resultDigest` as a separate local diagnostic. This diagnostic does not change the normative validation order or the first-failure disposition. A `CANNOT_RECOMPUTE` disposition does not indicate that later checks were performed or passed and conveys no authorization to execute.
++
+ ### Signatures and anchors do not upgrade semantics
+ 
+ A signature can authenticate an artifact and an on-chain transaction can anchor its bytes. Neither establishes that the artifact's semantic result is correct or reproducible. Such mechanisms are evidence inputs unless the profile defines a stronger proposition.
+diff --git a/research/erc8404-consolidated-normative-review/REPRODUCE.md b/research/erc8404-consolidated-normative-review/REPRODUCE.md
+index 3c6f627..c767cd7 100644
+--- a/research/erc8404-consolidated-normative-review/REPRODUCE.md
++++ b/research/erc8404-consolidated-normative-review/REPRODUCE.md
+@@ -11,6 +11,8 @@ python -B controls/replay.py "$scratch/replayed-results.json"
+ cmp controls/RESULTS.json "$scratch/replayed-results.json"
+ ```
+ 
++Run the consolidated replay with the documented `python -B` command. It imports the sibling module `controls/fixtures.py` using the script directory on `sys.path`. Python isolated mode (`python -I`) removes that import path, so `python -I` is unsupported for this replay and fails with `ModuleNotFoundError: No module named 'fixtures'`. The historical second-reading commands below use a separate entry point.
++
+ The replay checks its saved inputs and independently specified expected reports before either subject runs. It compares complete UTF-8 report and canonical-result bytes and the ordered trace. It runs Python normal/repeat/-O and TypeScript normal/repeat. A healthy run gives 53/53 in each mode. The independently written expected-value source is `controls/fixtures.py`. Neither subject constructs expectations. `controls/make_findings.py` regenerates the review matrix.
+ 
+ 18 isolated Python source variants are recreated from the exact replacements in `controls/replay.py`. The complete observed differences and source hashes are in `controls/RESULTS.json`. A mutation is KILLED only when its process emits well-formed results and changes a report or canonical-result byte string. Trace-only differences do not count, and crashes or unrelated errors are ERROR. This campaign has no survivors or errors. TypeScript physical mutation testing was not run. The historical 11/12 second-reading result and its separate Draft-07 follow-up are different evidence.

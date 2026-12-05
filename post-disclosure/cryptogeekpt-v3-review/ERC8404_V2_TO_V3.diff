@@ -1,0 +1,71 @@
+diff --git a/ERCS/erc-8404.md b/ERCS/erc-8404.md
+--- a/ERCS/erc-8404.md
++++ b/ERCS/erc-8404.md
+@@ -86,7 +86,7 @@
+ 
+ All identity-bearing RVR JSON objects MUST use `rvr-canonical-json-v0`.
+ 
+-Its input domain consists only of JSON null, booleans, Unicode scalar-value strings, arrays, and objects. JSON numbers are forbidden. Quantities such as byte lengths MUST be encoded as canonical unsigned decimal strings matching `^(?:0|[1-9][0-9]*)$`, with no sign and no leading zeros except for the single string `0`.
++Its input domain consists only of JSON null, booleans, Unicode scalar-value strings, arrays, and objects. JSON numbers are forbidden. Quantities such as byte lengths MUST be encoded as canonical unsigned decimal strings. The entire decoded string MUST be the single ASCII digit `0` (U+0030), or start with one ASCII digit from `1` through `9` (U+0031 through U+0039) followed by zero or more ASCII digits from `0` through `9` (U+0030 through U+0039). No other characters, including a trailing line feed, are permitted within the string.
+ 
+ When deriving an identity from JSON text bytes, ingress MUST reject invalid UTF-8 and an initial UTF-8 byte order mark (BOM). Strict JSON parsing MUST decode escapes in object keys and string values as specified in [RFC 8259, Section 7](https://www.rfc-editor.org/rfc/rfc8259.html#section-7). It MUST reject invalid JSON syntax, duplicate keys after decoding, JSON numbers, and lone surrogates. Alternative spellings of the same scalar sequence MUST produce identical canonical bytes. A U+FEFF inside a JSON string remains a scalar value.
+ 
+@@ -352,7 +352,7 @@
+ 1. Strictly parse the receipt and validate its generic shape, including the six members and their types. A failure is a gate rejection. Then acquire the supplied Verification Profile manifest and authenticate the trusted bootstrap schema. If either is unavailable, including failure to authenticate or use the bootstrap schema, return `CANNOT_RECOMPUTE`. Strictly parse the manifest and validate its generic envelope with the authenticated bootstrap schema. A malformed or schema-invalid manifest is a gate rejection.
+ 2. Recompute `verificationProfileDigest` and compare it with the receipt. Then check that the manifest's bootstrap pin agrees with the trusted digest. Either mismatch is a gate rejection.
+ 3. Resolve and hash-check the required profile dependencies before resolving candidate payloads committed as `PRESENT`. An unresolved required dependency, failed dependency pin, or unresolved committed-present payload returns `CANNOT_RECOMPUTE`. Except for the trusted bootstrap schema used in step 1, do not interpret required dependency contents until all required dependency pins and committed-present payload availability checks have passed. For availability, use candidate descriptors only to enumerate payload locators. If the descriptor sequence cannot be enumerated with usable statuses and locators, defer its validation to step 5 without inferring that a payload is missing. A resolved payload with inconsistent bytes is checked at step 5.
+-4. If the required profile implementation is unavailable, return `CANNOT_RECOMPUTE`. Decode the authenticated schema documents needed for original validation. A document that cannot be parsed in its required format is a gate rejection. If a required dialect identified from the authenticated bytes is unsupported, return `CANNOT_RECOMPUTE`. Then validate the applicable schemas and profile-specific constraints. An invalid schema under a supported dialect or a constraint violation is a gate rejection. Validate the original receipt and canonical result shape, then compare the canonical result digest and then its projections with the receipt. A malformed original commitment or either mismatch is a gate rejection.
++4. If the required profile implementation is unavailable, return `CANNOT_RECOMPUTE`. Decode the authenticated schema documents needed for original validation. A document that cannot be parsed in its required format is a gate rejection. If a required dialect identified from the authenticated bytes is unsupported, return `CANNOT_RECOMPUTE`. Then validate the applicable schemas and profile-specific constraints. An invalid schema under a supported dialect or a constraint violation is a gate rejection. If the original canonical result bytes are unavailable, return `CANNOT_RECOMPUTE` without running evaluation. A supplied byte sequence, including an empty byte sequence or the JSON text `null`, is subject to original validation. Validate the original receipt and canonical result shape, then compare the canonical result digest and then its projections with the receipt. A malformed original commitment or either mismatch is a gate rejection.
+ 5. Validate the candidate claim and evidence closure. Malformed objects, duplicate members, uncommitted outcome-relevant input, a resolved `PRESENT` payload whose byte length or digest does not match its descriptor, and an `UNAVAILABLE` member with a payload are gate rejections.
+ 6. Recompute the candidate `claimDigest` and `evidenceSetDigest`.
+ 7. Execute the profile's deterministic verification procedure and derive exactly one canonical result. When valid input records an `UNAVAILABLE` descriptor, the profile defines the result, including its shape, outcome, and reason.
+@@ -510,6 +510,32 @@
+ 6b5d6e0529e10b3bda66e187b774942cab2d7e69a579222f4892168bb28894dd
+ ```
+ 
++### Verification Profile identity and complete receipt
++
++The [published-v0 Verification Profile manifest](https://github.com/pipavlo82/recomputable-verification-receipts/blob/9dd36e882dd372f264b77b179130948aa5adcbde/conformance/rvr-v0/verification-profile.json) produces 3751 canonical UTF-8 bytes. Their SHA-256, used as `verificationProfileDigest`, is `51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948`. This example uses the `verificationCases.reproduced` inputs in the [same snapshot](https://github.com/pipavlo82/recomputable-verification-receipts/blob/9dd36e882dd372f264b77b179130948aa5adcbde/conformance/rvr-v0/vectors.json), with evidence payload `alpha`.
++
++The complete canonical six-member receipt is:
++
++```json
++{"claimDigest":"f78fe1440441acfecc29e43d807e3a3d4751fab83bb9df56cfbcfa787dcc7ebf","evidenceSetDigest":"595eb30c62c3a51abf017be75389eca0d3851b8cbe04ffc5535eb216127658db","outcome":"VERIFIED","reasonCode":"rvr.v0.digest_match","resultDigest":"d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46","verificationProfileDigest":"51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"}
++```
++
++The receipt text is 402 bytes and its SHA-256 is `3c44b5cd080a6f548507ecb8fc4548b6b8c8acfdbb1e26ce1fb94b51c5250a8f`. This checksum identifies the example bytes only.
++
++### Quantity and digest field admission
++
++The JSON samples show entire values. Escapes inside the quotes represent decoded string characters. The examples check field format. An admitted byte length or digest must still match its payload.
++
++| JSON value | Field | Field format |
++| --- | --- | --- |
++| `"0"`, `"3"`, `"10"` | `byteLength` | Accept |
++| `3`, `"03"`, `"+3"`, `" 3"` | `byteLength` | Reject |
++| `"3\n"`, `"3\u000a"` | `byteLength` | Reject |
++| `"3\r"`, `"3\r\n"`, `"3\u2028"`, `"3\u2029"` | `byteLength` | Reject |
++| `"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\n"` | `digest` | Reject |
++
++A line feed after the closing JSON quote is JSON framing whitespace. It is outside the decoded string and is not emitted in canonical bytes.
++
+ ### Status separation
+ 
+ | Original result | Independent condition | Required recomputation status |
+@@ -535,6 +561,16 @@
+ | Original result digest mismatch and contradictory receipt projection, all inputs available | `{"evaluationPerformed":false,"reason":"ORIGINAL_RESULT_DIGEST_MISMATCH","status":"GATE_REJECTED"}` |
+ | Contradictory receipt projection and a resolved PRESENT payload with the wrong bytes | `{"evaluationPerformed":false,"reason":"ORIGINAL_PROJECTION_MISMATCH","status":"GATE_REJECTED"}` |
+ 
++### Original-result availability example
++
++Assume earlier checks succeeded and the original canonical result bytes are unavailable. Evaluation does not run. This is one complete report under the illustrative local contract:
++
++```json
++{"evaluationPerformed":false,"reason":"ORIGINAL_RESULT_UNAVAILABLE","status":"CANNOT_RECOMPUTE"}
++```
++
++If the earlier checks instead fail because a required dependency or committed-present payload is unavailable, step 3 determines the disposition. If the supplied original bytes are the JSON text `null`, an object-shaped canonical-result contract rejects the original at step 4.
++
+ ### Profile-scoped unavailable result
+ 
+ For the illustrated SHA256_EQUALS profile in this example, a valid `UNAVAILABLE` descriptor for `artifact` has no payload and produces the following full canonical result:

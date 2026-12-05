@@ -1,0 +1,395 @@
+{
+  "runtime": {
+    "python": "3.12.10",
+    "bun": "1.3.14"
+  },
+  "reviewed_head": "7f683c2639d3d2a56a1fe6b9cbac0364c125a6b2",
+  "external_observation": {
+    "reviewer": "Federico (@babyblueviper1)",
+    "scope": "externally reported Python 3.12.3 / Bun 1.3.14",
+    "report": "https://github.com/pipavlo82/recomputable-verification-receipts/pull/17#issuecomment-7395653288",
+    "position_confirmation": "https://github.com/pipavlo82/recomputable-verification-receipts/pull/17#issuecomment-7397014422",
+    "formal_github_approval_observed": false
+  },
+  "frozen_archives_rehashed_after": {
+    "ERC8404_CONSOLIDATED_REVIEW_20261203.zip": "582a53c0e98145a8c3cc4ff7875073e26d64381dad83daf9b1facee037ea46e2",
+    "ERC8404_PRECEDENCE_DECISION_20261203.zip": "427202e47f7f992b784e20de5547f8dedc459172c66ac5b3f9fb46114cf47de4"
+  },
+  "original_and_v2_replay_bytes_identical": true,
+  "reviewed_checkout_clean_after_replay": true,
+  "processes": {
+    "frozen_examples": {
+      "cwd": "consolidated-frozen",
+      "command": [
+        "python",
+        "-B",
+        "controls/verify_examples.py"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": {
+        "text": "10 full report examples and one exact 290-byte canonical result match\r\n",
+        "sha256": "01705535c6cc580264a94509ca77b2eb9ffca37d19d4b5200974bbd1e664a423",
+        "raw_base64": "MTAgZnVsbCByZXBvcnQgZXhhbXBsZXMgYW5kIG9uZSBleGFjdCAyOTAtYnl0ZSBjYW5vbmljYWwgcmVzdWx0IG1hdGNoDQo="
+      },
+      "stderr": {
+        "text": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw_base64": ""
+      },
+      "expected_import_failure": null,
+      "expected_diagnostic_seen": null,
+      "artifacts": [],
+      "differences": [],
+      "pass": true
+    },
+    "v2_examples": {
+      "cwd": "consolidated-v2",
+      "command": [
+        "python",
+        "-B",
+        "controls/verify_examples.py"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": {
+        "text": "10 full report examples and one exact 290-byte canonical result match\r\n",
+        "sha256": "01705535c6cc580264a94509ca77b2eb9ffca37d19d4b5200974bbd1e664a423",
+        "raw_base64": "MTAgZnVsbCByZXBvcnQgZXhhbXBsZXMgYW5kIG9uZSBleGFjdCAyOTAtYnl0ZSBjYW5vbmljYWwgcmVzdWx0IG1hdGNoDQo="
+      },
+      "stderr": {
+        "text": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw_base64": ""
+      },
+      "expected_import_failure": null,
+      "expected_diagnostic_seen": null,
+      "artifacts": [],
+      "differences": [],
+      "pass": true
+    },
+    "consolidated_supported": {
+      "cwd": "consolidated-frozen",
+      "command": [
+        "python",
+        "-B",
+        "controls/replay.py",
+        "<workspace>\\work\\erc8404-federico-editorial-runs\\consolidated-original.json"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": {
+        "text": "python-normal: 53/53\r\npython-repeat: 53/53\r\npython-optimized: 53/53\r\ntypescript-normal: 53/53\r\ntypescript-repeat: 53/53\r\nadmit-utf8-bom KILLED KILLED KILLED\r\nrepair-invalid-utf8 KILLED KILLED KILLED\r\nself-authenticate-bootstrap KILLED KILLED KILLED\r\nomit-manifest-bootstrap-agreement KILLED KILLED KILLED\r\nprofile-digest-before-generic-schema KILLED KILLED KILLED\r\navailability-before-profile-binding KILLED KILLED KILLED\r\npayload-availability-before-dependencies KILLED KILLED KILLED\r\nprojection-before-availability KILLED KILLED KILLED\r\ninterpret-unverified-dialect KILLED KILLED KILLED\r\nprojection-before-original-digest KILLED KILLED KILLED\r\nomit-original-digest KILLED KILLED KILLED\r\nunsupported-dialect-is-gate KILLED KILLED KILLED\r\nunsupported-profile-is-gate KILLED KILLED KILLED\r\nnumbers-forbidden-in-raw-schema KILLED KILLED KILLED\r\ntrim-schema-lf-before-pin KILLED KILLED KILLED\r\nomit-valid-payload-identity KILLED KILLED KILLED\r\nmark-cannot-as-evaluated KILLED KILLED KILLED\r\nforce-unavailable-refuted KILLED KILLED KILLED\r\n",
+        "sha256": "192a69e6c51b95769b7f596aab8869dd072ea8be7cc6898534dd1edc15721d40",
+        "raw_base64": "cHl0aG9uLW5vcm1hbDogNTMvNTMNCnB5dGhvbi1yZXBlYXQ6IDUzLzUzDQpweXRob24tb3B0aW1pemVkOiA1My81Mw0KdHlwZXNjcmlwdC1ub3JtYWw6IDUzLzUzDQp0eXBlc2NyaXB0LXJlcGVhdDogNTMvNTMNCmFkbWl0LXV0ZjgtYm9tIEtJTExFRCBLSUxMRUQgS0lMTEVEDQpyZXBhaXItaW52YWxpZC11dGY4IEtJTExFRCBLSUxMRUQgS0lMTEVEDQpzZWxmLWF1dGhlbnRpY2F0ZS1ib290c3RyYXAgS0lMTEVEIEtJTExFRCBLSUxMRUQNCm9taXQtbWFuaWZlc3QtYm9vdHN0cmFwLWFncmVlbWVudCBLSUxMRUQgS0lMTEVEIEtJTExFRA0KcHJvZmlsZS1kaWdlc3QtYmVmb3JlLWdlbmVyaWMtc2NoZW1hIEtJTExFRCBLSUxMRUQgS0lMTEVEDQphdmFpbGFiaWxpdHktYmVmb3JlLXByb2ZpbGUtYmluZGluZyBLSUxMRUQgS0lMTEVEIEtJTExFRA0KcGF5bG9hZC1hdmFpbGFiaWxpdHktYmVmb3JlLWRlcGVuZGVuY2llcyBLSUxMRUQgS0lMTEVEIEtJTExFRA0KcHJvamVjdGlvbi1iZWZvcmUtYXZhaWxhYmlsaXR5IEtJTExFRCBLSUxMRUQgS0lMTEVEDQppbnRlcnByZXQtdW52ZXJpZmllZC1kaWFsZWN0IEtJTExFRCBLSUxMRUQgS0lMTEVEDQpwcm9qZWN0aW9uLWJlZm9yZS1vcmlnaW5hbC1kaWdlc3QgS0lMTEVEIEtJTExFRCBLSUxMRUQNCm9taXQtb3JpZ2luYWwtZGlnZXN0IEtJTExFRCBLSUxMRUQgS0lMTEVEDQp1bnN1cHBvcnRlZC1kaWFsZWN0LWlzLWdhdGUgS0lMTEVEIEtJTExFRCBLSUxMRUQNCnVuc3VwcG9ydGVkLXByb2ZpbGUtaXMtZ2F0ZSBLSUxMRUQgS0lMTEVEIEtJTExFRA0KbnVtYmVycy1mb3JiaWRkZW4taW4tcmF3LXNjaGVtYSBLSUxMRUQgS0lMTEVEIEtJTExFRA0KdHJpbS1zY2hlbWEtbGYtYmVmb3JlLXBpbiBLSUxMRUQgS0lMTEVEIEtJTExFRA0Kb21pdC12YWxpZC1wYXlsb2FkLWlkZW50aXR5IEtJTExFRCBLSUxMRUQgS0lMTEVEDQptYXJrLWNhbm5vdC1hcy1ldmFsdWF0ZWQgS0lMTEVEIEtJTExFRCBLSUxMRUQNCmZvcmNlLXVuYXZhaWxhYmxlLXJlZnV0ZWQgS0lMTEVEIEtJTExFRCBLSUxMRUQNCg=="
+      },
+      "stderr": {
+        "text": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw_base64": ""
+      },
+      "expected_import_failure": null,
+      "expected_diagnostic_seen": null,
+      "artifacts": [
+        {
+          "name": "consolidated-original.json",
+          "present": true,
+          "expected_present": true,
+          "actual_sha256": "4c39143b63dedfab7754623b85f500042612527536e1c6d3f8fd80af460f4557",
+          "expected_sha256": "4c39143b63dedfab7754623b85f500042612527536e1c6d3f8fd80af460f4557",
+          "byte_identical_or_expected_absence": true
+        }
+      ],
+      "differences": [],
+      "pass": true
+    },
+    "consolidated_v2_supported": {
+      "cwd": "consolidated-v2",
+      "command": [
+        "python",
+        "-B",
+        "controls/replay.py",
+        "<workspace>\\work\\erc8404-federico-editorial-runs\\consolidated-v2.json"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": {
+        "text": "python-normal: 53/53\r\npython-repeat: 53/53\r\npython-optimized: 53/53\r\ntypescript-normal: 53/53\r\ntypescript-repeat: 53/53\r\nadmit-utf8-bom KILLED KILLED KILLED\r\nrepair-invalid-utf8 KILLED KILLED KILLED\r\nself-authenticate-bootstrap KILLED KILLED KILLED\r\nomit-manifest-bootstrap-agreement KILLED KILLED KILLED\r\nprofile-digest-before-generic-schema KILLED KILLED KILLED\r\navailability-before-profile-binding KILLED KILLED KILLED\r\npayload-availability-before-dependencies KILLED KILLED KILLED\r\nprojection-before-availability KILLED KILLED KILLED\r\ninterpret-unverified-dialect KILLED KILLED KILLED\r\nprojection-before-original-digest KILLED KILLED KILLED\r\nomit-original-digest KILLED KILLED KILLED\r\nunsupported-dialect-is-gate KILLED KILLED KILLED\r\nunsupported-profile-is-gate KILLED KILLED KILLED\r\nnumbers-forbidden-in-raw-schema KILLED KILLED KILLED\r\ntrim-schema-lf-before-pin KILLED KILLED KILLED\r\nomit-valid-payload-identity KILLED KILLED KILLED\r\nmark-cannot-as-evaluated KILLED KILLED KILLED\r\nforce-unavailable-refuted KILLED KILLED KILLED\r\n",
+        "sha256": "192a69e6c51b95769b7f596aab8869dd072ea8be7cc6898534dd1edc15721d40",
+        "raw_base64": "cHl0aG9uLW5vcm1hbDogNTMvNTMNCnB5dGhvbi1yZXBlYXQ6IDUzLzUzDQpweXRob24tb3B0aW1pemVkOiA1My81Mw0KdHlwZXNjcmlwdC1ub3JtYWw6IDUzLzUzDQp0eXBlc2NyaXB0LXJlcGVhdDogNTMvNTMNCmFkbWl0LXV0ZjgtYm9tIEtJTExFRCBLSUxMRUQgS0lMTEVEDQpyZXBhaXItaW52YWxpZC11dGY4IEtJTExFRCBLSUxMRUQgS0lMTEVEDQpzZWxmLWF1dGhlbnRpY2F0ZS1ib290c3RyYXAgS0lMTEVEIEtJTExFRCBLSUxMRUQNCm9taXQtbWFuaWZlc3QtYm9vdHN0cmFwLWFncmVlbWVudCBLSUxMRUQgS0lMTEVEIEtJTExFRA0KcHJvZmlsZS1kaWdlc3QtYmVmb3JlLWdlbmVyaWMtc2NoZW1hIEtJTExFRCBLSUxMRUQgS0lMTEVEDQphdmFpbGFiaWxpdHktYmVmb3JlLXByb2ZpbGUtYmluZGluZyBLSUxMRUQgS0lMTEVEIEtJTExFRA0KcGF5bG9hZC1hdmFpbGFiaWxpdHktYmVmb3JlLWRlcGVuZGVuY2llcyBLSUxMRUQgS0lMTEVEIEtJTExFRA0KcHJvamVjdGlvbi1iZWZvcmUtYXZhaWxhYmlsaXR5IEtJTExFRCBLSUxMRUQgS0lMTEVEDQppbnRlcnByZXQtdW52ZXJpZmllZC1kaWFsZWN0IEtJTExFRCBLSUxMRUQgS0lMTEVEDQpwcm9qZWN0aW9uLWJlZm9yZS1vcmlnaW5hbC1kaWdlc3QgS0lMTEVEIEtJTExFRCBLSUxMRUQNCm9taXQtb3JpZ2luYWwtZGlnZXN0IEtJTExFRCBLSUxMRUQgS0lMTEVEDQp1bnN1cHBvcnRlZC1kaWFsZWN0LWlzLWdhdGUgS0lMTEVEIEtJTExFRCBLSUxMRUQNCnVuc3VwcG9ydGVkLXByb2ZpbGUtaXMtZ2F0ZSBLSUxMRUQgS0lMTEVEIEtJTExFRA0KbnVtYmVycy1mb3JiaWRkZW4taW4tcmF3LXNjaGVtYSBLSUxMRUQgS0lMTEVEIEtJTExFRA0KdHJpbS1zY2hlbWEtbGYtYmVmb3JlLXBpbiBLSUxMRUQgS0lMTEVEIEtJTExFRA0Kb21pdC12YWxpZC1wYXlsb2FkLWlkZW50aXR5IEtJTExFRCBLSUxMRUQgS0lMTEVEDQptYXJrLWNhbm5vdC1hcy1ldmFsdWF0ZWQgS0lMTEVEIEtJTExFRCBLSUxMRUQNCmZvcmNlLXVuYXZhaWxhYmxlLXJlZnV0ZWQgS0lMTEVEIEtJTExFRCBLSUxMRUQNCg=="
+      },
+      "stderr": {
+        "text": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw_base64": ""
+      },
+      "expected_import_failure": null,
+      "expected_diagnostic_seen": null,
+      "artifacts": [
+        {
+          "name": "consolidated-v2.json",
+          "present": true,
+          "expected_present": true,
+          "actual_sha256": "4c39143b63dedfab7754623b85f500042612527536e1c6d3f8fd80af460f4557",
+          "expected_sha256": "4c39143b63dedfab7754623b85f500042612527536e1c6d3f8fd80af460f4557",
+          "byte_identical_or_expected_absence": true
+        }
+      ],
+      "differences": [],
+      "pass": true
+    },
+    "consolidated_isolated": {
+      "cwd": "consolidated-frozen",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "controls/replay.py",
+        "<workspace>\\work\\erc8404-federico-editorial-runs\\isolated-consolidated.json"
+      ],
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stdout": {
+        "text": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw_base64": ""
+      },
+      "stderr": {
+        "text": "Traceback (most recent call last):\r\n  File \"<workspace>\\work\\erc8404-federico-editorial-inputs\\consolidated-frozen\\controls\\replay.py\", line 9, in <module>\r\n    from fixtures import build, write\r\nModuleNotFoundError: No module named 'fixtures'\r\n",
+        "sha256": "dac98da2cbe7e86dc09d9bf98b893db3c8bf916f62b9ef8ebe3f8f5b0ff8e29f",
+        "raw_base64": "VHJhY2ViYWNrIChtb3N0IHJlY2VudCBjYWxsIGxhc3QpOg0KICBGaWxlICI8d29ya3NwYWNlPlx3b3JrXGVyYzg0MDQtZmVkZXJpY28tZWRpdG9yaWFsLWlucHV0c1xjb25zb2xpZGF0ZWQtZnJvemVuXGNvbnRyb2xzXHJlcGxheS5weSIsIGxpbmUgOSwgaW4gPG1vZHVsZT4NCiAgICBmcm9tIGZpeHR1cmVzIGltcG9ydCBidWlsZCwgd3JpdGUNCk1vZHVsZU5vdEZvdW5kRXJyb3I6IE5vIG1vZHVsZSBuYW1lZCAnZml4dHVyZXMnDQo=",
+        "original_sha256": "0cc3b385b91a69cddd88c0847b55b98672c354b2ed99b9d0468de8c9ad8c574a"
+      },
+      "expected_import_failure": "ModuleNotFoundError: No module named 'fixtures'",
+      "expected_diagnostic_seen": true,
+      "artifacts": [
+        {
+          "name": "isolated-consolidated.json",
+          "present": false,
+          "expected_present": false,
+          "actual_sha256": null,
+          "expected_sha256": null,
+          "byte_identical_or_expected_absence": true
+        }
+      ],
+      "differences": [],
+      "pass": true
+    },
+    "combined_supported": {
+      "cwd": "federico-frozen",
+      "command": [
+        "python",
+        "-B",
+        "controls/replay.py",
+        "--out",
+        "<workspace>\\work\\erc8404-federico-editorial-runs\\combined"
+      ],
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": {
+        "text": "reviewed 43 43 43 43 43\r\nearly-step-1 43 43 43 43 43\r\nearly-step-2 43 43 43 43 43\r\ndiagnostic-only 43 43 43 43 43\r\nmove-digest-ahead-of-availability KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\nprojection-ahead-of-original-digest KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\nstep-1-instead-of-step-2 KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\nhash-raw-transport KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\nnoncomparable-is-digest-mismatch KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\nrequire-profile-shape-for-digest-only-probe KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\nskip-early-mismatch-gate KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\npromote-projection-to-early-gate KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\nomit-late-digest-after-early-comparison SURVIVED SURVIVED SURVIVED\r\ndiagnostic-overrides-report KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\ndiagnostic-rewrites-canonical-envelope KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT KILLED_BY_CANONICAL_OUTPUT\r\npromote-diagnostic-match-to-validation KILLED_BY_LOCAL_DIAGNOSTIC_CONTRACT KILLED_BY_LOCAL_DIAGNOSTIC_CONTRACT KILLED_BY_LOCAL_DIAGNOSTIC_CONTRACT\r\n",
+        "sha256": "9b42cec3bf8b9fde47831a476007168dcbbd432d0e1bda4cbae9149fde2dac8a",
+        "raw_base64": "cmV2aWV3ZWQgNDMgNDMgNDMgNDMgNDMNCmVhcmx5LXN0ZXAtMSA0MyA0MyA0MyA0MyA0Mw0KZWFybHktc3RlcC0yIDQzIDQzIDQzIDQzIDQzDQpkaWFnbm9zdGljLW9ubHkgNDMgNDMgNDMgNDMgNDMNCm1vdmUtZGlnZXN0LWFoZWFkLW9mLWF2YWlsYWJpbGl0eSBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVA0KcHJvamVjdGlvbi1haGVhZC1vZi1vcmlnaW5hbC1kaWdlc3QgS0lMTEVEX0JZX0NBTk9OSUNBTF9PVVRQVVQgS0lMTEVEX0JZX0NBTk9OSUNBTF9PVVRQVVQgS0lMTEVEX0JZX0NBTk9OSUNBTF9PVVRQVVQNCnN0ZXAtMS1pbnN0ZWFkLW9mLXN0ZXAtMiBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVA0KaGFzaC1yYXctdHJhbnNwb3J0IEtJTExFRF9CWV9DQU5PTklDQUxfT1VUUFVUIEtJTExFRF9CWV9DQU5PTklDQUxfT1VUUFVUIEtJTExFRF9CWV9DQU5PTklDQUxfT1VUUFVUDQpub25jb21wYXJhYmxlLWlzLWRpZ2VzdC1taXNtYXRjaCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVA0KcmVxdWlyZS1wcm9maWxlLXNoYXBlLWZvci1kaWdlc3Qtb25seS1wcm9iZSBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVA0Kc2tpcC1lYXJseS1taXNtYXRjaC1nYXRlIEtJTExFRF9CWV9DQU5PTklDQUxfT1VUUFVUIEtJTExFRF9CWV9DQU5PTklDQUxfT1VUUFVUIEtJTExFRF9CWV9DQU5PTklDQUxfT1VUUFVUDQpwcm9tb3RlLXByb2plY3Rpb24tdG8tZWFybHktZ2F0ZSBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVCBLSUxMRURfQllfQ0FOT05JQ0FMX09VVFBVVA0Kb21pdC1sYXRlLWRpZ2VzdC1hZnRlci1lYXJseS1jb21wYXJpc29uIFNVUlZJVkVEIFNVUlZJVkVEIFNVUlZJVkVEDQpkaWFnbm9zdGljLW92ZXJyaWRlcy1yZXBvcnQgS0lMTEVEX0JZX0NBTk9OSUNBTF9PVVRQVVQgS0lMTEVEX0JZX0NBTk9OSUNBTF9PVVRQVVQgS0lMTEVEX0JZX0NBTk9OSUNBTF9PVVRQVVQNCmRpYWdub3N0aWMtcmV3cml0ZXMtY2Fub25pY2FsLWVudmVsb3BlIEtJTExFRF9CWV9DQU5PTklDQUxfT1VUUFVUIEtJTExFRF9CWV9DQU5PTklDQUxfT1VUUFVUIEtJTExFRF9CWV9DQU5PTklDQUxfT1VUUFVUDQpwcm9tb3RlLWRpYWdub3N0aWMtbWF0Y2gtdG8tdmFsaWRhdGlvbiBLSUxMRURfQllfTE9DQUxfRElBR05PU1RJQ19DT05UUkFDVCBLSUxMRURfQllfTE9DQUxfRElBR05PU1RJQ19DT05UUkFDVCBLSUxMRURfQllfTE9DQUxfRElBR05PU1RJQ19DT05UUkFDVA0K"
+      },
+      "stderr": {
+        "text": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw_base64": ""
+      },
+      "expected_import_failure": null,
+      "expected_diagnostic_seen": null,
+      "artifacts": [
+        {
+          "name": "VECTORS.json",
+          "present": true,
+          "expected_present": true,
+          "actual_sha256": "ae2c481a01e82f76913384e0d1e755d3558efaa36658a8782b01f55a2e29ef42",
+          "expected_sha256": "ae2c481a01e82f76913384e0d1e755d3558efaa36658a8782b01f55a2e29ef42",
+          "byte_identical_or_expected_absence": true
+        },
+        {
+          "name": "COMBINED_FAILURE_MATRIX.json",
+          "present": true,
+          "expected_present": true,
+          "actual_sha256": "0dcf956389424294fa5f16485ea09e6017f34e1e34d9b4d53e2084019b08a132",
+          "expected_sha256": "0dcf956389424294fa5f16485ea09e6017f34e1e34d9b4d53e2084019b08a132",
+          "byte_identical_or_expected_absence": true
+        },
+        {
+          "name": "MUTATION_RESULTS.json",
+          "present": true,
+          "expected_present": true,
+          "actual_sha256": "e15af9cfcfcf754e7be9baf4ebb88fc3785ef7147478f9aa2da82169491d9124",
+          "expected_sha256": "e15af9cfcfcf754e7be9baf4ebb88fc3785ef7147478f9aa2da82169491d9124",
+          "byte_identical_or_expected_absence": true
+        }
+      ],
+      "differences": [],
+      "pass": true
+    },
+    "combined_isolated": {
+      "cwd": "federico-frozen",
+      "command": [
+        "python",
+        "-I",
+        "-B",
+        "controls/replay.py",
+        "--out",
+        "<workspace>\\work\\erc8404-federico-editorial-runs\\isolated-combined"
+      ],
+      "expected_exit": 1,
+      "actual_exit": 1,
+      "stdout": {
+        "text": "",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "raw_base64": ""
+      },
+      "stderr": {
+        "text": "Traceback (most recent call last):\r\n  File \"<workspace>\\work\\erc8404-federico-editorial-inputs\\federico-frozen\\controls\\replay.py\", line 10, in <module>\r\n    from oracle import MODES, wire_cases, write\r\nModuleNotFoundError: No module named 'oracle'\r\n",
+        "sha256": "e2c2addea7d35b46e55a0cae54e79169a3764211da2aee13d7ba4e007d631098",
+        "raw_base64": "VHJhY2ViYWNrIChtb3N0IHJlY2VudCBjYWxsIGxhc3QpOg0KICBGaWxlICI8d29ya3NwYWNlPlx3b3JrXGVyYzg0MDQtZmVkZXJpY28tZWRpdG9yaWFsLWlucHV0c1xmZWRlcmljby1mcm96ZW5cY29udHJvbHNccmVwbGF5LnB5IiwgbGluZSAxMCwgaW4gPG1vZHVsZT4NCiAgICBmcm9tIG9yYWNsZSBpbXBvcnQgTU9ERVMsIHdpcmVfY2FzZXMsIHdyaXRlDQpNb2R1bGVOb3RGb3VuZEVycm9yOiBObyBtb2R1bGUgbmFtZWQgJ29yYWNsZScNCg==",
+        "original_sha256": "b2a12ab7b290ce1128cf47d261ee970d644021a464d780b0f5897251cc10755d"
+      },
+      "expected_import_failure": "ModuleNotFoundError: No module named 'oracle'",
+      "expected_diagnostic_seen": true,
+      "artifacts": [
+        {
+          "name": "VECTORS.json",
+          "present": false,
+          "expected_present": false,
+          "actual_sha256": null,
+          "expected_sha256": null,
+          "byte_identical_or_expected_absence": true
+        },
+        {
+          "name": "COMBINED_FAILURE_MATRIX.json",
+          "present": false,
+          "expected_present": false,
+          "actual_sha256": null,
+          "expected_sha256": null,
+          "byte_identical_or_expected_absence": true
+        },
+        {
+          "name": "MUTATION_RESULTS.json",
+          "present": false,
+          "expected_present": false,
+          "actual_sha256": null,
+          "expected_sha256": null,
+          "byte_identical_or_expected_absence": true
+        }
+      ],
+      "differences": [],
+      "pass": true
+    }
+  },
+  "pass": true,
+  "outcomes": {
+    "consolidated_reference_matches": {
+      "python-normal": 53,
+      "python-repeat": 53,
+      "python-optimized": 53,
+      "typescript-normal": 53,
+      "typescript-repeat": 53
+    },
+    "consolidated_physical_mutants": 18,
+    "combined_control_count": 43,
+    "combined_per_arm_and_mode_matched": {
+      "reviewed": {
+        "python-normal": 43,
+        "python-repeat": 43,
+        "python-optimized": 43,
+        "typescript-normal": 43,
+        "typescript-repeat": 43
+      },
+      "early-step-1": {
+        "python-normal": 43,
+        "python-repeat": 43,
+        "python-optimized": 43,
+        "typescript-normal": 43,
+        "typescript-repeat": 43
+      },
+      "early-step-2": {
+        "python-normal": 43,
+        "python-repeat": 43,
+        "python-optimized": 43,
+        "typescript-normal": 43,
+        "typescript-repeat": 43
+      },
+      "diagnostic-only": {
+        "python-normal": 43,
+        "python-repeat": 43,
+        "python-optimized": 43,
+        "typescript-normal": 43,
+        "typescript-repeat": 43
+      }
+    },
+    "combined_mutation_outcomes": {
+      "move-digest-ahead-of-availability": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "projection-ahead-of-original-digest": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "step-1-instead-of-step-2": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "hash-raw-transport": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "noncomparable-is-digest-mismatch": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "require-profile-shape-for-digest-only-probe": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "skip-early-mismatch-gate": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "promote-projection-to-early-gate": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "omit-late-digest-after-early-comparison": {
+        "normal": "SURVIVED",
+        "repeat": "SURVIVED",
+        "optimized": "SURVIVED"
+      },
+      "diagnostic-overrides-report": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "diagnostic-rewrites-canonical-envelope": {
+        "normal": "KILLED_BY_CANONICAL_OUTPUT",
+        "repeat": "KILLED_BY_CANONICAL_OUTPUT",
+        "optimized": "KILLED_BY_CANONICAL_OUTPUT"
+      },
+      "promote-diagnostic-match-to-validation": {
+        "normal": "KILLED_BY_LOCAL_DIAGNOSTIC_CONTRACT",
+        "repeat": "KILLED_BY_LOCAL_DIAGNOSTIC_CONTRACT",
+        "optimized": "KILLED_BY_LOCAL_DIAGNOSTIC_CONTRACT"
+      }
+    },
+    "combined_typescript_physical_mutations": "NOT_RUN"
+  },
+  "public_projection": {
+    "original_results_sha256": "f341d8fe97b4d7a12836ad403c1315b473e4a29933a70ad6c3f4c1a1c87023fe",
+    "original_local_manifest_sha256": "e957476ddce0b00bd1a253923ed65f2fed1cc4b27b29965e98d44bf9a146e96a",
+    "changes": "Workspace root replaced by <workspace> in commands and traces; stream hashes describe the displayed bytes."
+  }
+}

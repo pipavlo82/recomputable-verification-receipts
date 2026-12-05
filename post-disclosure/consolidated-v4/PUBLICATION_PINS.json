@@ -1,0 +1,56 @@
+{
+  "archives": {
+    "federico": {
+      "changed": [
+        "FINAL_REPORT_EN.md",
+        "v3-replay.txt"
+      ],
+      "entries": 14,
+      "excluded": [
+        "federico-review.json"
+      ],
+      "file": "ERC8404_FEDERICO_ABSENT_RESULT_PUBLIC_20261204.zip",
+      "manifestSha256": "ea29d7d42b2778e17b51820f811b9d97f76039e1c9c62478b1363754c7bf53f5",
+      "sha256": "8788867df87406965c61af0450c7cb503f62e896c9221730497fc8f4e654b88d",
+      "sourceEntries": 15,
+      "sourceSha256": "2685c076a5fe397cfc5188992bdec206b42ad7ba13f275eea05d24a0ba8b303a"
+    },
+    "toshikatsu": {
+      "changed": [
+        "FINAL_REPORT_EN.md"
+      ],
+      "entries": 20,
+      "excluded": [],
+      "file": "ERC8404_TOSHIKATSU_FOLLOWUP_PUBLIC_20261204.zip",
+      "manifestSha256": "2bd0a2e7b1199c0a80c6dcadbc4e6b130b6b0a409ce46210fad38097a808c462",
+      "sha256": "28b43a573d598b8ef06397a45dfa4e99ff47b510eb9696f09759f9c30de815dd",
+      "sourceEntries": 20,
+      "sourceSha256": "19950fc7542525c7613439fce39acd64138e3cdec90e3edf07c34ae658243f8b"
+    },
+    "v4": {
+      "changed": [],
+      "entries": 29,
+      "excluded": [],
+      "file": "ERC8404_V4_LOCAL_20261204.zip",
+      "manifestSha256": "0cf6acdba11b448101d282d19fb094ad4d9e724867aad8c797c11d8e68e9ae8a",
+      "sha256": "5cab5ffa293e54374af05751755875156ac93b6b6bf8059b05c1197fb30f8538",
+      "sourceEntries": 29,
+      "sourceSha256": "5cab5ffa293e54374af05751755875156ac93b6b6bf8059b05c1197fb30f8538"
+    }
+  },
+  "mirroredV4Files": [
+    "ERC8404_CANDIDATE_V4.md",
+    "ERC8404_V3_TO_V4.diff",
+    "PROPOSED_ERC8404_V4.diff",
+    "FINAL_REPORT_EN.md",
+    "NORMATIVE_DECISION_MATRIX.md",
+    "COMPATIBILITY_IMPACT.md",
+    "ATTRIBUTION.md",
+    "REPRODUCE.md",
+    "OBLIGATION_COVERAGE.json",
+    "COMBINED_FAILURE_MATRIX.json",
+    "MUTATION_RESULTS.json",
+    "REVISION_PINS.json"
+  ],
+  "parent": "c4f0b46784817496f29ce9a6c45f0177a5b50b1c"
+}

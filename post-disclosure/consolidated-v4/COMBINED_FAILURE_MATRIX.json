@@ -1,0 +1,2685 @@
+{
+  "examples": {
+    "rawAppendedLFSha256": "34ff20024f3503b0a301ee14643e0abf60806375600c33ee90fb880779f0ff80",
+    "reports": [
+      "absent-matching",
+      "absent-mismatch-named",
+      "matching-digest-projection"
+    ],
+    "unavailableLength": 290,
+    "unavailableSha256": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+  },
+  "failedRuns": [],
+  "format": "local illustrative report",
+  "modes": {
+    "python-normal": {
+      "exit": 0,
+      "passed": 109,
+      "stderr": "",
+      "stdoutSha256": "ce9dc5fdb92e4f5c8a69910bc3be838839966b14d40a5545b930c6912284e316",
+      "total": 109
+    },
+    "python-optimized": {
+      "exit": 0,
+      "passed": 109,
+      "stderr": "",
+      "stdoutSha256": "ce9dc5fdb92e4f5c8a69910bc3be838839966b14d40a5545b930c6912284e316",
+      "total": 109
+    },
+    "python-repeat": {
+      "exit": 0,
+      "passed": 109,
+      "stderr": "",
+      "stdoutSha256": "ce9dc5fdb92e4f5c8a69910bc3be838839966b14d40a5545b930c6912284e316",
+      "total": 109
+    },
+    "typescript-normal": {
+      "exit": 0,
+      "passed": 109,
+      "stderr": "",
+      "stdoutSha256": "0c2c66e6f93629fd3689f567c0d39d603ce05ed006ec8a859e41099a1e70045d",
+      "total": 109
+    },
+    "typescript-repeat": {
+      "exit": 0,
+      "passed": 109,
+      "stderr": "",
+      "stdoutSha256": "0c2c66e6f93629fd3689f567c0d39d603ce05ed006ec8a859e41099a1e70045d",
+      "total": 109
+    }
+  },
+  "rows": [
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a22535550504c4945445f56414c494441544544222c227261774f726967696e616c223a22494e47524553535f504153534544222c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "final-identities"
+        ]
+      },
+      "id": "supplied-healthy",
+      "obligations": [
+        "OR1",
+        "RP1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a22535550504c4945445f56414c494441544544222c227261774f726967696e616c223a22494e47524553535f504153534544222c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "final-identities"
+        ]
+      },
+      "id": "supplied-transport-lf",
+      "obligations": [
+        "OR1",
+        "CAN1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224d41544348494e475f5749544e4553535f56414c494441544544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks",
+          "final-identities"
+        ]
+      },
+      "id": "absent-matching",
+      "obligations": [
+        "OR2",
+        "RP1",
+        "CONF"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224d41544348494e475f5749544e4553535f56414c494441544544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks",
+          "final-identities"
+        ]
+      },
+      "id": "omitted-slot-matching",
+      "obligations": [
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b2263616e6469646174654f7574636f6d65223a225645524946494544222c2263616e646964617465526561736f6e223a227276722e76302e6469676573745f6d61746368222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224e4f5f4d41544348494e475f5749544e455353222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22524553554c545f4449474553545f44495645524745445f4f524947494e414c5f554e56414c494441544544222c22737461747573223a224449564552474544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison"
+        ]
+      },
+      "id": "absent-mismatch-named",
+      "obligations": [
+        "OR3",
+        "CONF"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b2263616e6469646174654f7574636f6d65223a225645524946494544222c2263616e646964617465526561736f6e223a227276722e76302e6469676573745f6d61746368222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224e4f5f4d41544348494e475f5749544e455353222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22524553554c545f4449474553545f44495645524745445f4f524947494e414c5f554e56414c494441544544222c22737461747573223a224449564552474544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison"
+        ]
+      },
+      "id": "absent-valid-other-result-diverges",
+      "obligations": [
+        "OR3"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b2263616e6469646174654f7574636f6d65223a225645524946494544222c2263616e646964617465526561736f6e223a227276722e76302e6469676573745f6d61746368222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224e4f5f4d41544348494e475f5749544e455353222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22524553554c545f4449474553545f44495645524745445f4f524947494e414c5f554e56414c494441544544222c22737461747573223a224449564552474544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison"
+        ]
+      },
+      "id": "absent-invalid-committed-null-diverges",
+      "obligations": [
+        "OR3"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b2263616e6469646174654f7574636f6d65223a225645524946494544222c2263616e646964617465526561736f6e223a227276722e76302e6469676573745f6d61746368222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224e4f5f4d41544348494e475f5749544e455353222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22524553554c545f4449474553545f44495645524745445f4f524947494e414c5f554e56414c494441544544222c22737461747573223a224449564552474544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison"
+        ]
+      },
+      "id": "absent-plus-different-shaped-commitment",
+      "obligations": [
+        "OR3"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f504153534544222c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "same-different-shaped-commitment-supplied",
+      "obligations": [
+        "OR1",
+        "OR3"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b2263616e6469646174654f7574636f6d65223a2252454655544544222c2263616e646964617465526561736f6e223a227276722e76302e6469676573745f6d69736d61746368222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224e4f5f4d41544348494e475f5749544e455353222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22524553554c545f4449474553545f44495645524745445f4f524947494e414c5f554e56414c494441544544222c22737461747573223a224449564552474544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2261353264313539663236326232633664646237323461363138343062656663333665623330633838383737613430333062363563626538363239383434396339222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a2252454655544544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d69736d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison"
+        ]
+      },
+      "id": "absent-mismatch-candidate-refuted",
+      "obligations": [
+        "OR3"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b2263616e6469646174654f7574636f6d65223a225645524946494544222c2263616e646964617465526561736f6e223a227276722e76302e6469676573745f6d61746368222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a22535550504c4945445f56414c494441544544222c227261774f726967696e616c223a22494e47524553535f504153534544222c22726561736f6e223a224944454e544954595f4449564552474544222c22737461747573223a224449564552474544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "final-identities"
+        ]
+      },
+      "id": "valid-other-original-restored",
+      "obligations": [
+        "OR1",
+        "OR3"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks"
+        ]
+      },
+      "id": "matching-digest-projection",
+      "obligations": [
+        "OR2",
+        "RP2",
+        "CONF"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks"
+        ]
+      },
+      "id": "matching-digest-reason-projection",
+      "obligations": [
+        "OR2",
+        "RP2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks"
+        ]
+      },
+      "id": "matching-digest-projection-even-if-claim-differs",
+      "obligations": [
+        "OR2",
+        "RP2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b2263616e6469646174654f7574636f6d65223a225645524946494544222c2263616e646964617465526561736f6e223a227276722e76302e6469676573745f6d61746368222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224d41544348494e475f5749544e4553535f56414c494441544544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224944454e544954595f4449564552474544222c22737461747573223a224449564552474544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks",
+          "final-identities"
+        ]
+      },
+      "id": "matching-result-but-evidence-identity-differs",
+      "obligations": [
+        "OR2",
+        "RP1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b2263616e6469646174654f7574636f6d65223a225645524946494544222c2263616e646964617465526561736f6e223a227276722e76302e6469676573745f6d61746368222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224e4f5f4d41544348494e475f5749544e455353222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22524553554c545f4449474553545f44495645524745445f4f524947494e414c5f554e56414c494441544544222c22737461747573223a224449564552474544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison"
+        ]
+      },
+      "id": "mismatch-and-contradictory-projection-is-unvalidated",
+      "obligations": [
+        "OR3",
+        "RP1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22524543454950545f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt"
+        ]
+      },
+      "id": "digest-is-syntactically-malformed",
+      "obligations": [
+        "OR1",
+        "BT1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22524543454950545f50524f46494c455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile"
+        ]
+      },
+      "id": "invalid-namespace-even-if-original-withheld",
+      "obligations": [
+        "OR1",
+        "RP1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "invalid-namespace-masked-by-required-dependency",
+      "obligations": [
+        "RR1",
+        "OR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f52454a4543544544222c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "supplied-empty-never-reconstructed",
+      "obligations": [
+        "OR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f52454a4543544544222c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "supplied-malformed-never-reconstructed",
+      "obligations": [
+        "OR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f504153534544222c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "supplied-null-never-reconstructed",
+      "obligations": [
+        "OR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f52454a4543544544222c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "supplied-bom-never-reconstructed",
+      "obligations": [
+        "OR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f52454a4543544544222c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "supplied-duplicate-never-reconstructed",
+      "obligations": [
+        "OR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f504153534544222c22726561736f6e223a224f524947494e414c5f524553554c545f4449474553545f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "supplied-original-wrong-digest",
+      "obligations": [
+        "OR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f504153534544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "supplied-original-projection-precedes-closure",
+      "obligations": [
+        "OR1",
+        "DS1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f524550524553454e544154494f4e5f5245515549524544222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "absent-original-raw-required",
+      "obligations": [
+        "OR4"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a22535550504c4945445f56414c494441544544222c227261774f726967696e616c223a22494e47524553535f504153534544222c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "final-identities"
+        ]
+      },
+      "id": "supplied-valid-required-raw",
+      "obligations": [
+        "OR4"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f504153534544222c22726561736f6e223a224f524947494e414c5f5241575f4449474553545f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "supplied-matches-canonical-but-wrong-required-raw",
+      "obligations": [
+        "OR4"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "missing-raw-original-plus-unavailable-dependency",
+      "obligations": [
+        "RR1",
+        "OR4"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f44454c49564552595f45564944454e43455f5245515549524544222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "matching-digest-cannot-replace-delivery-evidence",
+      "obligations": [
+        "OR4"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224d41544348494e475f5749544e4553535f56414c494441544544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks",
+          "final-identities"
+        ]
+      },
+      "id": "absent-original-with-independent-delivery-evidence",
+      "obligations": [
+        "OR4",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f44454c49564552595f45564944454e43455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "invalid-independent-delivery-evidence",
+      "obligations": [
+        "OR4"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a22494e47524553535f52454a4543544544222c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original"
+        ]
+      },
+      "id": "malformed-supplied-original-before-missing-delivery",
+      "obligations": [
+        "OR1",
+        "OR4"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a224556414c554154494f4e5f4641494c4544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2243414e4449444154455f524553554c545f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result"
+        ]
+      },
+      "id": "candidate-evaluation-output-invalid",
+      "obligations": [
+        "OR2",
+        "RP2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224d41544348494e475f5749544e4553535f56414c494441544544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a6e756c6c2c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a22554e56455249464941424c45222c22726561736f6e436f6465223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks",
+          "final-identities"
+        ]
+      },
+      "id": "absent-result-with-committed-unavailable",
+      "obligations": [
+        "OR2",
+        "CAN1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b2263616e6469646174654f7574636f6d65223a22554e56455249464941424c45222c2263616e646964617465526561736f6e223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224e4f5f4d41544348494e475f5749544e455353222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22524553554c545f4449474553545f44495645524745445f4f524947494e414c5f554e56414c494441544544222c22737461747573223a224449564552474544227d",
+        "resultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a6e756c6c2c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a22554e56455249464941424c45222c22726561736f6e436f6465223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison"
+        ]
+      },
+      "id": "candidate-unverifiable-only",
+      "obligations": [
+        "OR3",
+        "CAN1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22424f4f5453545241505f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap"
+        ]
+      },
+      "id": "absent-bootstrap-plus-dependency-missing",
+      "obligations": [
+        "BT1",
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22424f4f5453545241505f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap"
+        ]
+      },
+      "id": "bad-independent-bootstrap-plus-malformed-schemas",
+      "obligations": [
+        "BT1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22424f4f5453545241505f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap"
+        ]
+      },
+      "id": "package-origin-matching-bytes-cannot-bootstrap",
+      "obligations": [
+        "BT1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks"
+        ]
+      },
+      "id": "trusted-resolver-equivalence",
+      "obligations": [
+        "BT1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22424f4f5453545241505f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap"
+        ]
+      },
+      "id": "trusted-pin-unavailable",
+      "obligations": [
+        "BT1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22424f4f5453545241505f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap"
+        ]
+      },
+      "id": "bootstrap-capability-missing",
+      "obligations": [
+        "BT1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22424f4f5453545241505f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap"
+        ]
+      },
+      "id": "manifest-unavailable-before-schema",
+      "obligations": [
+        "BT1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "wrong-copy-plus-absent-and-schema-error",
+      "obligations": [
+        "BT2",
+        "IN1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22424f4f5453545241505f50494e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement"
+        ]
+      },
+      "id": "self-pinned-bootstrap-plus-malformed-schema",
+      "obligations": [
+        "BT2",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2253454c45435445445f50524f46494c455f4449474553545f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity"
+        ]
+      },
+      "id": "self-pin-plus-bad-profile-digest",
+      "obligations": [
+        "BT2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2250524f46494c455f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest"
+        ]
+      },
+      "id": "wrong-copy-and-malformed-generic-envelope",
+      "obligations": [
+        "BT2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2250524f46494c455f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest"
+        ]
+      },
+      "id": "wrong-copy-and-invalid-manifest-json",
+      "obligations": [
+        "BT2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2253454c45435445445f50524f46494c455f4449474553545f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity"
+        ]
+      },
+      "id": "wrong-copy-and-profile-digest",
+      "obligations": [
+        "BT2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2250524f46494c455f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest"
+        ]
+      },
+      "id": "wrong-copy-and-generic-invalid-and-profile-digest",
+      "obligations": [
+        "BT2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "absent-missing-dependency-masks-malformed-and-unsupported",
+      "obligations": [
+        "RR1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22554e535550504f525445445f50524f46494c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability"
+        ]
+      },
+      "id": "combined-unsupported-profile-is-before-malformed-schema",
+      "obligations": [
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "absent-malformed-before-unsupported",
+      "obligations": [
+        "SC1",
+        "IN1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "absent-unsupported-before-malformed",
+      "obligations": [
+        "SC1",
+        "IN1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2250524553454e545f5041594c4f41445f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors"
+        ]
+      },
+      "id": "absent-missing-payload-masks-malformed-and-projection",
+      "obligations": [
+        "DS1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22554e535550504f525445445f4449414c454354222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities"
+        ]
+      },
+      "id": "absent-unsupported-authenticated",
+      "obligations": [
+        "SC2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22534348454d415f4449414c4543545f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings"
+        ]
+      },
+      "id": "dialect-conflict-beats-unsupported-in-other-document",
+      "obligations": [
+        "SC2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22534348454d415f4449414c4543545f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings"
+        ]
+      },
+      "id": "unbound-dialect",
+      "obligations": [
+        "SC2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks"
+        ]
+      },
+      "id": "manifest-committed-binding-recovers",
+      "obligations": [
+        "SC2",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22534348454d415f4449414c4543545f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings"
+        ]
+      },
+      "id": "untrusted-default-cannot-bind",
+      "obligations": [
+        "SC2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22554e535550504f525445445f4449414c454354222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities"
+        ]
+      },
+      "id": "bound-but-unsupported",
+      "obligations": [
+        "SC2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22534348454d415f4449414c4543545f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings"
+        ]
+      },
+      "id": "malformed-explicit-dialect-cannot-fall-back",
+      "obligations": [
+        "SC2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "untrusted-binding-source",
+      "obligations": [
+        "SC2",
+        "IN1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224e554d455249435f4341504142494c4954595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities"
+        ]
+      },
+      "id": "required-local-numeric-capability-missing",
+      "obligations": [
+        "NUM1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "bad-ingress-beats-missing-numeric-capability",
+      "obligations": [
+        "SC1",
+        "NUM1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "absent-and-malformed-schemas-and-withheld-bad-neighbor",
+      "obligations": [
+        "DS1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-lost-permutation-0",
+      "obligations": [
+        "DS1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-lost-permutation-1",
+      "obligations": [
+        "DS1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-lost-permutation-2",
+      "obligations": [
+        "DS1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-lost-permutation-3",
+      "obligations": [
+        "DS1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-lost-permutation-4",
+      "obligations": [
+        "DS1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-lost-permutation-5",
+      "obligations": [
+        "DS1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-unusable-empty",
+      "obligations": [
+        "DS1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-unusable-null",
+      "obligations": [
+        "DS1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-unusable-status",
+      "obligations": [
+        "DS1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22434c4f535552455f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "withheld-plus-unusable-numeric",
+      "obligations": [
+        "DS1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a225041594c4f41445f4944454e544954595f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure"
+        ]
+      },
+      "id": "absent-and-wrong-resolved-payload-byte",
+      "obligations": [
+        "DS1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "withholding-masks-profile-specific-constraint-failure",
+      "obligations": [
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2250524f46494c455f434f4e53545241494e54535f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints"
+        ]
+      },
+      "id": "restoring-dependency-exposes-profile-specific-constraint",
+      "obligations": [
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "profile-cannot-drop-generic-dependency",
+      "obligations": [
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a225245504f52545f444550454e44454e43595f50494e222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "opted-report-same-stage-missing-and-bad-pin",
+      "obligations": [
+        "RR1",
+        "RP3"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "profile-report-fallback-missing-and-bad-pin",
+      "obligations": [
+        "RR1",
+        "RP3"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2253454c45435445445f50524f46494c455f4449474553545f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity"
+        ]
+      },
+      "id": "opted-report-cannot-override-earlier-gate",
+      "obligations": [
+        "RP3",
+        "BT2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "authenticated-bom-with-original-absent",
+      "obligations": [
+        "IN1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "unpinned-bom-before-parse",
+      "obligations": [
+        "IN1",
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "authenticated-invalid-utf8-with-original-absent",
+      "obligations": [
+        "IN1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "unpinned-invalid-utf8-before-parse",
+      "obligations": [
+        "IN1",
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "authenticated-utf16-with-original-absent",
+      "obligations": [
+        "IN1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "unpinned-utf16-before-parse",
+      "obligations": [
+        "IN1",
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "authenticated-utf16-bom-with-original-absent",
+      "obligations": [
+        "IN1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "unpinned-utf16-bom-before-parse",
+      "obligations": [
+        "IN1",
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "authenticated-lone-surrogate-with-original-absent",
+      "obligations": [
+        "IN1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "unpinned-lone-surrogate-before-parse",
+      "obligations": [
+        "IN1",
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "authenticated-duplicate-key-with-original-absent",
+      "obligations": [
+        "IN1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "unpinned-duplicate-key-before-parse",
+      "obligations": [
+        "IN1",
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "authenticated-duplicate-escaped-with-original-absent",
+      "obligations": [
+        "IN1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "unpinned-duplicate-escaped-before-parse",
+      "obligations": [
+        "IN1",
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress"
+        ]
+      },
+      "id": "authenticated-lone-encoded-surrogate-with-original-absent",
+      "obligations": [
+        "IN1",
+        "SC1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "unpinned-lone-encoded-surrogate-before-parse",
+      "obligations": [
+        "IN1",
+        "RR1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks"
+        ]
+      },
+      "id": "exact-numeric-1",
+      "obligations": [
+        "NUM1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks"
+        ]
+      },
+      "id": "exact-numeric-1.0",
+      "obligations": [
+        "NUM1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks"
+        ]
+      },
+      "id": "exact-numeric-10e-1",
+      "obligations": [
+        "NUM1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints"
+        ]
+      },
+      "id": "exact-numeric-13.0000000000000001",
+      "obligations": [
+        "NUM1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2250524f46494c455f434f4e53545241494e54535f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints"
+        ]
+      },
+      "id": "exact-numeric-1000000000000000000000000",
+      "obligations": [
+        "NUM1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints"
+        ]
+      },
+      "id": "exact-numeric--1",
+      "obligations": [
+        "NUM1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints"
+        ]
+      },
+      "id": "exact-numeric-0.5",
+      "obligations": [
+        "NUM1",
+        "OR2"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b22646973706f736974696f6e223a22474154455f52454a4543544544222c226576616c756174696f6e506572666f726d6564223a747275652c226f726967696e616c436865636b73223a224641494c4544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins",
+          "descriptors",
+          "profile-capability",
+          "schema-ingress",
+          "dialect-bindings",
+          "dialect-capabilities",
+          "constraints",
+          "receipt-profile",
+          "original",
+          "candidate-closure",
+          "evaluate",
+          "candidate-result",
+          "result-comparison",
+          "reconstructed-checks"
+        ]
+      },
+      "id": "raw-schema-lf-pinned-then-decoded",
+      "obligations": [
+        "IN1",
+        "CAN1"
+      ]
+    },
+    {
+      "expected": {
+        "reportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c226f726967696e616c436865636b73223a224e4f545f52454143484544222c227261774f726967696e616c223a224e4f545f504552464f524d4544222c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+        "resultHex": null,
+        "trace": [
+          "receipt",
+          "bootstrap",
+          "manifest",
+          "profile-identity",
+          "bootstrap-agreement",
+          "dependency-pins"
+        ]
+      },
+      "id": "raw-schema-lf-wrong-pin",
+      "obligations": [
+        "IN1",
+        "CAN1"
+      ]
+    }
+  ]
+}
