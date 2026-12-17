@@ -1,0 +1,9 @@
+{
+  "post_number": 8,
+  "id": 77629,
+  "username": "pipavlo82",
+  "created_at": "2026-12-01T19:53:41.963Z",
+  "updated_at": "2026-12-01T19:53:41.963Z",
+  "version": 1,
+  "cooked": "<p>Gary, your question 7 about commitment-only off-chain evaluation is particularly relevant to our VECA research.</p>\n<p>We\u2019ve been exploring scenario-relative obligation coverage, evidence verification and independently recomputed claim authorization, while keeping completeness separate from permission to execute.</p>\n<aside class=\"onebox githubrepo\" data-onebox-src=\"https://github.com/trustless-ai/verifiable-execution-claim-authorization\">\n  <header class=\"source\">\n\n      <a href=\"https://github.com/trustless-ai/verifiable-execution-claim-authorization\" target=\"_blank\" rel=\"noopener nofollow ugc\">github.com</a>\n  </header>\n\n  <article class=\"onebox-body\">\n    <div class=\"github-row\" data-github-private-repo=\"false\">\n  <img width=\"690\" height=\"344\" src=\"https://opengraph.githubassets.com/f5c221563ba3b2c5973ff2adbba59748/trustless-ai/verifiable-execution-claim-authorization\" class=\"thumbnail\">\n\n  <h3><a href=\"https://github.com/trustless-ai/verifiable-execution-claim-authorization\" target=\"_blank\" rel=\"noopener nofollow ugc\">GitHub - trustless-ai/verifiable-execution-claim-authorization: Experimental research on guarantee preservation...</a></h3>\n\n    <p><span class=\"github-repo-description\">Experimental research on guarantee preservation across verifiable AI inference, attestations, execution receipts, and downstream claims.</span></p>\n</div>\n\n  </article>\n\n  <div class=\"onebox-metadata\">\n    \n    \n  </div>\n\n  <div style=\"clear: both\"></div>\n</aside>\n\n<p>I\u2019d be interested in exploring whether an external ERC-8404 verification profile could provide reproducible evaluation of ACCF completeness under a pinned consumer policy.</p>"
+}

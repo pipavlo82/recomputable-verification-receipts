@@ -1,0 +1,4 @@
+# Preserve every byte of the sealed archive and its extracted members.
+package/** -text !eol
+evidence/** -text !eol
+*.zip binary

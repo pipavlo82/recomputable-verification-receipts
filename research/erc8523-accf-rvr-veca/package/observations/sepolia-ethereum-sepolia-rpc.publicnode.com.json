@@ -1,0 +1,348 @@
+[
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_chainId",
+      "params": []
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "result": "0xaa36a7",
+      "id": 1
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0xbae788",
+        false
+      ]
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "hash": "0x2c95d3591cf332410b0ef0363b34c9507107c81d340faa56a55ea8568fb12af5",
+        "parentHash": "0xd813f3bfe0792832724e8b01647af14b04b2e03fbe27bae43a9b4f756173a62d",
+        "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+        "miner": "0x8f614cdb61e37b6f18d9705942c93fa86b04d711",
+        "stateRoot": "0xdcb736ac6a5aa1d832e9fe8e5dc23a9e13bf18513b56cafbe940074621b32af9",
+        "transactionsRoot": "0xd814bd5b5696aa1a94e5f9079de595150e7e82c9290acdb3d9e34db1fbf43013",
+        "receiptsRoot": "0xbdbcce8b15cdced894763a76d2e5338ce1ecdc4cf2563506dbce7a322219651f",
+        "logsBloom": "0x8832540cf094d4901ed17952812310b048480444c18094d3529a2b848103ad404c92404210222e063601808a21bd62f9e839cc254082263900119f80600d2c42088455416adc620ce8002a4e82082638151fb868a004892a08252508841c96614314a602aab220203022004330a81848463a78c343267ab000a0c831411d0cc2e2500a20085e4e48b39615002214401c4137094521821e78209f52451440461c4020b20820241c090a092130c709500c0293124812c4000ac9c8656b01413641680a11130788108c044fd036a91206204f9625727008b2b06080416100f970c204a4208900a15b30c8a21688620268982e9a43009c2140c280136b3e80220401",
+        "difficulty": "0x0",
+        "number": "0xbae788",
+        "gasLimit": "0xbebc200",
+        "gasUsed": "0x15a089c",
+        "timestamp": "0x6b0e7f58",
+        "extraData": "0x6275696c6465722e6e666c6169672e657468",
+        "mixHash": "0x84e6810a9c9a8023a6279a9be6e83bc8eb51e6295348d964223f01fb79292845",
+        "nonce": "0x0000000000000000",
+        "baseFeePerGas": "0x8",
+        "withdrawalsRoot": "0xa0ca85dd79170a30b4432d8e028ffb1ef102e64ad9676f3da58346ee2fd54114",
+        "blobGasUsed": "0x1e0000",
+        "excessBlobGas": "0xf640000",
+        "parentBeaconBlockRoot": "0x4928df193b1016ef8f7f51ac4adfac72f681f4142b5636c7455260f882d12aec",
+        "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "blockAccessListHash": "0xdf1de9f9ff00364ba6e5fc3e660f98710e57645b323900c0388d91d2dd0e2d26",
+        "slotNumber": "0xb2802a",
+        "size": "0xd2a7",
+        "uncles": [],
+        "transactions": [
+          "0xb23d544843b8402a5d29050cf03b95b2b8cbad0bdf0385d714dc3751543537e4",
+          "0xcf0d8e9cb128077878ec19a57b32701650bf0d58cd4c9b83e9ae9c42d4b26f78",
+          "0xcc04e6544806c2672d929193cba021a656d52a6791308b92a21c331e7dc1c773",
+          "0x9eecdbabaf98e8573ce15066a9a1828020b5a7d58e71fcf3e0f9278e70d96d9a",
+          "0xd9563d5aebc7f456cd6509bfd1403ba1c2e97a1cc850a3cbc996d41e49f01c47",
+          "0xa4d01fc2f66d698a662450eb8c6107f3d5ef3b93f2f083b187c081338ef2d33e",
+          "0x5a2f106cabb6b869f65f12d25f1c92678f0137c3f661ceb1dbc603f4f03e1e54",
+          "0x7749835217bb5ccba31370eb5477b276389e93cc0a59874a4c1a180ace30fa86",
+          "0x3cbf4166a766528931dc70541bd7310f70403fc7d35b4514527013caad3c7ef3",
+          "0x26f787fb2b4d0ee4a2ec2e5a9356205bc34d23137d659d7b9c9024af395b0248",
+          "0x94e50ddd8888d4f01f62ae9c811c99c475b38948409d0046ac8c1f83790aa094",
+          "0xf7fdb8b288700950ad51ff682bc5e620deaf7aa7fb9f962158d6c55bcd541214",
+          "0xee8a240fd0dfdcff8307a63a7fd702fa74087d56fac270cf4df42248825fd3f0",
+          "0xc155d2902083387a1cac5b233e51e3d1287503c575483b7e91728a938c9d7572",
+          "0x84dd31d2877ba80614ce407d2bdc9c6d8d22bc28634be9119a2419832e9dd7a7",
+          "0x932859225c0a35d0bcc5bd492ffd0f607916612c8432cf73b6941d90ee54d05c",
+          "0xfdf584bf6e50a8a9c66e95df6a81f48de90d7aab0634262fa06efefd80c3bf11",
+          "0x93228d1d651e457c8ffe27d6927e41a9945f65dd92a79c3a7a76a51bdc46376e",
+          "0x5d7a2f82db7fb3f47d78b1e83fe52f018fe1902de99807373a916933250c89ef",
+          "0xb919e6b705384812c926e5bf80c945eca680d531d672264098d6003cb0183037",
+          "0xa6860f2753cf80e281f0092d9ab10ae846acff37b070b11f50e5b976c6714e47",
+          "0x3874cde8452cac6719b3e93e7468aaab4b61f4b29537fd8d5d20515c88701407",
+          "0x884fc4296536b08d185776b5b18033bb39120cbb581d2553b1b9a75f564ab6e9",
+          "0xc0c85c38f684c1fecb15fbe52d0d7ed42c979885eada777a7b80cd674dda4e4f",
+          "0x52046d8e88dc51b80a1b766520bd3be4525a7939bb0321ef9216fd02a37f45e5",
+          "0x5f1c6c0d5102ebd5470c94e0054f0904a520f884745342d579a3b1b4112b530e",
+          "0x3b8af22f5d2682eda6dcc0914dc02ccd69a979853fb436eb3456590ea341f931",
+          "0xfa0b6b4ffb722e17017b2774cc158a6c72bddb5cddd46a88ef88eb18a481b4ab",
+          "0xbfd289c5cf15849b2fe0a0d2a383d8e4f7b7ed44444eeaed9ea5b03b5cc3d9d2",
+          "0x018d4d6cffe03f4ae5cf112f3c38818cfaaa45a5e6a519ffc124b054d52e3acb",
+          "0xa65208aa35c516e259037c834aec37ea36440ec0bbc8b52884269442d3867255",
+          "0x8160301c5d8ca75afac29dff80538f145b54bfff6da1469487c5c940e97b03eb",
+          "0x0117d6f2add43c76527b413554b8c5407c1ad1e7c2e7535e8b4ca99fa441d7b3",
+          "0xded87214731b8e5fa9ba21764e4eac98ddc61d5965f1471442efa9ee854524fe",
+          "0x6dc78a1dc56d9f94bb9922969e9fe69f73b61efc4395fd260c6f208c6ed5f2ad",
+          "0x0a351865faa17d3467c968dfe8c7fc5c471425862bfcd5fa8fbbb9decd746bb5",
+          "0x9a28ad5854dd3ce21ddbfe5265603bf8f4ae12164ceae13c4636f34dfe6a58f0",
+          "0xd5a18934be9e3fe7e91f10ad3fc3220e99dd0df391d37019ac19ef626e62d5b1",
+          "0x4332427b4fff5b066e1a0016144f44972db4f140bdcb8c4b85bb5f1478598773",
+          "0xb5710b2b1b501b1d3f5458540e920c8b918a8312ef6db6c2809e09ffddd1c420",
+          "0xebcb12a47b8ff8355bb99b31aa45bd3f3dcbbec88eaad3baf4ea4c086324d15c",
+          "0xb68658d04575be5dc52f4f5c811027026b751f2a11e5d3d7d536c9cc3b0dcecb",
+          "0xb9b301ad24b4d7ae5225ef0253663e5e321b0395128d0aef08ba658b7f4dabd3",
+          "0x32cb8c96e9460ffd554018c9c4d287da338287d28f68a2d56e4ddb96fbef68f7",
+          "0x333ab68f25b62221c4d73795227b4499e783a3be82cb4112aad5e3099f5056e5",
+          "0x0a61b8d2a02a065ac96cb84fec71a9d354246c38670976c6ab62370f862cdd5a",
+          "0x7d416c16db89680cc0a8644d463771487e945e8753f6625bc21b55953337fe05",
+          "0x10a7f4b20384806cdc368af6ce7dbeb253279a14bb833e9746fc408613e8485d",
+          "0x3de3eff3dd441f502922c86240803dfb1bac3baeaa860b081eb2867da2a42013",
+          "0xd231b8b9cea41f4c2cc2fed9a784a046916b67f8a12c96797da3bcc3f460750f",
+          "0xbda18063e8bd6f370381a1c16053b87a128319085109f80a7884dcc0eb86d44e",
+          "0xe7f32169d042c7909b0f897601506bb861f23fa789a9cb1b162433d2451121e9",
+          "0x7a065e03d84d3e8f7dd17badb85d61a4f3e8304ff7480f6828c8dd9c08bce6a6",
+          "0x6d477b2eaaa0b879fce5e40d8c26cc86df53251a3cb49bf95a9a550e14ff164d",
+          "0x031bf48218df4ad7289a6e18150603e59d136d5fb07d27eb90b1db8268fc06c2",
+          "0x041b21a748e5bc1e35d923e8df446319fcf92e2fe0ec23a5c9f3988f614ce024",
+          "0xa476358963d27d8298f9d254ab765702a5a91da1aaacb7ce6da4651fc43ecc1f",
+          "0x6f20997a52f4771e18bbafc9a410aef4490081eb47d0a08734f8e4fd0744db64",
+          "0xd02143e5015d0f0c1eb163377c3c0fe699ca646fae3406a5d245b205a2c98caf",
+          "0x77c813e99e804d0bf96a40e54db97d258e2469dd93c8250838884aa8ec853664",
+          "0xb2c7800168822a8269634e55631c7f78509a17ce84b01a622b5a8005c76da929",
+          "0x2da715b711d9531cd2596383d3b8d1c0f1ceb6252d92d757b29bd48af1a724ae",
+          "0x3dc8f110c4b958cdf87af46c38958f800a0e2d306598d99d48665232961d9b5e",
+          "0xd2d8961281a0e382e85e630557c39b04e9c8115b7075807652a1018de9f129eb",
+          "0xcceba52a7e8ad683c800595d79fe4c77cc5de7f23ea8c29a3f9f55372cd8b85d",
+          "0xe4cfc5865c48021751762eef361e1a1ba5aca908c2e790924ebf886ee4366843",
+          "0xf65a69b28e7310dd9f3dfdd0f537f5685c16b628719bca6b256f644c2decd40a",
+          "0xcdd81434ea161aefb10b179bf2842c8b0069e38bf9e3413be5182674f33565e0",
+          "0xc427cae4baf5538316d965c6295a7cebebd5562156ab31b941d7a9f569e5e71f",
+          "0x1fa504d8e08cccb5080bbcfdbf8c4f5397470b4b37923f0f47410c0c0b658820",
+          "0x488e30ab2764f33cb72212e4c5d763f94ba4321775e20c33c7efb0cff707ecf3",
+          "0xb0799432800fbcbf9a1cb6b4ab53405bf7ee0b2ca135c50b2eb948f451c7678b",
+          "0x161c780b08031ea1e2723bfc95bb1c4aaa70b98103a401d2712db57b0be954e0",
+          "0x5732897993b35b8234ace9e71973244411ee1de79f74538cfee2505ccc2b036e",
+          "0xb777a303e4dca519cb5f4681288d4f5d2a5345a58fc5e51d02a1540cc07d14ef"
+        ],
+        "withdrawals": [
+          {
+            "index": "0x8d3f7e8",
+            "validatorIndex": "0x10000000008",
+            "address": "0x9b7e335088762ad8061c04d08c37902abc8acb87",
+            "amount": "0xa87b5d"
+          },
+          {
+            "index": "0x8d3f7e9",
+            "validatorIndex": "0x191",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x34edc"
+          },
+          {
+            "index": "0x8d3f7ea",
+            "validatorIndex": "0x192",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x25918"
+          },
+          {
+            "index": "0x8d3f7eb",
+            "validatorIndex": "0x193",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x31e84"
+          },
+          {
+            "index": "0x8d3f7ec",
+            "validatorIndex": "0x194",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x31e84"
+          },
+          {
+            "index": "0x8d3f7ed",
+            "validatorIndex": "0x195",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x31e84"
+          },
+          {
+            "index": "0x8d3f7ee",
+            "validatorIndex": "0x196",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x31e84"
+          },
+          {
+            "index": "0x8d3f7ef",
+            "validatorIndex": "0x197",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x31e84"
+          },
+          {
+            "index": "0x8d3f7f0",
+            "validatorIndex": "0x198",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x34edc"
+          },
+          {
+            "index": "0x8d3f7f1",
+            "validatorIndex": "0x199",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x34b24"
+          },
+          {
+            "index": "0x8d3f7f2",
+            "validatorIndex": "0x19a",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x34b24"
+          },
+          {
+            "index": "0x8d3f7f3",
+            "validatorIndex": "0x19b",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x31e84"
+          },
+          {
+            "index": "0x8d3f7f4",
+            "validatorIndex": "0x19c",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x31e84"
+          },
+          {
+            "index": "0x8d3f7f5",
+            "validatorIndex": "0x19d",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x31e84"
+          },
+          {
+            "index": "0x8d3f7f6",
+            "validatorIndex": "0x19e",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x34b24"
+          },
+          {
+            "index": "0x8d3f7f7",
+            "validatorIndex": "0x19f",
+            "address": "0x25c4a76e7d118705e7ea2e9b7d8c59930d8acd3b",
+            "amount": "0x31e84"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_getCode",
+      "params": [
+        "0xf956ae3E42BA243d643ab390163a8d20B1591f52",
+        {
+          "blockHash": "0x2c95d3591cf332410b0ef0363b34c9507107c81d340faa56a55ea8568fb12af5",
+          "requireCanonical": true
+        }
+      ]
+    },
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_call",
+      "params": [
+        {
+          "to": "0xf956ae3E42BA243d643ab390163a8d20B1591f52",
+          "data": "0xd6900c30ed5cd61e871b7ee2a528a5c3558a8d4652bcf8a58a44a58f5119755e279f44b012a3c0a5e40ff7bfe93d794b29b2982428fd0be173d96d6f3c74fc0b4c4f8859"
+        },
+        {
+          "blockHash": "0x2c95d3591cf332410b0ef0363b34c9507107c81d340faa56a55ea8568fb12af5",
+          "requireCanonical": true
+        }
+      ]
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": "0x000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006b0e7f580000000000000000000000000000000000000000000000000000000000000000919b3ba36dbb9ef825b009190ab6f334bf52764c6c5217f91cc453398e00b09c"
+    }
+  },
+  {
+    "unit": "alpha",
+    "matchesRecordedReceipt": true
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_call",
+      "params": [
+        {
+          "to": "0xf956ae3E42BA243d643ab390163a8d20B1591f52",
+          "data": "0xd6900c308d157d4077fa2cc95396f2f0cc5e40c4cd588b88f6378720c98c2b3f1c84f56112a3c0a5e40ff7bfe93d794b29b2982428fd0be173d96d6f3c74fc0b4c4f8859"
+        },
+        {
+          "blockHash": "0x2c95d3591cf332410b0ef0363b34c9507107c81d340faa56a55ea8568fb12af5",
+          "requireCanonical": true
+        }
+      ]
+    },
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "unit": "beta",
+    "matchesRecordedReceipt": false
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_call",
+      "params": [
+        {
+          "to": "0xf956ae3E42BA243d643ab390163a8d20B1591f52",
+          "data": "0xd6900c30aa519ce9ed66677bbd342fa6d4cb7ffd7ffe12a044c0d0f944b9f1394732fd6912a3c0a5e40ff7bfe93d794b29b2982428fd0be173d96d6f3c74fc0b4c4f8859"
+        },
+        {
+          "blockHash": "0x2c95d3591cf332410b0ef0363b34c9507107c81d340faa56a55ea8568fb12af5",
+          "requireCanonical": true
+        }
+      ]
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": "0x000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000050000000000000000000000000000000000000000000000000000000000000110000000000000000000000000000000000000000000000000000000006b0e7f580000000000000000000000000000000000000000000000000000000007ffffff7e2ebee2ed18aad191f679456a545072e47c9dded5d16bee4e9a5556e9d6d7c0"
+    }
+  },
+  {
+    "unit": "child",
+    "matchesRecordedReceipt": true
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_call",
+      "params": [
+        {
+          "to": "0xf956ae3E42BA243d643ab390163a8d20B1591f52",
+          "data": "0xd6900c3053bedba3abfce213a00240c424444547496d8dea9a6752f228624d0fd62e93e012a3c0a5e40ff7bfe93d794b29b2982428fd0be173d96d6f3c74fc0b4c4f8859"
+        },
+        {
+          "blockHash": "0x2c95d3591cf332410b0ef0363b34c9507107c81d340faa56a55ea8568fb12af5",
+          "requireCanonical": true
+        }
+      ]
+    },
+    "response": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": "0x000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000001000000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000006b0e7f5800000000000000000000000000000000000000000000000000000000000000000c3513535b6efb7c2454c8e2022ee0ef4404f501e02dba30a16ba9147f5cb8df"
+    }
+  },
+  {
+    "unit": "group",
+    "matchesRecordedReceipt": true
+  }
+]

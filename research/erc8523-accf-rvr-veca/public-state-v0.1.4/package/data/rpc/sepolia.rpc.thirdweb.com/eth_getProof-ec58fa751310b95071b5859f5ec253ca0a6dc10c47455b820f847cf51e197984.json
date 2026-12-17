@@ -1,0 +1,1 @@
+{"answer":{"error":{"code":-32005,"message":"Rate limit exceeded. Upgrade your plan at https://thirdweb.com/pricing"},"id":null,"jsonrpc":"2.0"},"host":"sepolia.rpc.thirdweb.com","http":429,"method":"eth_getProof","params":["0xbf278260e683d35f81476826037aebdd69263ec2",[],{"blockHash":"0x7722120612c41d75d633bdea522d82fc934df60d5968912d80ec93ddf3b6bf0b","requireCanonical":true}]}

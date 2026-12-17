@@ -1,0 +1,785 @@
+{
+  "age-after": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "c90bd507c161e60d0a2f4de1c7c98877a208c25ff025e7d4ccfc55c6809703f8",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "a1b50b563d7c810877f22f5a120b81826fcfdf17e213861eb9270f67623f65b1",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000051",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "a1b50b563d7c810877f22f5a120b81826fcfdf17e213861eb9270f67623f65b1"
+  },
+  "age-at": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "c90bd507c161e60d0a2f4de1c7c98877a208c25ff025e7d4ccfc55c6809703f8",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "fa7171da6683f4efec446c6c454da645c4b2f9f2cc8f14c9f917431190a2048f",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000050",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "fa7171da6683f4efec446c6c454da645c4b2f9f2cc8f14c9f917431190a2048f"
+  },
+  "axis-conflict": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "191e1ff46e23e49246ac7e7a3a9c940c29157fcd2b9b9ac08405eba59ab5833b",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "e186670ea904cc0930de130b45d4a71f7ab4649542c6556ba2108526462223a8",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "e186670ea904cc0930de130b45d4a71f7ab4649542c6556ba2108526462223a8"
+  },
+  "axis-priority": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "98f23b8349af54f250725c8df2fb2f7490e7204f6a8a693fe3169c378a271c1e",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "4744503179a8716c9726250752ed595eb6ff2e835e778fc7dfe41b6ad7e11071",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x4001230ab97c3ecb3f7832f2ab07c88b61094f598b909df22a7166cadcbbf341",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "4744503179a8716c9726250752ed595eb6ff2e835e778fc7dfe41b6ad7e11071"
+  },
+  "complete": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "844a16ec21e377a3a896b4dce9256f1e4816669025bae530e5e6acb5f5d73f20",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "5a1e9084cf03de53910ee569139cdb8663e804b69c6983ab83ecc828dd1ba0ac",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "5a1e9084cf03de53910ee569139cdb8663e804b69c6983ab83ecc828dd1ba0ac"
+  },
+  "expiry-at": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "844a16ec21e377a3a896b4dce9256f1e4816669025bae530e5e6acb5f5d73f20",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "414636f3333fbcaa62035bdd4b663141280913dcfb768bb6b72f3a3e206a2ded",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1807776000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "414636f3333fbcaa62035bdd4b663141280913dcfb768bb6b72f3a3e206a2ded"
+  },
+  "expiry-before": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "844a16ec21e377a3a896b4dce9256f1e4816669025bae530e5e6acb5f5d73f20",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "81c97dbe9b520dc370bb5d91d11b1c75c7d26e0a7152f31c4848b4e2cf529d90",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1807775999",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "81c97dbe9b520dc370bb5d91d11b1c75c7d26e0a7152f31c4848b4e2cf529d90"
+  },
+  "grant-after": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "9857ee8091d4b035d87feeda9a85d226c42468dc0c46ee78c6d3ba117b10bb77",
+      "authorizationRevision": "1",
+      "block": "1",
+      "captureDigest": "ddb0eeee1418d2792dfbe0ec0eb18c1f210ff92fd2d94b020a718d36e5f5b67c",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000101",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "ddb0eeee1418d2792dfbe0ec0eb18c1f210ff92fd2d94b020a718d36e5f5b67c"
+  },
+  "grant-at": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "9857ee8091d4b035d87feeda9a85d226c42468dc0c46ee78c6d3ba117b10bb77",
+      "authorizationRevision": "1",
+      "block": "1",
+      "captureDigest": "ee7e1f231edd961d7cf561d8bae3f7a77a2dbc9d85e20e00309b2bb85c0c0a2b",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000100",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "ee7e1f231edd961d7cf561d8bae3f7a77a2dbc9d85e20e00309b2bb85c0c0a2b"
+  },
+  "live-error": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "b2c70ab7214811835848132303dbaae86191893392d611335a699ec4416657a3",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "db1857eb1ccfc542b5fb497c185c19676b5cbb3ec1a4dc0586dfd9f8ee1dcab3",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "db1857eb1ccfc542b5fb497c185c19676b5cbb3ec1a4dc0586dfd9f8ee1dcab3"
+  },
+  "live-expiry": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "f5d2ade93e3eb7719cfeceb3ac2b45747877e5a21c2e38a1495d0997e3874171",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "0d86eb77c2eab55dc3d34caae1f919ec4525c7b85325910fb00c85bb7442782c",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "0d86eb77c2eab55dc3d34caae1f919ec4525c7b85325910fb00c85bb7442782c"
+  },
+  "live-lapsed": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "64f798691aefa6f7ecd92ede253c15a89fb39f73cbaba6b18bb1aecab082cefd",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "b2f22aa2bc49f43ec1e6ecc0536cee5ed3dee9c6fdbe9f249e4480aa930e1b32",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "b2f22aa2bc49f43ec1e6ecc0536cee5ed3dee9c6fdbe9f249e4480aa930e1b32"
+  },
+  "live-negative": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "cd7df37adf3a752a7322ad4ef74002ceb56dcc994b55d902c34b44cace9089e0",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "30345b14c22dd60d2ef619f0233f2b5d02d8c16e347b58e75958f0a509c4f630",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "30345b14c22dd60d2ef619f0233f2b5d02d8c16e347b58e75958f0a509c4f630"
+  },
+  "live-support": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "4d5ba856184ad56834158b7f5e4aec75dde51f9086655a97897810dc152a6b7c",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "b046c5b43bce2920d2a3d311d9b86ba731e95610ec6b36fbd232dc265909f267",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "b046c5b43bce2920d2a3d311d9b86ba731e95610ec6b36fbd232dc265909f267"
+  },
+  "live-unknown": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "4222b0f0ce64549da414bdb5d86c5054fee6ad557f11669fc0903b27c6d357f7",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "0847515b76f58d526595774de9cc1aac701307f4800d66517befa5e674a15367",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "0847515b76f58d526595774de9cc1aac701307f4800d66517befa5e674a15367"
+  },
+  "missing": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "75ea3b8c6d1dab423d607686aa53cb0aac7b17144e8f57f7d86ae7535b3dba7b",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "723e67366c795cd1c8fb0a96b1ca26630120c9bb178f7205a41c67c124d4d70c",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "723e67366c795cd1c8fb0a96b1ca26630120c9bb178f7205a41c67c124d4d70c"
+  },
+  "native-overdue": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "2fd831447982141ac5c303608369546ff2c96173c980d60153d96826a1e36059",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "abd7ec08d2a0114290bfa6dc003bee4b5da83228a81a68c43509b378cb34e0b7",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xdb00c79f434940ac87dac9816e31904af57307986d634d8697577146e9556989",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1802592000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "abd7ec08d2a0114290bfa6dc003bee4b5da83228a81a68c43509b378cb34e0b7"
+  },
+  "native-resumed": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "2fd831447982141ac5c303608369546ff2c96173c980d60153d96826a1e36059",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "7b92e611584f6223cdbdc6b716d6873e93b58e96ceda278841d5aa561e59babc",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xdb00c79f434940ac87dac9816e31904af57307986d634d8697577146e9556989",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "7b92e611584f6223cdbdc6b716d6873e93b58e96ceda278841d5aa561e59babc"
+  },
+  "native-revoked": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "cf0d02e01b038610491d2288009936d404dc360bd63be8ced9c735b8eb5c9448",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "400bf679d053b8413b0890ce603153ad013dd39f891dda1bbf2855210c16d7c2",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xdb00c79f434940ac87dac9816e31904af57307986d634d8697577146e9556989",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1802592000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "400bf679d053b8413b0890ce603153ad013dd39f891dda1bbf2855210c16d7c2"
+  },
+  "native-suspended": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "2b7cffba87f5d3215ae9dd4cf17fa6e4355b9e781051ba008472ab624e7fd59b",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "bad2dd275db0d8c57b0be89ff0ee669a9781e7bedf595b400b3870829499d708",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xdb00c79f434940ac87dac9816e31904af57307986d634d8697577146e9556989",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "bad2dd275db0d8c57b0be89ff0ee669a9781e7bedf595b400b3870829499d708"
+  },
+  "native-three": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "2fd831447982141ac5c303608369546ff2c96173c980d60153d96826a1e36059",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "7b92e611584f6223cdbdc6b716d6873e93b58e96ceda278841d5aa561e59babc",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xdb00c79f434940ac87dac9816e31904af57307986d634d8697577146e9556989",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "7b92e611584f6223cdbdc6b716d6873e93b58e96ceda278841d5aa561e59babc"
+  },
+  "negative-open": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "91406f1bb4e2382f47a7c60c97204b26c5fca732dd975544ad3a6601b93a5aaa",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "5c289dfb48104e081da3dd07a50e0c336132bf7ed0844261d5e5117a94ff704a",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "5c289dfb48104e081da3dd07a50e0c336132bf7ed0844261d5e5117a94ff704a"
+  },
+  "require-unanimous": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "9d922813b51dd304c2914dba5aa31e6bcb8b2bd261aba28ae0e555236e987cf2",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "0ee82e9c56ffdbba799a095892e2723794668dfcdde946066563389adb8d54ed",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x379d94795846828789740520ebbfb08e13c3491614e7534e00ad1d626e440351",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "0ee82e9c56ffdbba799a095892e2723794668dfcdde946066563389adb8d54ed"
+  },
+  "revision-changed": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "917e13683519a3e9af73b25e5590f726d5d7835b2cc02fcfa7d74b63706a2972",
+      "authorizationRevision": "1",
+      "block": "1",
+      "captureDigest": "4024a08bb636572628353a35c049da8485ff7d12c378ec66e0fe1ffaa63ecd31",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "4024a08bb636572628353a35c049da8485ff7d12c378ec66e0fe1ffaa63ecd31"
+  },
+  "revoked-negative": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "e2859d2290d6c3f6794b6142626cf798e6b1b87e2b3670b2868d851d5ab68adc",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "a9063f7e9ae78f8f01a67a8198877f532f056ca6e4edfc4eb78ea4aa9d8e83e5",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "a9063f7e9ae78f8f01a67a8198877f532f056ca6e4edfc4eb78ea4aa9d8e83e5"
+  },
+  "snapshot": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "a5fa15396afe25f37fdd1f778e29611df9f404259b2cd1dce693f1a1c82ffc5e",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "4436aff9706a3bb115f334cf6d1548575397af4c4d6d8a5609cf1e3705e7b439",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0xcc32ab8bc7f1d0651029e79937766245a7d4e413801f448e214258b41ccb7b41",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "4436aff9706a3bb115f334cf6d1548575397af4c4d6d8a5609cf1e3705e7b439"
+  },
+  "snapshot-negative": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "2945d156ad0e5393cc4747f7eb2b2e064726adbe4884dd28fb91a317523fe844",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "79116b549025c1c63ca88ff20958f46c561c35b37516fd2c9948aa2c8eac4c19",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x4001230ab97c3ecb3f7832f2ab07c88b61094f598b909df22a7166cadcbbf341",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000000",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "79116b549025c1c63ca88ff20958f46c561c35b37516fd2c9948aa2c8eac4c19"
+  },
+  "window-after": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "dec79c8cd77c5866ea08822a62e30e86590ffc3f70fb4eba66ce6c111c28ae05",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "43d5d400da959dba25e6e6bacc9988c8eb2071955f0c931da749c7d0d269b25b",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000021",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "43d5d400da959dba25e6e6bacc9988c8eb2071955f0c931da749c7d0d269b25b"
+  },
+  "window-at": {
+    "claim": {
+      "accfProfile": "0x6a66bd0e91897658aa95e4b9b1b72a3cf7f11ef845c7c5e7c0957f8a1582e293",
+      "allocationSha256": "dec79c8cd77c5866ea08822a62e30e86590ffc3f70fb4eba66ce6c111c28ae05",
+      "authorizationRevision": "0",
+      "block": "1",
+      "captureDigest": "8c20841c32cf3bb9c2ce2b316719214fe7e376677fb87a87c552ff46680cb002",
+      "chain": "31337",
+      "kind": "accf.cell-complete.v0.1.4",
+      "policy": "0x2761c627ec7a17e62b3e62ee275c7b2c0382a25f4291bcc0df95350661bf2d25",
+      "registries": [
+        "0x5615deb798bb3e4dfa0139dfa1b3d433cc23b72f",
+        "0x2e234dae75c793f67a35089c9d99245e1c58470b",
+        "0xf62849f9a0b5bf2913b396098f7c7019b51a820a"
+      ],
+      "runtimeHashes": [
+        "0xf8750d65b2e5d7a1980257c2745d19f5c3faad4ed9d3676df53910cf7019de39",
+        "0x69b65bbd3e7879316aa4b4f416579ede84442c94a97ca81143c22eed93ec1300",
+        "0xcaa6a672fdb1eb7fb3202f727568a9f70834d9f7cbbd62038b8f992dc6490216"
+      ],
+      "timepoint": "1800000020",
+      "unit": "0xfda6545ac8b58d1659c77d6083f1bf3e58609407c801891a9f92044562d88ab7"
+    },
+    "kind": "caller-pinned-local-evm-readset-v1",
+    "profile": "16577c534edaba05fc7f8685c98b6d967e989b2f25f14423f48d80088d56f1b2",
+    "readsetDigest": "8c20841c32cf3bb9c2ce2b316719214fe7e376677fb87a87c552ff46680cb002"
+  }
+}
