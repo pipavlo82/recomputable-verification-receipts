@@ -1,0 +1,848 @@
+{
+  "archive_manifest_counts": {
+    "readers": 6,
+    "task": 14
+  },
+  "jsonschema": "4.26.0",
+  "private_evidence_sha256": "14f80f059878af52a43aa98590e617459ec6973986d25fc8c3d013aa1619e56a",
+  "python": "3.12.10",
+  "rows": [
+    {
+      "bytes": 300,
+      "equal": true,
+      "mode": "normal",
+      "pair": 1,
+      "reader": "r1",
+      "report": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "16b7b84dc492fe551168ef2ec7675267e903cdc247e4ed2d82443c96d614bfde"
+    },
+    {
+      "bytes": 309,
+      "equal": true,
+      "mode": "normal",
+      "pair": 2,
+      "reader": "r1",
+      "report": {
+        "diagnostics": {
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.v0.digest_mismatch",
+          "resultDigest": "ac7f3f6b9c3bec1535192980c056e80998b2c0cafa6bfc23933818f27bb8a030"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "57ca3e6d6931ba601643f18deaefac97123c05bd199d5ef8fd204739aa9b5311"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "normal",
+      "pair": 3,
+      "reader": "r1",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 184,
+      "equal": true,
+      "mode": "normal",
+      "pair": 4,
+      "reader": "r1",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null,
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "b2d80589206e6f8fc3423349452fb3d3f45586a81768a19cf6be1fce103f72b7"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "normal",
+      "pair": 5,
+      "reader": "r1",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 300,
+      "equal": true,
+      "mode": "normal",
+      "pair": 1,
+      "reader": "r2",
+      "report": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "16b7b84dc492fe551168ef2ec7675267e903cdc247e4ed2d82443c96d614bfde"
+    },
+    {
+      "bytes": 309,
+      "equal": true,
+      "mode": "normal",
+      "pair": 2,
+      "reader": "r2",
+      "report": {
+        "diagnostics": {
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.v0.digest_mismatch",
+          "resultDigest": "ac7f3f6b9c3bec1535192980c056e80998b2c0cafa6bfc23933818f27bb8a030"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "57ca3e6d6931ba601643f18deaefac97123c05bd199d5ef8fd204739aa9b5311"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "normal",
+      "pair": 3,
+      "reader": "r2",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 184,
+      "equal": true,
+      "mode": "normal",
+      "pair": 4,
+      "reader": "r2",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null,
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "b2d80589206e6f8fc3423349452fb3d3f45586a81768a19cf6be1fce103f72b7"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "normal",
+      "pair": 5,
+      "reader": "r2",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 300,
+      "equal": true,
+      "mode": "normal",
+      "pair": 1,
+      "reader": "r3",
+      "report": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "16b7b84dc492fe551168ef2ec7675267e903cdc247e4ed2d82443c96d614bfde"
+    },
+    {
+      "bytes": 309,
+      "equal": true,
+      "mode": "normal",
+      "pair": 2,
+      "reader": "r3",
+      "report": {
+        "diagnostics": {
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.v0.digest_mismatch",
+          "resultDigest": "ac7f3f6b9c3bec1535192980c056e80998b2c0cafa6bfc23933818f27bb8a030"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "57ca3e6d6931ba601643f18deaefac97123c05bd199d5ef8fd204739aa9b5311"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "normal",
+      "pair": 3,
+      "reader": "r3",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 184,
+      "equal": true,
+      "mode": "normal",
+      "pair": 4,
+      "reader": "r3",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null,
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "b2d80589206e6f8fc3423349452fb3d3f45586a81768a19cf6be1fce103f72b7"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "normal",
+      "pair": 5,
+      "reader": "r3",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 300,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 1,
+      "reader": "r1",
+      "report": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "16b7b84dc492fe551168ef2ec7675267e903cdc247e4ed2d82443c96d614bfde"
+    },
+    {
+      "bytes": 309,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 2,
+      "reader": "r1",
+      "report": {
+        "diagnostics": {
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.v0.digest_mismatch",
+          "resultDigest": "ac7f3f6b9c3bec1535192980c056e80998b2c0cafa6bfc23933818f27bb8a030"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "57ca3e6d6931ba601643f18deaefac97123c05bd199d5ef8fd204739aa9b5311"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 3,
+      "reader": "r1",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 184,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 4,
+      "reader": "r1",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null,
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "b2d80589206e6f8fc3423349452fb3d3f45586a81768a19cf6be1fce103f72b7"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 5,
+      "reader": "r1",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 300,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 1,
+      "reader": "r2",
+      "report": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "16b7b84dc492fe551168ef2ec7675267e903cdc247e4ed2d82443c96d614bfde"
+    },
+    {
+      "bytes": 309,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 2,
+      "reader": "r2",
+      "report": {
+        "diagnostics": {
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.v0.digest_mismatch",
+          "resultDigest": "ac7f3f6b9c3bec1535192980c056e80998b2c0cafa6bfc23933818f27bb8a030"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "57ca3e6d6931ba601643f18deaefac97123c05bd199d5ef8fd204739aa9b5311"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 3,
+      "reader": "r2",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 184,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 4,
+      "reader": "r2",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null,
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "b2d80589206e6f8fc3423349452fb3d3f45586a81768a19cf6be1fce103f72b7"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 5,
+      "reader": "r2",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 300,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 1,
+      "reader": "r3",
+      "report": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "16b7b84dc492fe551168ef2ec7675267e903cdc247e4ed2d82443c96d614bfde"
+    },
+    {
+      "bytes": 309,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 2,
+      "reader": "r3",
+      "report": {
+        "diagnostics": {
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.v0.digest_mismatch",
+          "resultDigest": "ac7f3f6b9c3bec1535192980c056e80998b2c0cafa6bfc23933818f27bb8a030"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "57ca3e6d6931ba601643f18deaefac97123c05bd199d5ef8fd204739aa9b5311"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 3,
+      "reader": "r3",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 184,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 4,
+      "reader": "r3",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null,
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "b2d80589206e6f8fc3423349452fb3d3f45586a81768a19cf6be1fce103f72b7"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "repeat",
+      "pair": 5,
+      "reader": "r3",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 300,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 1,
+      "reader": "r1",
+      "report": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "16b7b84dc492fe551168ef2ec7675267e903cdc247e4ed2d82443c96d614bfde"
+    },
+    {
+      "bytes": 309,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 2,
+      "reader": "r1",
+      "report": {
+        "diagnostics": {
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.v0.digest_mismatch",
+          "resultDigest": "ac7f3f6b9c3bec1535192980c056e80998b2c0cafa6bfc23933818f27bb8a030"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "57ca3e6d6931ba601643f18deaefac97123c05bd199d5ef8fd204739aa9b5311"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 3,
+      "reader": "r1",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 184,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 4,
+      "reader": "r1",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null,
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "b2d80589206e6f8fc3423349452fb3d3f45586a81768a19cf6be1fce103f72b7"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 5,
+      "reader": "r1",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 300,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 1,
+      "reader": "r2",
+      "report": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "16b7b84dc492fe551168ef2ec7675267e903cdc247e4ed2d82443c96d614bfde"
+    },
+    {
+      "bytes": 309,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 2,
+      "reader": "r2",
+      "report": {
+        "diagnostics": {
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.v0.digest_mismatch",
+          "resultDigest": "ac7f3f6b9c3bec1535192980c056e80998b2c0cafa6bfc23933818f27bb8a030"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "57ca3e6d6931ba601643f18deaefac97123c05bd199d5ef8fd204739aa9b5311"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 3,
+      "reader": "r2",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 184,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 4,
+      "reader": "r2",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null,
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "b2d80589206e6f8fc3423349452fb3d3f45586a81768a19cf6be1fce103f72b7"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 5,
+      "reader": "r2",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 300,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 1,
+      "reader": "r3",
+      "report": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "16b7b84dc492fe551168ef2ec7675267e903cdc247e4ed2d82443c96d614bfde"
+    },
+    {
+      "bytes": 309,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 2,
+      "reader": "r3",
+      "report": {
+        "diagnostics": {
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.v0.digest_mismatch",
+          "resultDigest": "ac7f3f6b9c3bec1535192980c056e80998b2c0cafa6bfc23933818f27bb8a030"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "57ca3e6d6931ba601643f18deaefac97123c05bd199d5ef8fd204739aa9b5311"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 3,
+      "reader": "r3",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    },
+    {
+      "bytes": 184,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 4,
+      "reader": "r3",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null,
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "b2d80589206e6f8fc3423349452fb3d3f45586a81768a19cf6be1fce103f72b7"
+    },
+    {
+      "bytes": 182,
+      "equal": true,
+      "mode": "optimized",
+      "pair": 5,
+      "reader": "r3",
+      "report": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "schema": "rvr.recomputation-report.lab.v1"
+      },
+      "schema_valid": true,
+      "sha256": "010bfaa715ae3dcc69b7e5e32b9df309b4d393f65b0e6d3af822e9ce42e1da58"
+    }
+  ]
+}

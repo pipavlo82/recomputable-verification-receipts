@@ -1,0 +1,26 @@
+# Consolidated review matrix
+
+Scope refers to the authority that should settle a question. Dispositions describe evidence at the pinned draft, with implementation results scoped to their respective versions.
+
+| ID | Source | Scope | Finding and open decision |
+| --- | --- | --- | --- |
+| F1 | Toshikatsu | Bootstrap trust | **Confirmed gap.** Separate the verifier's trusted generic-schema selection from the profile declaration and package copy. Decide how a verifier reports failure to acquire its trusted schema when using one transport copy for both roles. |
+| F2 | Toshikatsu | ERC / local report | **Partial.** The result identity check is already required. Name its gate disposition explicitly after availability. Keep ORIGINAL_RESULT_DIGEST_MISMATCH as the lab reason. |
+| F3 | Toshikatsu | ERC / local report | **Confirmed gap.** Specify unavailable required profile bytes as a pre-evaluation disposition after valid receipt ingress. Distinguish missing bytes from wrong bytes and unsupported profile support. |
+| F4 | Toshikatsu | ERC / bootstrap | **Confirmed conflict in ordering.** Generic envelope shape is step 1, digest equality step 2. Authenticated profile-specific constraints and generic shape serve different purposes. |
+| F5 | Toshikatsu | ERC | **Normative defect unconfirmed.** Canonical object numbers and raw schema keywords already inhabit distinct contracts. An explanatory cross-reference may help. |
+| F6 | Toshikatsu | Local report / verifier support | **Partial.** The lab names separate profile and dialect failures. Specify caller mismatch and late capability mapping in the local report contract. Interpret a dialect only once its schema bytes are authenticated. |
+| F7 | Toshikatsu | Profile | **Partial.** Add the worked UNAVAILABLE result under a named profile. The profile supplies its exact outcome, reason and shape. |
+| L1–L4 | Toshikatsu, earlier second-reading notes | Local report | Open editorial decisions for original schema/uniqueness failure, out-of-descriptor claim references, missing payload map versus an empty map, and caller-selected profile mismatch. These concerns were not assigned new verdicts in the seven-finding campaign. |
+| C1 | CryptoGeekPT | ERC input policy | **Confirmed ambiguity.** Leading BOM has a Python/TypeScript ingress differential. Choose an explicit input policy if interoperability requires it. UTF-8 output requirements alone do not settle parser admission. |
+| C2 | CryptoGeekPT | ERC / object schema | **Unconfirmed.** The canonicalizer admits non-object values in its defined domain. Object schemas for receipt and profile are separate admission contracts. |
+| C3 / N1 | CryptoGeekPT and public follow-up | ERC byte format / implementation | **Editorial gap partial, external acceptance confirmed.** Lowercase hexadecimal and canonical decimal exclude terminal LF. Prefer explicit whole-string recognition. The corrected external canonicalizer passed 48/48 and the public adapter controls passed 90/90. |
+| T1–T3 | CryptoGeekPT | ERC Test Cases | **Confirmed coverage gaps.** Add a worked profile digest, a full six-field receipt and a noncanonical input with a pinned canonical output. Some repository tests already cover parts of this scope. |
+| T4–T6 | CryptoGeekPT | ERC Test Cases / profile fixtures | **Confirmed coverage gaps.** Add multi-member ordering, a scoped UNAVAILABLE example, concrete invalid admission cases and whole-string quantity rejection. |
+| R1–R3 | CryptoGeekPT | Evidence and versioning | Earlier canonical-byte replay matched 13/13. RC2 and published-v0 have distinct immutable profile/package identities. Keep these records as provenance and versioning evidence. |
+| R4–R5 | CryptoGeekPT | Implementation test coverage | A complete static receipt fixture and multi-member sorting coverage are separate from runtime receipt construction and single-member semantic tests. |
+| R6 / N2 | CryptoGeekPT review follow-up | Evidence and implementation | Rust reviewer code separation does not establish human independence. Its typed helper and gate cover different checks. Keep its results distinct from full-envelope replay. |
+| #14 | CryptoGeekPT | ERC sequence / historical implementation | **Confirmed implementation differential.** After steps 1–2, test missing required dependency, wrong dependency digest and missing PRESENT payload against an original-result contradiction. Add a separate resolved-payload contradiction control. Record what an early unavailability report establishes. |
+| Runner exit | Public CryptoGeekPT follow-up | Tooling | The revised external runner preserved exit 0 when the original canonicalizer failed two checks. Parse and compare rows in replay harnesses. This is a tooling finding. |
+
+Sources: [second-reading evidence](FINDINGS_MATRIX.json), [earlier C/T/R matrix](https://github.com/pipavlo82/recomputable-verification-receipts/blob/5dbdb0fd0798a508eb473543d812afa8d9a23a5d/research/erc8404-failure-precedence/FINDINGS_MATRIX.json), [issue #14](https://github.com/pipavlo82/recomputable-verification-receipts/issues/14), and [terminal-LF follow-up](https://github.com/pipavlo82/recomputable-verification-receipts/blob/5dbdb0fd0798a508eb473543d812afa8d9a23a5d/research/erc8404-failure-precedence/post-disclosure/terminal-lf/EXTERNAL_FIX_VALIDATION.md).

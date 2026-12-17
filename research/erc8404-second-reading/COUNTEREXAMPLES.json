@@ -1,0 +1,30 @@
+{
+  "scope": "Reduced synthetic conditions for the proposed sequencing oracle. Omitted fields take the healthy value. Concrete native witnesses are built from the public published-v0 fixture.",
+  "identity_number_bytes": "{\"profileId\":1}",
+  "numeric_schema_bytes": "{\"minLength\":1,\"type\":\"string\"}",
+  "unkeyed_schema_document_bytes": "{}\n",
+  "cases": {
+    "baseline": {},
+    "bootstrap-missing": {"dependency_missing": true},
+    "bootstrap-pin-conflict": {"bootstrap_pin_conflict": true},
+    "bootstrap-bytes-wrong": {"dependency_digest_wrong": true},
+    "bad-bootstrap-and-result": {"dependency_digest_wrong": true, "original_digest_wrong": true},
+    "result-digest-only": {"original_digest_wrong": true},
+    "result-digest-and-payload-missing": {"original_digest_wrong": true, "payload_missing": true},
+    "profile-missing": {"profile_missing": true},
+    "profile-and-payload-missing": {"profile_missing": true, "payload_missing": true},
+    "schema-only-invalid": {"generic_shape_wrong": true},
+    "schema-and-digest-invalid": {"generic_shape_wrong": true, "profile_digest_wrong": true},
+    "schema-invalid-and-dependency-missing": {"generic_shape_wrong": true, "dependency_missing": true},
+    "digest-only-invalid": {"profile_digest_wrong": true},
+    "identity-number": {"identity_number": true},
+    "other-profile": {"profile_unsupported": true},
+    "other-dialect": {"dialect": "urn:example:unsupported-dialect"},
+    "wrong-schema-bytes-other-dialect": {"dialect": "urn:example:unsupported-dialect", "dependency_digest_wrong": true},
+    "unavailable-changed": {"unavailable": true, "candidate_changed": true},
+    "unavailable-identical": {"unavailable": true},
+    "unavailable-with-payload": {"unavailable": true, "contradictory_payload": true},
+    "caller-selection-differs": {"caller_pin_wrong": true}
+  },
+  "separate_draft07_followup": {"dialect": "http://json-schema.org/draft-07/schema#"}
+}

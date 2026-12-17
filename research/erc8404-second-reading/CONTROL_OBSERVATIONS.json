@@ -1,0 +1,835 @@
+[
+  {
+    "id": "baseline",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": {
+        "outcome": "VERIFIED",
+        "reasonCode": "rvr.v0.digest_match",
+        "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+      },
+      "evaluationPerformed": true,
+      "kind": "COMPLETED",
+      "reason": "IDENTICAL",
+      "recomputationStatus": "REPRODUCED"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED"
+      },
+      "r2": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED"
+      },
+      "r3": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED"
+      }
+    }
+  },
+  {
+    "id": "bootstrap-missing",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "COMPLETED",
+      "reason": "DEPENDENCY_UNAVAILABLE",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  },
+  {
+    "id": "bootstrap-pin-conflict",
+    "matches": [
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "GATE_REJECTED",
+      "reason": "PROFILE_CONTRACT_INVALID",
+      "recomputationStatus": null
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_CONTRACT_INVALID",
+        "recomputationStatus": null
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_CONTRACT_INVALID",
+        "recomputationStatus": null
+      }
+    }
+  },
+  {
+    "id": "bootstrap-bytes-wrong",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "COMPLETED",
+      "reason": "DEPENDENCY_DIGEST_MISMATCH",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  },
+  {
+    "id": "bad-bootstrap-and-result",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "COMPLETED",
+      "reason": "DEPENDENCY_DIGEST_MISMATCH",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  },
+  {
+    "id": "result-digest-only",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "GATE_REJECTED",
+      "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+      "recomputationStatus": null
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      }
+    }
+  },
+  {
+    "id": "result-digest-and-payload-missing",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "COMPLETED",
+      "reason": "PAYLOAD_UNAVAILABLE",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PAYLOAD_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  },
+  {
+    "id": "profile-missing",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "COMPLETED",
+      "reason": "PROFILE_UNAVAILABLE",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PROFILE_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PROFILE_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PROFILE_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  },
+  {
+    "id": "profile-and-payload-missing",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "COMPLETED",
+      "reason": "PROFILE_UNAVAILABLE",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PROFILE_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PROFILE_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "PROFILE_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  },
+  {
+    "id": "schema-only-invalid",
+    "matches": [],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "GATE_REJECTED",
+      "reason": "MALFORMED_INPUT",
+      "recomputationStatus": null
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_CONTRACT_INVALID",
+        "recomputationStatus": null
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_CONTRACT_INVALID",
+        "recomputationStatus": null
+      }
+    }
+  },
+  {
+    "id": "schema-and-digest-invalid",
+    "matches": [],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "GATE_REJECTED",
+      "reason": "MALFORMED_INPUT",
+      "recomputationStatus": null
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      }
+    }
+  },
+  {
+    "id": "schema-invalid-and-dependency-missing",
+    "matches": [],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "GATE_REJECTED",
+      "reason": "MALFORMED_INPUT",
+      "recomputationStatus": null
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_CONTRACT_INVALID",
+        "recomputationStatus": null
+      }
+    }
+  },
+  {
+    "id": "digest-only-invalid",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "GATE_REJECTED",
+      "reason": "PROFILE_DIGEST_MISMATCH",
+      "recomputationStatus": null
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      }
+    }
+  },
+  {
+    "id": "identity-number",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "GATE_REJECTED",
+      "reason": "MALFORMED_INPUT",
+      "recomputationStatus": null
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "MALFORMED_INPUT",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "MALFORMED_INPUT",
+        "recomputationStatus": null
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "MALFORMED_INPUT",
+        "recomputationStatus": null
+      }
+    }
+  },
+  {
+    "id": "other-profile",
+    "matches": [
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "COMPLETED",
+      "reason": "UNSUPPORTED_PROFILE",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "UNSUPPORTED_PROFILE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "UNSUPPORTED_PROFILE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  },
+  {
+    "id": "other-dialect",
+    "matches": [
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "COMPLETED",
+      "reason": "UNSUPPORTED_DIALECT",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "UNSUPPORTED_DIALECT",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "UNSUPPORTED_DIALECT",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  },
+  {
+    "id": "wrong-schema-bytes-other-dialect",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "COMPLETED",
+      "reason": "DEPENDENCY_DIGEST_MISMATCH",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  },
+  {
+    "id": "unavailable-changed",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": {
+        "outcome": "UNVERIFIABLE",
+        "reasonCode": "rvr.v0.required_evidence_unavailable",
+        "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+      },
+      "evaluationPerformed": true,
+      "kind": "COMPLETED",
+      "reason": "DERIVATION_DIFFERS",
+      "recomputationStatus": "DIVERGED"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": {
+          "outcome": "UNVERIFIABLE",
+          "reasonCode": "rvr.v0.required_evidence_unavailable",
+          "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED"
+      },
+      "r2": {
+        "diagnostics": {
+          "outcome": "UNVERIFIABLE",
+          "reasonCode": "rvr.v0.required_evidence_unavailable",
+          "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED"
+      },
+      "r3": {
+        "diagnostics": {
+          "outcome": "UNVERIFIABLE",
+          "reasonCode": "rvr.v0.required_evidence_unavailable",
+          "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "DERIVATION_DIFFERS",
+        "recomputationStatus": "DIVERGED"
+      }
+    }
+  },
+  {
+    "id": "unavailable-identical",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": {
+        "outcome": "UNVERIFIABLE",
+        "reasonCode": "rvr.v0.required_evidence_unavailable",
+        "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+      },
+      "evaluationPerformed": true,
+      "kind": "COMPLETED",
+      "reason": "IDENTICAL",
+      "recomputationStatus": "REPRODUCED"
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": {
+          "outcome": "UNVERIFIABLE",
+          "reasonCode": "rvr.v0.required_evidence_unavailable",
+          "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED"
+      },
+      "r2": {
+        "diagnostics": {
+          "outcome": "UNVERIFIABLE",
+          "reasonCode": "rvr.v0.required_evidence_unavailable",
+          "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED"
+      },
+      "r3": {
+        "diagnostics": {
+          "outcome": "UNVERIFIABLE",
+          "reasonCode": "rvr.v0.required_evidence_unavailable",
+          "resultDigest": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED"
+      }
+    }
+  },
+  {
+    "id": "unavailable-with-payload",
+    "matches": [
+      "r1",
+      "r2",
+      "r3"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "GATE_REJECTED",
+      "reason": "EVIDENCE_CLOSURE_INVALID",
+      "recomputationStatus": null
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "EVIDENCE_CLOSURE_INVALID",
+        "recomputationStatus": null
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "EVIDENCE_CLOSURE_INVALID",
+        "recomputationStatus": null
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "EVIDENCE_CLOSURE_INVALID",
+        "recomputationStatus": null
+      }
+    }
+  },
+  {
+    "id": "caller-selection-differs",
+    "matches": [
+      "r2"
+    ],
+    "oracle": {
+      "diagnostics": null,
+      "evaluationPerformed": false,
+      "kind": "GATE_REJECTED",
+      "reason": "PROFILE_DIGEST_MISMATCH",
+      "recomputationStatus": null
+    },
+    "readers": {
+      "r1": {
+        "diagnostics": {
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "evaluationPerformed": true,
+        "kind": "COMPLETED",
+        "reason": "IDENTICAL",
+        "recomputationStatus": "REPRODUCED"
+      },
+      "r2": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "GATE_REJECTED",
+        "reason": "PROFILE_DIGEST_MISMATCH",
+        "recomputationStatus": null
+      },
+      "r3": {
+        "diagnostics": null,
+        "evaluationPerformed": false,
+        "kind": "COMPLETED",
+        "reason": "UNSUPPORTED_PROFILE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    }
+  }
+]

@@ -1,0 +1,249 @@
+{
+  "pr11": {
+    "adapter_sha256": "03505efc8ee993f118fad2c71f706870d25de0da61a393a1f18f7b310bded235",
+    "dispatch": {
+      "caller_disagrees": {
+        "evaluationPerformed": false,
+        "migrationStatus": "GATE_REJECTED",
+        "reason": "EXPECTED_PROFILE_MISMATCH"
+      },
+      "known_route_missing_profile": {
+        "evaluationPerformed": false,
+        "migrationStatus": "HOLD",
+        "reason": "PROFILE_NOT_SUPPLIED",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "unknown_route": {
+        "evaluationPerformed": false,
+        "migrationStatus": "HOLD",
+        "reason": "UNKNOWN_OR_AMBIGUOUS_PROFILE",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      }
+    },
+    "head": "b46c9b8d08f65fb8884074a793ac4f7ae59f9fa3",
+    "observations": {
+      "baseline": {
+        "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "bootstrap-wrong": {
+        "dependencyFailureKind": "IDENTITY_MISMATCH",
+        "dependencyId": "verification-profile-manifest-schema",
+        "evaluationPerformed": false,
+        "reasonCode": "rvr.recompute.normative_dependency_identity_mismatch",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "bootstrap-wrong-and-result-digest": {
+        "detail": "receipt identity mismatch: resultDigest",
+        "kind": "GATE_REJECTED",
+        "reason": "rvr.gate.identity_mismatch"
+      },
+      "payload-missing": {
+        "evaluationPerformed": false,
+        "evidenceFailureKind": "UNRESOLVED_COMMITTED_PRESENT",
+        "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "unavailableEvidenceMemberId": "subject"
+      },
+      "profile-missing": {
+        "error": "KeyError('verificationProfile')",
+        "kind": "UNSTRUCTURED_EXCEPTION"
+      },
+      "result-digest-and-payload-missing": {
+        "detail": "receipt identity mismatch: resultDigest",
+        "kind": "GATE_REJECTED",
+        "reason": "rvr.gate.identity_mismatch"
+      },
+      "result-digest-only": {
+        "detail": "receipt identity mismatch: resultDigest",
+        "kind": "GATE_REJECTED",
+        "reason": "rvr.gate.identity_mismatch"
+      },
+      "unavailable-changed": {
+        "canonicalResultDigest": "006c5582a0166be674d52b0393db05add3f76257efdb50400246f1ee18b47181",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "UNVERIFIABLE",
+        "verificationReasonCode": "rvr.v0.required_evidence_unavailable"
+      }
+    },
+    "profile": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+  },
+  "pr15": {
+    "adapter_sha256": "03505efc8ee993f118fad2c71f706870d25de0da61a393a1f18f7b310bded235",
+    "head": "5dbdb0fd0798a508eb473543d812afa8d9a23a5d",
+    "head_paths": [
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/EXTERNAL_FIX_VALIDATION.md",
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/REPRODUCE.md",
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/SHA256SUMS",
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/external-results.json",
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/external_replay.py",
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/replay.py",
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/vector-results.json",
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/vectors.json",
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/worker.py",
+      "A\tresearch/erc8404-failure-precedence/post-disclosure/terminal-lf/worker.ts"
+    ],
+    "observations": {
+      "baseline": {
+        "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.identical",
+        "recomputationStatus": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match"
+      },
+      "bootstrap-wrong": {
+        "dependencyFailureKind": "IDENTITY_MISMATCH",
+        "dependencyId": "verification-profile-manifest-schema",
+        "evaluationPerformed": false,
+        "reasonCode": "rvr.recompute.normative_dependency_identity_mismatch",
+        "recomputationStatus": "CANNOT_RECOMPUTE"
+      },
+      "bootstrap-wrong-and-result-digest": {
+        "detail": "receipt identity mismatch: resultDigest",
+        "kind": "GATE_REJECTED",
+        "reason": "rvr.gate.identity_mismatch"
+      },
+      "payload-missing": {
+        "evaluationPerformed": false,
+        "evidenceFailureKind": "UNRESOLVED_COMMITTED_PRESENT",
+        "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "unavailableEvidenceMemberId": "subject"
+      },
+      "profile-missing": {
+        "error": "KeyError('verificationProfile')",
+        "kind": "UNSTRUCTURED_EXCEPTION"
+      },
+      "result-digest-and-payload-missing": {
+        "detail": "receipt identity mismatch: resultDigest",
+        "kind": "GATE_REJECTED",
+        "reason": "rvr.gate.identity_mismatch"
+      },
+      "result-digest-only": {
+        "detail": "receipt identity mismatch: resultDigest",
+        "kind": "GATE_REJECTED",
+        "reason": "rvr.gate.identity_mismatch"
+      },
+      "unavailable-changed": {
+        "canonicalResultDigest": "006c5582a0166be674d52b0393db05add3f76257efdb50400246f1ee18b47181",
+        "evaluationPerformed": true,
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "recomputationStatus": "DIVERGED",
+        "verificationOutcome": "UNVERIFIABLE",
+        "verificationReasonCode": "rvr.v0.required_evidence_unavailable"
+      }
+    },
+    "preserved_matrix_subset": {
+      "python-pr11": [
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "GATE_REJECTED",
+          "id": "result-digest-only"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "result-digest+payload-missing"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "outcome+dependency-mismatch"
+        }
+      ],
+      "python-published": [
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "GATE_REJECTED",
+          "id": "result-digest-only"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "result-digest+payload-missing"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "outcome+dependency-mismatch"
+        }
+      ],
+      "python-rc2": [
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "GATE_REJECTED",
+          "id": "result-digest-only"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "result-digest+payload-missing"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "outcome+dependency-mismatch"
+        }
+      ],
+      "typescript-pr11": [
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "GATE_REJECTED",
+          "id": "result-digest-only"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "result-digest+payload-missing"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "outcome+dependency-mismatch"
+        }
+      ],
+      "typescript-published": [
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "GATE_REJECTED",
+          "id": "result-digest-only"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "result-digest+payload-missing"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "outcome+dependency-mismatch"
+        }
+      ],
+      "typescript-rc2": [
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "GATE_REJECTED",
+          "id": "result-digest-only"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "result-digest+payload-missing"
+        },
+        {
+          "actual": "GATE_REJECTED",
+          "expected": "CANNOT_RECOMPUTE",
+          "id": "outcome+dependency-mismatch"
+        }
+      ]
+    },
+    "profile": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+  }
+}
