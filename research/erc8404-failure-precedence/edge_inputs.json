@@ -1,0 +1,191 @@
+[
+  {
+    "id": "bom",
+    "kind": "parse",
+    "hex": "efbbbf7b7d",
+    "expected": "REJECT"
+  },
+  {
+    "id": "invalid-utf8",
+    "kind": "parse",
+    "hex": "22ff22",
+    "expected": "REJECT"
+  },
+  {
+    "id": "overlong",
+    "kind": "parse",
+    "hex": "22c0af22",
+    "expected": "REJECT"
+  },
+  {
+    "id": "truncated",
+    "kind": "parse",
+    "hex": "22e28222",
+    "expected": "REJECT"
+  },
+  {
+    "id": "null",
+    "kind": "parse",
+    "hex": "6e756c6c",
+    "expected": "null"
+  },
+  {
+    "id": "bool",
+    "kind": "parse",
+    "hex": "66616c7365",
+    "expected": "false"
+  },
+  {
+    "id": "string",
+    "kind": "parse",
+    "hex": "227822",
+    "expected": "\"x\""
+  },
+  {
+    "id": "array",
+    "kind": "parse",
+    "hex": "5b5d",
+    "expected": "[]"
+  },
+  {
+    "id": "final-json-newline",
+    "kind": "parse",
+    "hex": "7b7d0a",
+    "expected": "{}"
+  },
+  {
+    "id": "quantity-'0'",
+    "kind": "schema",
+    "pointer": "#/$defs/decimalLength",
+    "value": "0",
+    "expected": "ACCEPT"
+  },
+  {
+    "id": "quantity-'3'",
+    "kind": "schema",
+    "pointer": "#/$defs/decimalLength",
+    "value": "3",
+    "expected": "ACCEPT"
+  },
+  {
+    "id": "quantity-'03'",
+    "kind": "schema",
+    "pointer": "#/$defs/decimalLength",
+    "value": "03",
+    "expected": "REJECT"
+  },
+  {
+    "id": "quantity-'+3'",
+    "kind": "schema",
+    "pointer": "#/$defs/decimalLength",
+    "value": "+3",
+    "expected": "REJECT"
+  },
+  {
+    "id": "quantity-'3\\n'",
+    "kind": "schema",
+    "pointer": "#/$defs/decimalLength",
+    "value": "3\n",
+    "expected": "REJECT"
+  },
+  {
+    "id": "quantity-'3\\r\\n'",
+    "kind": "schema",
+    "pointer": "#/$defs/decimalLength",
+    "value": "3\r\n",
+    "expected": "REJECT"
+  },
+  {
+    "id": "digest-'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'",
+    "kind": "schema",
+    "pointer": "#/$defs/digest",
+    "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": "ACCEPT"
+  },
+  {
+    "id": "digest-'AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA'",
+    "kind": "schema",
+    "pointer": "#/$defs/digest",
+    "value": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+    "expected": "REJECT"
+  },
+  {
+    "id": "digest-'0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'",
+    "kind": "schema",
+    "pointer": "#/$defs/digest",
+    "value": "0xaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "expected": "REJECT"
+  },
+  {
+    "id": "digest-'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\\n'",
+    "kind": "schema",
+    "pointer": "#/$defs/digest",
+    "value": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\n",
+    "expected": "REJECT"
+  },
+  {
+    "id": "six-field-positive",
+    "kind": "schema",
+    "pointer": "#",
+    "value": {
+      "claimDigest": "f78fe1440441acfecc29e43d807e3a3d4751fab83bb9df56cfbcfa787dcc7ebf",
+      "evidenceSetDigest": "595eb30c62c3a51abf017be75389eca0d3851b8cbe04ffc5535eb216127658db",
+      "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "outcome": "VERIFIED",
+      "reasonCode": "rvr.v0.digest_match",
+      "resultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+    },
+    "expected": "ACCEPT"
+  },
+  {
+    "id": "missing-field",
+    "kind": "schema",
+    "pointer": "#",
+    "value": {
+      "claimDigest": "f78fe1440441acfecc29e43d807e3a3d4751fab83bb9df56cfbcfa787dcc7ebf",
+      "evidenceSetDigest": "595eb30c62c3a51abf017be75389eca0d3851b8cbe04ffc5535eb216127658db",
+      "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "reasonCode": "rvr.v0.digest_match",
+      "resultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+    },
+    "expected": "REJECT"
+  },
+  {
+    "id": "seventh-field",
+    "kind": "schema",
+    "pointer": "#",
+    "value": {
+      "claimDigest": "f78fe1440441acfecc29e43d807e3a3d4751fab83bb9df56cfbcfa787dcc7ebf",
+      "evidenceSetDigest": "595eb30c62c3a51abf017be75389eca0d3851b8cbe04ffc5535eb216127658db",
+      "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+      "outcome": "VERIFIED",
+      "reasonCode": "rvr.v0.digest_match",
+      "resultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46",
+      "extra": "x"
+    },
+    "expected": "REJECT"
+  },
+  {
+    "id": "member-order",
+    "kind": "normalize",
+    "value": {
+      "schema": "rvr.evidence-set.v0",
+      "members": [
+        {
+          "id": "z",
+          "status": "UNAVAILABLE",
+          "reasonCode": "x"
+        },
+        {
+          "id": "a",
+          "status": "UNAVAILABLE",
+          "reasonCode": "x"
+        }
+      ]
+    },
+    "expected": [
+      "a",
+      "z"
+    ]
+  }
+]

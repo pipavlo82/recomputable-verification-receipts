@@ -1,0 +1,213 @@
+{
+  "scope": "exact cited ERC text and pinned commits",
+  "items": [
+    {
+      "id": "C1",
+      "status": "CONFIRMED",
+      "category": "normative-input-boundary",
+      "assessment": "BOM admission is not explicit. Byte ingress differs: Python rejects leading UTF-8 BOM, TypeScript TextDecoder strips it. Both reject tested malformed UTF-8. No normative BOM violation verdict is imposed on either.",
+      "evidence": [
+        "normative/erc-8404.md:87",
+        "results/edges-py-published-normal.json",
+        "results/edges-ts-published-normal.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "C2",
+      "status": "NOT_CONFIRMED",
+      "category": "normative-interpretation",
+      "assessment": "The canonicalizer input domain expressly includes null, booleans, strings and arrays; rules define their encodings. Identity-bearing contract objects separately have object schemas. Non-object canonical values are therefore not an unresolved object-shape permission. Scalar probes agree.",
+      "evidence": [
+        "normative/erc-8404.md:91",
+        "results/external-normal.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "C3",
+      "status": "PARTIALLY_CONFIRMED",
+      "category": "normative-editorial",
+      "assessment": "Evidence member wording does not repeat the text encoding rule, but Identity rules specify lowercase unprefixed SHA-256. Clarifying repetition can help; a contradictory format is not established. Independently, the external implementation admits a terminal LF due to regex match/$ semantics.",
+      "evidence": [
+        "normative/erc-8404.md:137",
+        "external/rvr_canon.py",
+        "results/external-normal.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "T1",
+      "status": "CONFIRMED",
+      "category": "test-coverage",
+      "assessment": "Pinned ERC Test Cases lacks a verificationProfileDigest vector; repository RC2 provides one. This is a text-suite gap, not absence of profile identity verification everywhere.",
+      "evidence": [
+        "normative/erc-8404.md:430",
+        "external/run_cases.py",
+        "results/external-normal.json",
+        "edge_inputs.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "T2",
+      "status": "CONFIRMED",
+      "category": "test-coverage",
+      "assessment": "The ERC Test Cases section has no complete six-member receipt fixture. New research includes a valid receipt plus missing/seventh-field checks; existing adapters also generate receipts.",
+      "evidence": [
+        "normative/erc-8404.md:430",
+        "external/run_cases.py",
+        "results/external-normal.json",
+        "edge_inputs.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "T3",
+      "status": "CONFIRMED",
+      "category": "test-coverage",
+      "assessment": "Identity example blocks are already canonical. Their original checks alone do not exercise noncanonical object input for identity derivation; canonical-byte examples elsewhere do cover other noncanonical spellings.",
+      "evidence": [
+        "normative/erc-8404.md:430",
+        "external/run_cases.py",
+        "results/external-normal.json",
+        "edge_inputs.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "T4",
+      "status": "CONFIRMED",
+      "category": "test-coverage",
+      "assessment": "The ERC identity evidence example has one PRESENT member and no multi-member reorder or UNAVAILABLE example. New research exercises sorting; repository baseline has a semantic UNAVAILABLE control.",
+      "evidence": [
+        "normative/erc-8404.md:430",
+        "external/run_cases.py",
+        "results/external-normal.json",
+        "edge_inputs.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "T5",
+      "status": "CONFIRMED",
+      "category": "test-coverage",
+      "assessment": "Rejection categories are prose rather than fixed text inputs in the cited Test Cases. The reviewer supplied eleven explicit examples; it is a reproducibility/coverage gap, not proof that other suites omit them.",
+      "evidence": [
+        "normative/erc-8404.md:430",
+        "external/run_cases.py",
+        "results/external-normal.json",
+        "edge_inputs.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "T6",
+      "status": "CONFIRMED",
+      "category": "test-coverage",
+      "assessment": "The ERC Test Cases has no quantity rejection vector. New tests distinguish 03, +3, final LF and CRLF from valid 0/3.",
+      "evidence": [
+        "normative/erc-8404.md:430",
+        "external/run_cases.py",
+        "results/external-normal.json",
+        "edge_inputs.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "R1",
+      "status": "CONFIRMED",
+      "category": "reproduction",
+      "assessment": "All 13 canonical-byte vectors agree with the delivered external canonicalizer, normal/repeat/-O.",
+      "evidence": [
+        "results/external-normal.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "R2",
+      "status": "CONFIRMED",
+      "category": "identity",
+      "assessment": "RC2 profile digest and all package members recompute exactly; digest ac16ba13... and package e2c7712e... match. Code-before-exposure chronology remains author-reported, not externally timestamp-proven.",
+      "evidence": [
+        "results/external-normal.json",
+        "PROVENANCE_RECONSTRUCTION.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "R3",
+      "status": "CONFIRMED",
+      "category": "provenance-versioning",
+      "assessment": "Published-v0 is not RC2: different exact profile/package digests despite same human profileId. Seven package files changed at 48cb0692716afc18a81c0128e330f3e88f610f48. Assessment is scoped to 9dd36e88, not a claim that PR11 lacks migration routing.",
+      "evidence": [
+        "results/external-normal.json",
+        "REPOSITORY_AUDIT.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "R4",
+      "status": "PARTIALLY_CONFIRMED",
+      "category": "test-coverage",
+      "assessment": "No complete six-field receipt was found as a JSON object in the pinned published checkout. Adapters construct full receipts during their gates, so repository-wide absence of receipt tests would be false. Recursive scan results retained.",
+      "evidence": [
+        "REPOSITORY_AUDIT.json",
+        "results/python-published-normal.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "R5",
+      "status": "CONFIRMED",
+      "category": "test-coverage",
+      "assessment": "The two generic verification base cases each have one member, covering PRESENT and UNAVAILABLE but not ordering. Four external profiles were outside the author report; this replay tests their applicable precedence behavior separately.",
+      "evidence": [
+        "REPOSITORY_AUDIT.json",
+        "results/external-normal.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "R6",
+      "status": "CONFIRMED",
+      "category": "provenance",
+      "assessment": "Git author metadata reports the Rust reviewer under the same author name as 24/25 commits at published-v0. Source-code separation is not independent authorship or independent operators. Metadata does not prove who physically wrote code.",
+      "evidence": [
+        "REPOSITORY_AUDIT.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "ISSUE14",
+      "status": "CONFIRMED",
+      "category": "implementation-precedence",
+      "assessment": "Executed combined cases confirm Python/TS result projection/identity validation occurs before step-3 unavailability handling. Judge native profile follows ordering; other tested profiles have scoped failures. Rust helper is not a complete recomputation ingress.",
+      "evidence": [
+        "PRECEDENCE_MATRIX.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "N1",
+      "status": "CONFIRMED",
+      "category": "external-implementation",
+      "assessment": "Unmodified external canonicalizer accepts byteLength \"3\\n\" and a 64-hex digest with final LF; original 45/13 cases do not detect these. Frozen Python/TS schema entry points reject them. No fix applied to author code.",
+      "evidence": [
+        "results/external-normal.json",
+        "edge_inputs.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    },
+    {
+      "id": "N2",
+      "status": "CONFIRMED",
+      "category": "reviewer-coverage",
+      "assessment": "Unchanged Rust internal recompute helper ignores outcome/reason projections and returns REPRODUCED for their contradictions; wrong stored resultDigest becomes DIVERGED. Its standard suite checks projection separately. This is a helper/suite completeness finding, not execution authorization.",
+      "evidence": [
+        "results/rust-matrix-normal.json"
+      ],
+      "evidence_scope": "See public observations and pinned sources. References to external/ or external-normal.json identify withheld private-local evidence, NOT files in this package."
+    }
+  ]
+}
