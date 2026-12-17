@@ -1,0 +1,564 @@
+{
+  "excluded": [
+    "production verifier",
+    "all JSON Schema keywords, dialects and runtime resource limits",
+    "proof of verifier configuration authenticity or original-file delivery",
+    "execution authorization"
+  ],
+  "obligations": {
+    "BT1": {
+      "cases": [
+        "digest-is-syntactically-malformed",
+        "absent-bootstrap-plus-dependency-missing",
+        "bad-independent-bootstrap-plus-malformed-schemas",
+        "package-origin-matching-bytes-cannot-bootstrap",
+        "trusted-resolver-equivalence",
+        "trusted-pin-unavailable",
+        "bootstrap-capability-missing",
+        "manifest-unavailable-before-schema"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "accept-package-bootstrap"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "accept-package-bootstrap"
+        }
+      ],
+      "scope": "independent bootstrap availability and usage"
+    },
+    "BT2": {
+      "cases": [
+        "wrong-copy-plus-absent-and-schema-error",
+        "self-pinned-bootstrap-plus-malformed-schema",
+        "self-pin-plus-bad-profile-digest",
+        "wrong-copy-and-malformed-generic-envelope",
+        "wrong-copy-and-invalid-manifest-json",
+        "wrong-copy-and-profile-digest",
+        "wrong-copy-and-generic-invalid-and-profile-digest",
+        "opted-report-cannot-override-earlier-gate"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "omit-bootstrap-agreement"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "omit-bootstrap-agreement"
+        }
+      ],
+      "scope": "bootstrap package verification precedence"
+    },
+    "CAN1": {
+      "cases": [
+        "supplied-transport-lf",
+        "absent-result-with-committed-unavailable",
+        "candidate-unverifiable-only",
+        "raw-schema-lf-pinned-then-decoded",
+        "raw-schema-lf-wrong-pin"
+      ],
+      "mutations": [],
+      "scope": "exact canonical result and raw dependency byte identities"
+    },
+    "CONF": {
+      "cases": [
+        "absent-matching",
+        "absent-mismatch-named",
+        "matching-digest-projection"
+      ],
+      "mutations": [],
+      "scope": "three matching, contradictory and divergent conformance controls for a reconstruction-enabled profile"
+    },
+    "DS1": {
+      "cases": [
+        "supplied-original-projection-precedes-closure",
+        "absent-missing-payload-masks-malformed-and-projection",
+        "absent-and-malformed-schemas-and-withheld-bad-neighbor",
+        "withheld-plus-lost-permutation-0",
+        "withheld-plus-lost-permutation-1",
+        "withheld-plus-lost-permutation-2",
+        "withheld-plus-lost-permutation-3",
+        "withheld-plus-lost-permutation-4",
+        "withheld-plus-lost-permutation-5",
+        "withheld-plus-unusable-empty",
+        "withheld-plus-unusable-null",
+        "withheld-plus-unusable-status",
+        "withheld-plus-unusable-numeric",
+        "absent-and-wrong-resolved-payload-byte"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "per-descriptor-availability"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "per-descriptor-availability"
+        }
+      ],
+      "scope": "whole-descriptor-sequence deferral"
+    },
+    "IN1": {
+      "cases": [
+        "wrong-copy-plus-absent-and-schema-error",
+        "absent-malformed-before-unsupported",
+        "absent-unsupported-before-malformed",
+        "untrusted-binding-source",
+        "authenticated-bom-with-original-absent",
+        "unpinned-bom-before-parse",
+        "authenticated-invalid-utf8-with-original-absent",
+        "unpinned-invalid-utf8-before-parse",
+        "authenticated-utf16-with-original-absent",
+        "unpinned-utf16-before-parse",
+        "authenticated-utf16-bom-with-original-absent",
+        "unpinned-utf16-bom-before-parse",
+        "authenticated-lone-surrogate-with-original-absent",
+        "unpinned-lone-surrogate-before-parse",
+        "authenticated-duplicate-key-with-original-absent",
+        "unpinned-duplicate-key-before-parse",
+        "authenticated-duplicate-escaped-with-original-absent",
+        "unpinned-duplicate-escaped-before-parse",
+        "authenticated-lone-encoded-surrogate-with-original-absent",
+        "unpinned-lone-encoded-surrogate-before-parse",
+        "raw-schema-lf-pinned-then-decoded",
+        "raw-schema-lf-wrong-pin"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "parse-unpinned-dependencies"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "parse-unpinned-dependencies"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "last-wins-schema-decode"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "last-wins-schema-decode"
+        }
+      ],
+      "scope": "hash before strict JSON dependency parsing"
+    },
+    "NUM1": {
+      "cases": [
+        "required-local-numeric-capability-missing",
+        "bad-ingress-beats-missing-numeric-capability",
+        "exact-numeric-1",
+        "exact-numeric-1.0",
+        "exact-numeric-10e-1",
+        "exact-numeric-13.0000000000000001",
+        "exact-numeric-1000000000000000000000000",
+        "exact-numeric--1",
+        "exact-numeric-0.5"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "round-dialect-numbers"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "round-dialect-numbers"
+        }
+      ],
+      "scope": "exact dialect numeric semantics"
+    },
+    "OR1": {
+      "cases": [
+        "supplied-healthy",
+        "supplied-transport-lf",
+        "same-different-shaped-commitment-supplied",
+        "valid-other-original-restored",
+        "digest-is-syntactically-malformed",
+        "invalid-namespace-even-if-original-withheld",
+        "invalid-namespace-masked-by-required-dependency",
+        "supplied-empty-never-reconstructed",
+        "supplied-malformed-never-reconstructed",
+        "supplied-null-never-reconstructed",
+        "supplied-bom-never-reconstructed",
+        "supplied-duplicate-never-reconstructed",
+        "supplied-original-wrong-digest",
+        "supplied-original-projection-precedes-closure",
+        "malformed-supplied-original-before-missing-delivery"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "supplied-null-is-absent"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "supplied-null-is-absent"
+        }
+      ],
+      "scope": "validation of supplied or independently checkable original inputs"
+    },
+    "OR2": {
+      "cases": [
+        "absent-matching",
+        "omitted-slot-matching",
+        "matching-digest-projection",
+        "matching-digest-reason-projection",
+        "matching-digest-projection-even-if-claim-differs",
+        "matching-result-but-evidence-identity-differs",
+        "absent-original-with-independent-delivery-evidence",
+        "candidate-evaluation-output-invalid",
+        "absent-result-with-committed-unavailable",
+        "trusted-resolver-equivalence",
+        "manifest-committed-binding-recovers",
+        "withheld-plus-lost-permutation-0",
+        "withheld-plus-lost-permutation-1",
+        "withheld-plus-lost-permutation-2",
+        "withheld-plus-lost-permutation-3",
+        "withheld-plus-lost-permutation-4",
+        "withheld-plus-lost-permutation-5",
+        "absent-and-wrong-resolved-payload-byte",
+        "exact-numeric-1",
+        "exact-numeric-1.0",
+        "exact-numeric-10e-1",
+        "exact-numeric-13.0000000000000001",
+        "exact-numeric-1000000000000000000000000",
+        "exact-numeric--1",
+        "exact-numeric-0.5"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "policy-all-absent-hold"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "policy-all-absent-hold"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "skip-witness-projections"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "skip-witness-projections"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "claim-difference-masks-witness-contradiction"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "claim-difference-masks-witness-contradiction"
+        },
+        {
+          "category": "EQUIVALENT_SURVIVOR",
+          "engine": "python",
+          "name": "equivalent-recheck-matching-digest"
+        },
+        {
+          "category": "EQUIVALENT_SURVIVOR",
+          "engine": "typescript",
+          "name": "equivalent-recheck-matching-digest"
+        }
+      ],
+      "scope": "reconstructed matching witnesses and original shape/projections"
+    },
+    "OR3": {
+      "cases": [
+        "absent-mismatch-named",
+        "absent-valid-other-result-diverges",
+        "absent-invalid-committed-null-diverges",
+        "absent-plus-different-shaped-commitment",
+        "same-different-shaped-commitment-supplied",
+        "absent-mismatch-candidate-refuted",
+        "valid-other-original-restored",
+        "mismatch-and-contradictory-projection-is-unvalidated",
+        "candidate-unverifiable-only"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "policy-all-absent-hold"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "policy-all-absent-hold"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "label-divergent-original-as-validated"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "label-divergent-original-as-validated"
+        }
+      ],
+      "scope": "divergence with an unvalidated original commitment"
+    },
+    "OR4": {
+      "cases": [
+        "absent-original-raw-required",
+        "supplied-valid-required-raw",
+        "supplied-matches-canonical-but-wrong-required-raw",
+        "missing-raw-original-plus-unavailable-dependency",
+        "matching-digest-cannot-replace-delivery-evidence",
+        "absent-original-with-independent-delivery-evidence",
+        "invalid-independent-delivery-evidence",
+        "malformed-supplied-original-before-missing-delivery"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "bypass-committed-raw-required"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "bypass-committed-raw-required"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "bypass-committed-delivery-evidence"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "bypass-committed-delivery-evidence"
+        }
+      ],
+      "scope": "retained representation and delivery requirements"
+    },
+    "RP1": {
+      "cases": [
+        "supplied-healthy",
+        "absent-matching",
+        "matching-result-but-evidence-identity-differs",
+        "mismatch-and-contradictory-projection-is-unvalidated",
+        "invalid-namespace-even-if-original-withheld"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "label-divergent-original-as-validated"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "label-divergent-original-as-validated"
+        }
+      ],
+      "scope": "distinct report axes and local reason"
+    },
+    "RP2": {
+      "cases": [
+        "matching-digest-projection",
+        "matching-digest-reason-projection",
+        "matching-digest-projection-even-if-claim-differs",
+        "candidate-evaluation-output-invalid"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "skip-witness-projections"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "skip-witness-projections"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "claim-difference-masks-witness-contradiction"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "claim-difference-masks-witness-contradiction"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "deny-postevaluation-invocation"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "deny-postevaluation-invocation"
+        }
+      ],
+      "scope": "actual evaluation tracking and late rejection"
+    },
+    "RP3": {
+      "cases": [
+        "opted-report-same-stage-missing-and-bad-pin",
+        "profile-report-fallback-missing-and-bad-pin",
+        "opted-report-cannot-override-earlier-gate"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "profile-report-overrides-opt-in"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "profile-report-overrides-opt-in"
+        }
+      ],
+      "scope": "opted-in diagnostic tie-break"
+    },
+    "RR1": {
+      "cases": [
+        "invalid-namespace-masked-by-required-dependency",
+        "missing-raw-original-plus-unavailable-dependency",
+        "absent-bootstrap-plus-dependency-missing",
+        "absent-missing-dependency-masks-malformed-and-unsupported",
+        "withholding-masks-profile-specific-constraint-failure",
+        "restoring-dependency-exposes-profile-specific-constraint",
+        "profile-cannot-drop-generic-dependency",
+        "opted-report-same-stage-missing-and-bad-pin",
+        "profile-report-fallback-missing-and-bad-pin",
+        "unpinned-bom-before-parse",
+        "unpinned-invalid-utf8-before-parse",
+        "unpinned-utf16-before-parse",
+        "unpinned-utf16-bom-before-parse",
+        "unpinned-lone-surrogate-before-parse",
+        "unpinned-duplicate-key-before-parse",
+        "unpinned-duplicate-escaped-before-parse",
+        "unpinned-lone-encoded-surrogate-before-parse"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "parse-unpinned-dependencies"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "parse-unpinned-dependencies"
+        }
+      ],
+      "scope": "fixed generic availability work"
+    },
+    "SC1": {
+      "cases": [
+        "bad-independent-bootstrap-plus-malformed-schemas",
+        "self-pinned-bootstrap-plus-malformed-schema",
+        "absent-missing-dependency-masks-malformed-and-unsupported",
+        "combined-unsupported-profile-is-before-malformed-schema",
+        "absent-malformed-before-unsupported",
+        "absent-unsupported-before-malformed",
+        "absent-missing-payload-masks-malformed-and-projection",
+        "bad-ingress-beats-missing-numeric-capability",
+        "absent-and-malformed-schemas-and-withheld-bad-neighbor",
+        "authenticated-bom-with-original-absent",
+        "authenticated-invalid-utf8-with-original-absent",
+        "authenticated-utf16-with-original-absent",
+        "authenticated-utf16-bom-with-original-absent",
+        "authenticated-lone-surrogate-with-original-absent",
+        "authenticated-duplicate-key-with-original-absent",
+        "authenticated-duplicate-escaped-with-original-absent",
+        "authenticated-lone-encoded-surrogate-with-original-absent"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "dialect-support-before-parsing-all"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "dialect-support-before-parsing-all"
+        },
+        {
+          "category": "TRACE_ONLY",
+          "engine": "python",
+          "name": "trace-rename-schema-ingress"
+        },
+        {
+          "category": "TRACE_ONLY",
+          "engine": "typescript",
+          "name": "trace-rename-schema-ingress"
+        }
+      ],
+      "scope": "authenticated schema preflight and precedence"
+    },
+    "SC2": {
+      "cases": [
+        "absent-unsupported-authenticated",
+        "dialect-conflict-beats-unsupported-in-other-document",
+        "unbound-dialect",
+        "manifest-committed-binding-recovers",
+        "untrusted-default-cannot-bind",
+        "bound-but-unsupported",
+        "malformed-explicit-dialect-cannot-fall-back",
+        "untrusted-binding-source"
+      ],
+      "mutations": [
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "dialect-support-before-parsing-all"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "dialect-support-before-parsing-all"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "python",
+          "name": "ignore-conflicting-dialect"
+        },
+        {
+          "category": "KILLED_BY_CONTRACT_OUTPUT",
+          "engine": "typescript",
+          "name": "ignore-conflicting-dialect"
+        }
+      ],
+      "scope": "committed dialect, completeness, and capability"
+    }
+  },
+  "openDecisions": [
+    "OPEN-1 portable schema-role and resource-graph binding",
+    "OPEN-2 report and procedure version discovery"
+  ],
+  "textOnly": {
+    "AUTH": "Security Considerations retains the separate authorization boundary. The subjects have no authorization consumer."
+  }
+}

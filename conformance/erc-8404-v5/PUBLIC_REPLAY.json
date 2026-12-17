@@ -1,0 +1,63 @@
+{
+  "graph": 172,
+  "reportShapeNegatives": 18,
+  "runs": {
+    "python/isolated-optimized/default": {
+      "answerSha256": "be2ed70163e14c5520ec984b781610d564e96a74e9be9154e10238401035718a",
+      "cases": 331
+    },
+    "python/isolated-optimized/opt": {
+      "answerSha256": "f275fcf06d657bb3a7118c82b45336c2532dbaf2c9264557365f540151808c7c",
+      "cases": 331
+    },
+    "python/isolated/default": {
+      "answerSha256": "be2ed70163e14c5520ec984b781610d564e96a74e9be9154e10238401035718a",
+      "cases": 331
+    },
+    "python/isolated/opt": {
+      "answerSha256": "f275fcf06d657bb3a7118c82b45336c2532dbaf2c9264557365f540151808c7c",
+      "cases": 331
+    },
+    "python/normal/default": {
+      "answerSha256": "be2ed70163e14c5520ec984b781610d564e96a74e9be9154e10238401035718a",
+      "cases": 331
+    },
+    "python/normal/opt": {
+      "answerSha256": "f275fcf06d657bb3a7118c82b45336c2532dbaf2c9264557365f540151808c7c",
+      "cases": 331
+    },
+    "python/optimized/default": {
+      "answerSha256": "be2ed70163e14c5520ec984b781610d564e96a74e9be9154e10238401035718a",
+      "cases": 331
+    },
+    "python/optimized/opt": {
+      "answerSha256": "f275fcf06d657bb3a7118c82b45336c2532dbaf2c9264557365f540151808c7c",
+      "cases": 331
+    },
+    "python/repeat/default": {
+      "answerSha256": "be2ed70163e14c5520ec984b781610d564e96a74e9be9154e10238401035718a",
+      "cases": 331
+    },
+    "python/repeat/opt": {
+      "answerSha256": "f275fcf06d657bb3a7118c82b45336c2532dbaf2c9264557365f540151808c7c",
+      "cases": 331
+    },
+    "typescript/normal/default": {
+      "answerSha256": "be2ed70163e14c5520ec984b781610d564e96a74e9be9154e10238401035718a",
+      "cases": 331
+    },
+    "typescript/normal/opt": {
+      "answerSha256": "f275fcf06d657bb3a7118c82b45336c2532dbaf2c9264557365f540151808c7c",
+      "cases": 331
+    },
+    "typescript/repeat/default": {
+      "answerSha256": "be2ed70163e14c5520ec984b781610d564e96a74e9be9154e10238401035718a",
+      "cases": 331
+    },
+    "typescript/repeat/opt": {
+      "answerSha256": "f275fcf06d657bb3a7118c82b45336c2532dbaf2c9264557365f540151808c7c",
+      "cases": 331
+    }
+  },
+  "uri": 159
+}

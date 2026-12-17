@@ -1,0 +1,24 @@
+{
+  "reviewed_head": "7f683c2639d3d2a56a1fe6b9cbac0364c125a6b2",
+  "review_004601e_head": "004601e9f493d0b62f224872573e7276c0ded95c",
+  "upstream": {
+    "checkout": "d2a890e9f118f2faf784d842fb9b8cc0c9645836",
+    "path": "ERCS/erc-8404.md",
+    "sha256": "2a3937f28fe36ec3962183608ae7af85e03fbaeb9e011d35603a4d67780b075d"
+  },
+  "frozen_payload_counts": {
+    "consolidated_public": 19,
+    "precedence_public": 14,
+    "consolidated_zip": 19,
+    "precedence_zip": 13
+  },
+  "prior_candidate_sha256": "4893c43a3f9f2a5b235a06871a81c978b1b8b42e3a865108970e3dfcab6a22b5",
+  "candidate_v2_sha256": "cc10c495bc25e763a1582f98710b121527129fb29d983c1569c0c2783acff4ba",
+  "reproduce_consolidated_v2_sha256": "5ad0f1c1605e1916c7fbc6651a47f9f57e0ee8707f12f30ab21ab2a2599853ad",
+  "editorial_diff_sha256": "a94ffff9e61e4270743f698e7199ee421352013ce2ed0c581af6ae92eb5b3b08",
+  "candidate_v2_diff_sha256": "c1c9fd2b8a85635209cca3e17de2d644d36a3da6b94f7116d18dcfe16fdfb4d7",
+  "v1_patch_reconstructed_v1": true,
+  "v2_patch_reconstructed_v2": true,
+  "editorial_delta_reconstructed_candidate_and_guide": true,
+  "only_security_considerations_paragraph_and_replay_note_added": true
+}
