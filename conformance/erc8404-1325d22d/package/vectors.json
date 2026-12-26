@@ -1,0 +1,185 @@
+{
+  "alpha": {
+    "claim": {
+      "schema": "rvr.claim.sha256-equals.v0",
+      "operation": "SHA256_EQUALS",
+      "evidenceMember": "subject",
+      "expectedDigest": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8"
+    },
+    "evidenceSet": {
+      "schema": "rvr.evidence-set.v0",
+      "members": [
+        {
+          "id": "subject",
+          "status": "PRESENT",
+          "mediaType": "application/octet-stream",
+          "byteLength": "5",
+          "digest": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8"
+        }
+      ]
+    },
+    "payloadsBase64": {
+      "subject": "YWxwaGE="
+    }
+  },
+  "canonicalResult": {
+    "schema": "rvr.canonical-result.v0",
+    "outcome": "VERIFIED",
+    "reasonCode": "rvr.v0.digest_match",
+    "evaluation": {
+      "operation": "SHA256_EQUALS",
+      "evidenceMember": "subject",
+      "expectedDigest": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8",
+      "observedDigest": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8"
+    }
+  },
+  "publishedV0Receipt": {
+    "claimDigest": "f78fe1440441acfecc29e43d807e3a3d4751fab83bb9df56cfbcfa787dcc7ebf",
+    "evidenceSetDigest": "595eb30c62c3a51abf017be75389eca0d3851b8cbe04ffc5535eb216127658db",
+    "outcome": "VERIFIED",
+    "reasonCode": "rvr.v0.digest_match",
+    "resultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46",
+    "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+  },
+  "combinedExamples": [
+    {
+      "evaluationPerformed": false,
+      "reason": "PROFILE_SCHEMA_INVALID",
+      "status": "GATE_REJECTED"
+    },
+    {
+      "evaluationPerformed": false,
+      "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+      "status": "GATE_REJECTED"
+    },
+    {
+      "evaluationPerformed": false,
+      "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+      "status": "CANNOT_RECOMPUTE"
+    },
+    {
+      "evaluationPerformed": false,
+      "reason": "DEPENDENCY_UNAVAILABLE",
+      "status": "CANNOT_RECOMPUTE"
+    },
+    {
+      "evaluationPerformed": false,
+      "reason": "DEPENDENCY_DIGEST_MISMATCH",
+      "status": "CANNOT_RECOMPUTE"
+    },
+    {
+      "evaluationPerformed": false,
+      "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+      "status": "GATE_REJECTED"
+    },
+    {
+      "evaluationPerformed": false,
+      "reason": "ORIGINAL_PROJECTION_MISMATCH",
+      "status": "GATE_REJECTED"
+    },
+    {
+      "evaluationPerformed": false,
+      "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+      "status": "CANNOT_RECOMPUTE"
+    },
+    {
+      "evaluationPerformed": false,
+      "reason": "CLOSURE_INVALID",
+      "status": "GATE_REJECTED"
+    }
+  ],
+  "availabilityExamples": [
+    {
+      "evaluationPerformed": true,
+      "originalChecks": "MATCHING_WITNESS_VALIDATED",
+      "rawOriginal": "NOT_PERFORMED",
+      "reason": "IDENTICAL",
+      "status": "REPRODUCED"
+    },
+    {
+      "candidateOutcome": "VERIFIED",
+      "candidateReason": "rvr.v0.digest_match",
+      "evaluationPerformed": true,
+      "originalChecks": "NO_MATCHING_WITNESS",
+      "rawOriginal": "NOT_PERFORMED",
+      "reason": "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+      "status": "DIVERGED"
+    },
+    {
+      "disposition": "GATE_REJECTED",
+      "evaluationPerformed": true,
+      "originalChecks": "FAILED",
+      "rawOriginal": "NOT_PERFORMED",
+      "reason": "ORIGINAL_PROJECTION_MISMATCH"
+    }
+  ],
+  "unavailableResult": {
+    "evaluation": {
+      "evidenceMember": "artifact",
+      "expectedDigest": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "observedDigest": null,
+      "operation": "SHA256_EQUALS"
+    },
+    "outcome": "UNVERIFIABLE",
+    "reasonCode": "rvr.v0.required_evidence_unavailable",
+    "schema": "rvr.canonical-result.v0"
+  },
+  "availabilityControls": [
+    [
+      "Bootstrap schema unavailable and receipt reasonCode is false",
+      "Step 1 gate",
+      "Replace the Boolean with an unlisted string",
+      "Step 1 CANNOT_RECOMPUTE"
+    ],
+    [
+      "Unlisted reasonCode string and a required package dependency missing",
+      "Step 3 CANNOT_RECOMPUTE",
+      "Restore the pinned dependency",
+      "Step 4c gate"
+    ],
+    [
+      "Missing PRESENT payload and a second, UNAVAILABLE member with id = \"\"",
+      "Step 5 gate",
+      "Give the second member a distinct valid ID",
+      "Step 3 CANNOT_RECOMPUTE"
+    ],
+    [
+      "Two identical payload entries for one PRESENT member",
+      "Step 5 gate",
+      "Remove both entries",
+      "Step 3 CANNOT_RECOMPUTE"
+    ],
+    [
+      "Required package snapshot missing and the receipt's outcome contradicts the supplied original",
+      "Step 3 CANNOT_RECOMPUTE",
+      "Restore the pinned snapshot",
+      "Step 4d gate"
+    ],
+    [
+      "Required external snapshot with no declared source and a receipt outcome that contradicts the supplied original",
+      "Step 4a gate",
+      "Identify a valid, available package snapshot",
+      "Step 4d gate"
+    ],
+    [
+      "Required snapshot member is UNAVAILABLE",
+      "Step 5 gate",
+      "Supply a valid PRESENT descriptor but withhold its payload",
+      "Step 3 CANNOT_RECOMPUTE"
+    ],
+    [
+      "A non-null deliveryValidationRule uses only the committed digest to identify the original. No legacy pin, explicit policy or delivery evidence.",
+      "Step 4d CANNOT_RECOMPUTE",
+      "Declare RECONSTRUCTION_PERMITTED",
+      "Step 4a gate"
+    ]
+  ],
+  "mutations": [
+    "replace alpha with beta and update its descriptor",
+    "remove subject bytes",
+    "replace mediaType only",
+    "contradict outcome with and without the original",
+    "unavailable member without a payload",
+    "bad base64, duplicate payload, extra input"
+  ]
+}
