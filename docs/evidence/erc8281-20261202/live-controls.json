@@ -1,0 +1,68 @@
+[
+  {
+    "name": "original",
+    "actual": "VERIFIED",
+    "expected": "VERIFIED",
+    "pass": true
+  },
+  {
+    "name": "one-byte tamper",
+    "actual": "REFUTED",
+    "expected": "REFUTED",
+    "pass": true
+  },
+  {
+    "name": "status missing",
+    "actual": "GATE_REJECTED:rvr.gate.schema_invalid",
+    "expected": "GATE_REJECTED:rvr.gate.schema_invalid",
+    "pass": true
+  },
+  {
+    "name": "reverted",
+    "actual": "REFUTED",
+    "expected": "REFUTED",
+    "pass": true
+  },
+  {
+    "name": "legacy event",
+    "actual": "REFUTED",
+    "expected": "REFUTED",
+    "pass": true
+  },
+  {
+    "name": "wrong chain",
+    "actual": "REFUTED",
+    "expected": "REFUTED",
+    "pass": true
+  },
+  {
+    "name": "wrong block hash",
+    "actual": "REFUTED",
+    "expected": "REFUTED",
+    "pass": true
+  },
+  {
+    "name": "missing committed receipt snapshot",
+    "actual": "CANNOT_RECOMPUTE",
+    "expected": "CANNOT_RECOMPUTE",
+    "pass": true
+  },
+  {
+    "name": "uppercase tx hash with block_hash present",
+    "actual": "GATE_REJECTED:rvr.gate.schema_invalid",
+    "expected": "GATE_REJECTED:rvr.gate.schema_invalid",
+    "pass": true
+  },
+  {
+    "name": "missing observation",
+    "actual": "UNVERIFIABLE",
+    "expected": "UNVERIFIABLE",
+    "pass": true
+  },
+  {
+    "name": "restored original",
+    "actual": "VERIFIED",
+    "expected": "VERIFIED",
+    "pass": true
+  }
+]
