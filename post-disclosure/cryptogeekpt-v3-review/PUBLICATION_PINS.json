@@ -1,0 +1,27 @@
+{
+  "approvedLocalArchive": {
+    "entries": 41,
+    "manifestSha256": "e06ede2e8ac3d3cb970b12f1d125f71ef86fe120b426c72deb7743097f2107d8",
+    "sha256": "ad371426e2920dd4620ef9a491deadaa2a2450b02dcd9a12b6f2d60467557be4"
+  },
+  "mirroredEvidenceFiles": [
+    "ERC8404_CANDIDATE_V3.md",
+    "ERC8404_V2_TO_V3.diff",
+    "PROPOSED_ERC8404_V3.diff",
+    "FINAL_REPORT_EN.md",
+    "REPRODUCE.md",
+    "NORMATIVE_TEST_CASES.md",
+    "ATTRIBUTION_CORRECTION.md",
+    "COMPATIBILITY_IMPACT.md",
+    "REVISION_PINS.json",
+    "ORIGINAL_RESULT_AVAILABILITY_MATRIX.json",
+    "TERMINAL_LF_MATRIX.json"
+  ],
+  "publicEvidence": {
+    "entries": 40,
+    "file": "ERC8404_CRYPTOGEEKPT_V3_PUBLIC_EVIDENCE_20261204.zip",
+    "manifestSha256": "9a627b9a74cc054b8afdec2f8fb4992caaec2af73877dcc231f94516aa4ac967",
+    "sha256": "eeda4d0c6e680f28c5af9b55b4b808eea6d73e03e70ab15c439774d70b517ac6"
+  },
+  "removedLocalOnlyMember": "CRYPTOGEEKPT_REPLY_DRAFT.md"
+}

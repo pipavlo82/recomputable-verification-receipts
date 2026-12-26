@@ -1,0 +1,169 @@
+diff --git a/ERCS/erc-8404.md b/ERCS/erc-8404.md
+--- a/ERCS/erc-8404.md
++++ b/ERCS/erc-8404.md
+@@ -57,8 +57,8 @@
+ 
+ | Status | Meaning |
+ | --- | --- |
+-| `REPRODUCED` | The candidate claim, evidence set, profile, and canonical result identities equal those committed by the receipt. |
+-| `DIVERGED` | Required dependencies were available and evaluation completed, but a candidate input identity or canonical result identity differed. |
++| `REPRODUCED` | The candidate claim, evidence set, profile, and canonical result identities equal those committed by the receipt and the applicable original-result checks succeeded. |
++| `DIVERGED` | Evaluation produced a valid candidate result, but a candidate input identity or canonical result identity differed. An absent original whose committed digest differs remains unvalidated. |
+ | `CANNOT_RECOMPUTE` | Evaluation could not run because a required input or capability was unavailable, or the bytes of a required dependency failed their immutable pin. |
+ 
+ The recomputation status is not a seventh receipt field. It is the output of applying the recomputation procedure to a receipt and supplied dependencies. A gate rejection is a separate admission disposition. This ERC calls it `GATE_REJECTED` in the examples. It has no recomputation status or semantic outcome.
+@@ -80,7 +80,7 @@
+ 
+ The four digest members MUST be 64 lowercase hexadecimal characters without a prefix and identify SHA-256 digests. `outcome` MUST be one of the three verification outcomes. `reasonCode` MUST be a member of the Verification Profile's committed verification reason-code namespace.
+ 
+-The receipt is accompanied by, but does not embed, the claim object, evidence-set descriptor and payloads, Verification Profile package, and canonical result object.
++The receipt identifies but does not embed the claim, evidence-set descriptor and payloads, Verification Profile package, or canonical result. The recomputation procedure specifies when the original representation must be available.
+ 
+ ### Canonical byte contract
+ 
+@@ -90,7 +90,7 @@
+ 
+ When deriving an identity from JSON text bytes, ingress MUST reject invalid UTF-8 and an initial UTF-8 byte order mark (BOM). Strict JSON parsing MUST decode escapes in object keys and string values as specified in [RFC 8259, Section 7](https://www.rfc-editor.org/rfc/rfc8259.html#section-7). It MUST reject invalid JSON syntax, duplicate keys after decoding, JSON numbers, and lone surrogates. Alternative spellings of the same scalar sequence MUST produce identical canonical bytes. A U+FEFF inside a JSON string remains a scalar value.
+ 
+-The canonical number restriction applies to identity-bearing RVR JSON. For a dependency identified by its raw-byte digest, verify that digest before interpreting the dependency in its own format. In particular, valid numeric keywords in a pinned JSON Schema document are governed by the schema's dialect. Exact file and evidence payload identities include all supplied bytes, including any terminal LF.
++The canonical number restriction applies to identity-bearing RVR JSON. For a dependency whose committed format is JSON, first verify the digest of its exact raw bytes. Then require UTF-8 JSON and reject a UTF-8 BOM, invalid UTF-8, UTF-16 input, invalid JSON syntax, duplicate decoded member names, and lone surrogates. Use the same verified bytes for parsing. Do not normalize, transcode, trim, replace invalid characters or canonicalize a raw dependency before verifying its digest. Exact raw identities include every supplied byte, including a terminal LF. Interpret numbers according to the authenticated format and selected dialect. Preserve exact numeric values for all applicable checks. An implementation MUST NOT change validation by rounding, truncation or substituting a host-language numeric type for the dialect rule. For example, a dialect defining integers as numeric values with zero fractional part accepts `1.0` as an integer and does not round `13.0000000000000001` into one.
+ 
+ Canonicalization MUST apply these rules:
+ 
+@@ -335,7 +335,7 @@
+ 
+ Bytes MUST NOT influence validation or evaluation before their committed digest matches. Re-reading a locator after verification and using different bytes is forbidden.
+ 
+-The verifier MUST select the generic profile manifest schema by a trusted exact-byte digest established independently of the untrusted package and profile manifest. A built-in pin or one obtained from an authenticated verifier configuration can provide that identity. The verifier MUST authenticate the bytes before using the schema. It MAY source those bytes from the supplied package if it checks the independently established pin first. Agreement between a manifest's declaration and a copy in the same package establishes internal consistency only. The manifest's generic-schema pin MUST agree with the trusted digest. If the package includes that schema as a required dependency, the package locator and exact-byte dependency check still apply in step 3, even when the same bytes were used for bootstrap admission.
++The verifier MUST obtain both the trusted exact-byte digest and the generic profile manifest schema bytes independently of the supplied package and manifest. Cache and retrieval configuration MAY differ if each supplies the same independently authenticated bytes. The verifier MUST authenticate the schema bytes before parsing or using them. A package-only copy cannot satisfy bootstrap, even if it matches the trusted digest. The manifest pin MUST agree with the trusted digest at step 2. A manifest-committed package copy required for recomputation is independently resolved and verified at step 3. Differences in availability of authenticated bootstrap bytes or required capabilities can change the disposition. Under equal independently authenticated bootstrap inputs and equal capabilities, the package copy does not condition step-1 admission.
+ 
+ ### Canonical result and receipt projections
+ 
+@@ -347,20 +347,35 @@
+ 
+ ### Recomputation procedure
+ 
+-Given a receipt, original canonical result, candidate claim and evidence, and a supplied profile package, a recomputer MUST perform these steps in order:
+-
+-1. Strictly parse the receipt and validate its generic shape, including the six members and their types. A failure is a gate rejection. Then acquire the supplied Verification Profile manifest and authenticate the trusted bootstrap schema. If either is unavailable, including failure to authenticate or use the bootstrap schema, return `CANNOT_RECOMPUTE`. Strictly parse the manifest and validate its generic envelope with the authenticated bootstrap schema. A malformed or schema-invalid manifest is a gate rejection.
++Given a receipt, candidate claim and evidence, and a supplied profile package, a recomputer MUST perform these steps in order. The original result representation can be supplied separately. Absence means that no original byte sequence is provided or resolved. A supplied empty byte sequence, the JSON text `null`, and malformed supplied bytes are present inputs.
++
++1. Strictly parse the receipt and validate its generic six-member shape. A failure is a gate rejection. Acquire the Verification Profile manifest and obtain the independently trusted bootstrap schema as specified in Dependency resolution. If either is unavailable, including failure to authenticate or use the bootstrap schema, return `CANNOT_RECOMPUTE`. Strictly parse the manifest and validate its generic envelope with the authenticated bootstrap schema. A malformed or schema-invalid manifest is a gate rejection.
+ 2. Recompute `verificationProfileDigest` and compare it with the receipt. Then check that the manifest's bootstrap pin agrees with the trusted digest. Either mismatch is a gate rejection.
+-3. Resolve and hash-check the required profile dependencies before resolving candidate payloads committed as `PRESENT`. An unresolved required dependency, failed dependency pin, or unresolved committed-present payload returns `CANNOT_RECOMPUTE`. Except for the trusted bootstrap schema used in step 1, do not interpret required dependency contents until all required dependency pins and committed-present payload availability checks have passed. For availability, use candidate descriptors only to enumerate payload locators. If the descriptor sequence cannot be enumerated with usable statuses and locators, defer its validation to step 5 without inferring that a payload is missing. A resolved payload with inconsistent bytes is checked at step 5.
+-4. If the required profile implementation is unavailable, return `CANNOT_RECOMPUTE`. Decode the authenticated schema documents needed for original validation. A document that cannot be parsed in its required format is a gate rejection. If a required dialect identified from the authenticated bytes is unsupported, return `CANNOT_RECOMPUTE`. Then validate the applicable schemas and profile-specific constraints. An invalid schema under a supported dialect or a constraint violation is a gate rejection. If the original canonical result bytes are unavailable, return `CANNOT_RECOMPUTE` without running evaluation. A supplied byte sequence, including an empty byte sequence or the JSON text `null`, is subject to original validation. Validate the original receipt and canonical result shape, then compare the canonical result digest and then its projections with the receipt. A malformed original commitment or either mismatch is a gate rejection.
++3. Resolve and hash-check the required profile dependencies listed by the admitted generic manifest. If any required dependency is unresolved or fails its pin, return `CANNOT_RECOMPUTE`. Profile-specific constraints cannot add to or remove this work. Then check candidate payload availability. Use the candidate descriptors only to enumerate statuses and locators. If any descriptor lacks a usable status or locator, or the sequence itself cannot be enumerated, defer the entire descriptor sequence to step 5 and perform no candidate payload availability checks. Otherwise an unresolved committed-`PRESENT` payload results in `CANNOT_RECOMPUTE`. Check resolved payload byte consistency in step 5. Except for independently authenticated bootstrap bytes used in step 1, do not interpret required dependency contents before this step has completed.
++4. Check the required profile implementation capability first. If unavailable, return `CANNOT_RECOMPUTE`. Then apply the schema and original-result checks in this order:
++
++   a. Decode all applicable authenticated schema documents under the JSON dependency ingress rules and their committed formats before determining any unsupported-dialect disposition. A parse failure is a gate rejection. A required format declaration used in this step is subject to raw-byte authentication and its own required ingress.
++
++   b. Resolve the dialect of each applicable schema resource. Use its authenticated declaration or an authenticated role binding committed by the manifest through the pinned verification specification. A resource without a resolvable dialect, a malformed declaration or binding, or conflicting declarations for the same resource is a gate rejection. Determine whether any declaration or binding is invalid, unresolved, or contradictory across the applicable documents before returning for unsupported dialects. An applicable dialect or required dialect capability that the verifier cannot implement results in `CANNOT_RECOMPUTE`. This includes a required numeric capability that cannot preserve the exact semantics of permitted numeric values. A host default cannot establish the dialect. Resource-local and inherited dialects follow the authenticated contract and applicable dialect. A declaration gives no permission to retrieve uncommitted resources.
++
++   c. Validate the schemas under their supported dialects and apply the profile-specific constraints. Invalid schemas or violated constraints are gate rejections. Perform all receipt checks under the selected profile that do not require the original result, including membership of the receipt's reason code in the verification namespace. A failure is a gate rejection.
++
++   d. If original bytes were supplied, strictly parse them under the canonical byte contract, apply committed raw-byte checks, and validate the original result shape and other applicable canonical-result constraints. Compare the digest of its canonical bytes, then check both receipt projections. A failure of these checks is a gate rejection. If the authenticated profile requires actual original bytes or evidence of their delivery, a reconstructed witness cannot satisfy those requirements. Return `CANNOT_RECOMPUTE` when either required input is unavailable. Validate any required supplied delivery evidence under the authenticated profile. Invalid delivery evidence is a gate rejection. A separately committed dependency or `PRESENT` payload retains step-3 precedence. Otherwise, for absent original bytes, defer validation of the committed result to step 9. A supplied representation that failed any check cannot enter the absent-input path.
++
+ 5. Validate the candidate claim and evidence closure. Malformed objects, duplicate members, uncommitted outcome-relevant input, a resolved `PRESENT` payload whose byte length or digest does not match its descriptor, and an `UNAVAILABLE` member with a payload are gate rejections.
+ 6. Recompute the candidate `claimDigest` and `evidenceSetDigest`.
+-7. Execute the profile's deterministic verification procedure and derive exactly one canonical result. When valid input records an `UNAVAILABLE` descriptor, the profile defines the result, including its shape, outcome, and reason.
+-8. Recompute the canonical result bytes and `resultDigest`.
+-9. Return `REPRODUCED` only if the candidate claim, evidence-set, Verification Profile, and canonical-result identities equal the receipt commitments.
+-10. Otherwise, after valid evaluation under the fixed profile, return `DIVERGED` and preserve the newly derived verification outcome and reason code as diagnostic data.
+-
+-An early disposition ends the procedure and leaves subsequent checks unresolved. The order above defines the disposition across stages. Within a stage, if several inputs can fail with the same disposition, a profile or opted-in report contract defining a single detailed reason MUST define a deterministic selection rule. The ERC does not prescribe diagnostic names such as `PROFILE_UNAVAILABLE`, `UNSUPPORTED_PROFILE`, `UNSUPPORTED_DIALECT`, or `ORIGINAL_RESULT_DIGEST_MISMATCH`, or a serialized recomputation-report schema. Whenever `evaluationPerformed` is reported for a disposition above, it MUST be false for a gate rejection or `CANNOT_RECOMPUTE` and true for `DIVERGED` or `REPRODUCED`.
++7. Execute the deterministic profile procedure and derive exactly one candidate result. When valid input records an `UNAVAILABLE` descriptor, the profile defines the result, including shape, outcome and reason.
++8. Validate the derived result under the authenticated canonical-result contract and compute its exact canonical bytes and digest. Failure to produce a valid canonical result is an evaluation failure with no recomputation status or verification outcome.
++9. If original bytes were absent under step 4d, compare the candidate result digest to the committed `resultDigest`:
++
++   - On mismatch, return `DIVERGED` for the candidate comparison. The original-result shape and projections remain unvalidated. This disposition establishes a difference from the committed result identity. It gives no admission or semantic determination of the original receipt. Preserve the candidate's derived outcome and reason as diagnostic data only.
++   - On equality, use the exact recomputed canonical bytes as a reconstructed witness to the committed canonical result. This use of equality relies on SHA-256 collision and second-preimage resistance and on the same authenticated canonicalization and result contract. Apply the canonical ingress, shape, any other applicable canonical-result constraints, and both receipt-projection checks to that witness. Failure of these checks causes a gate rejection, even if candidate claim or evidence identities also differ. These checks apply to the matching witness. Validation of an original supplied representation was not performed.
++
++10. After the supplied-original checks or matching-witness checks succeed, return `REPRODUCED` only if all four identities equal the receipt commitments. Otherwise return `DIVERGED` and preserve the derived candidate outcome and reason as diagnostic data.
++
++The first terminal check ends the procedure. The above order and disposition take precedence over any local reporting rule. Where failures share a stage or substep and disposition, a report contract explicitly selected for that report governs diagnostic selection and encoding. In its absence a committed profile reporting rule may supply the selection. A contract exposing a single reason MUST define a deterministic tie-break when needed. A report contract cannot change the canonical result, receipt projections, stage precedence, disposition, or whether evaluation actually ran.
++
++The ERC does not prescribe local reason strings or a serialized report schema. A report MUST distinguish an admission disposition from the three recomputation statuses. If a report includes `evaluationPerformed`, it MUST reflect actual invocation of profile evaluation. It is false for every pre-evaluation disposition, including `CANNOT_RECOMPUTE`, and true for `REPRODUCED`, `DIVERGED` and a gate rejection reached after evaluation. A gate rejection carries no verification outcome or recomputation status. A report on an absent original MUST preserve the distinction between an unvalidated commitment, a validated matching witness, and validation of an actual supplied representation.
+ 
+ A recomputer MUST NOT trust stored expected output in place of executing the verification procedure.
+ 
+@@ -384,6 +399,8 @@
+ - a hash-before-parse negative control for profile-specific constraints;
+ - at least one counterfactual demonstrating that the evaluator can fail for the intended semantic reason.
+ 
++For a profile admitting reconstruction of an absent original, its suite MUST include a validated matching witness, a matching digest with a contradictory projection, and divergence from an unvalidated original commitment. Use otherwise valid and available inputs for those controls.
++
+ The local conformance entry point and continuous-integration entry point SHOULD execute the same logical gate.
+ 
+ Here, an entry point is the command or callable used to execute those controls. This recommendation concerns consistency between local and automated checks; it does not require a particular hosted continuous-integration service.
+@@ -538,18 +555,19 @@
+ 
+ ### Status separation
+ 
+-| Original result | Independent condition | Required recomputation status |
++| Original result | Independent condition | Required recomputation status or admission disposition |
+ | --- | --- | --- |
+ | `VERIFIED` | All identities and canonical result bytes are identical | `REPRODUCED` |
+ | `UNVERIFIABLE` | All identities and canonical result bytes are identical | `REPRODUCED` |
+ | Any outcome | Evaluation completes but candidate evidence produces a different canonical result | `DIVERGED` |
+ | Any outcome | A required profile dependency is unavailable | `CANNOT_RECOMPUTE` |
+-| Any outcome | Receipt outcome contradicts the canonical-result projection | Gate rejection |
++| Supplied or validated matching witness | Receipt outcome contradicts the canonical-result projection | Gate rejection |
++| Absent, with no matching witness | A valid evaluated candidate result differs from the committed result digest | `DIVERGED`, with the original commitment unvalidated |
+ | Any outcome | Uncommitted outcome-relevant state is supplied | Gate rejection |
+ 
+ ### Combined failures
+ 
+-In the following examples, inputs not named in a row are valid and available. Each line is the complete canonical JSON of an illustrative report contract for that row, without a trailing LF. Its diagnostic names and output fields are local to these examples. For gate rejection the report's `status` records the disposition rather than a recomputation status.
++In the following examples, inputs not named in a row are valid and available. Each line is the complete canonical JSON of an illustrative report contract for that row, without a trailing LF. Its diagnostic names and output fields are local to these examples. The historical illustrative encoding uses the `status` field to carry a gate disposition. Its gate value is outside the recomputation status set. The original-result examples below use a separate `disposition` field for a gate.
+ 
+ | Simultaneous conditions | Complete example report |
+ | --- | --- |
+@@ -561,15 +579,17 @@
+ | Original result digest mismatch and contradictory receipt projection, all inputs available | `{"evaluationPerformed":false,"reason":"ORIGINAL_RESULT_DIGEST_MISMATCH","status":"GATE_REJECTED"}` |
+ | Contradictory receipt projection and a resolved PRESENT payload with the wrong bytes | `{"evaluationPerformed":false,"reason":"ORIGINAL_PROJECTION_MISMATCH","status":"GATE_REJECTED"}` |
+ 
+-### Original-result availability example
+-
+-Assume earlier checks succeeded and the original canonical result bytes are unavailable. Evaluation does not run. This is one complete report under the illustrative local contract:
+-
+-```json
+-{"evaluationPerformed":false,"reason":"ORIGINAL_RESULT_UNAVAILABLE","status":"CANNOT_RECOMPUTE"}
+-```
+-
+-If the earlier checks instead fail because a required dependency or committed-present payload is unavailable, step 3 determines the disposition. If the supplied original bytes are the JSON text `null`, an object-shaped canonical-result contract rejects the original at step 4.
++### Original-result availability examples
++
++These examples use an illustrative report contract with a separate gate `disposition`. Earlier checks succeed unless stated. The original representation field records ingress of actual supplied bytes.
++
++| Input condition | Complete canonical report |
++| --- | --- |
++| No original bytes, all identities match, and both projections validate on the reconstructed witness | `{"evaluationPerformed":true,"originalChecks":"MATCHING_WITNESS_VALIDATED","rawOriginal":"NOT_PERFORMED","reason":"IDENTICAL","status":"REPRODUCED"}` |
++| No original bytes, the valid candidate result hashes differently, and its outcome is VERIFIED | `{"candidateOutcome":"VERIFIED","candidateReason":"rvr.v0.digest_match","evaluationPerformed":true,"originalChecks":"NO_MATCHING_WITNESS","rawOriginal":"NOT_PERFORMED","reason":"RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED","status":"DIVERGED"}` |
++| No original bytes, matching result digest, and one receipt projection contradicts the reconstructed witness | `{"disposition":"GATE_REJECTED","evaluationPerformed":true,"originalChecks":"FAILED","rawOriginal":"NOT_PERFORMED","reason":"ORIGINAL_PROJECTION_MISMATCH"}` |
++
++If the profile requires an original representation for a raw-byte check and the original bytes are absent, the procedure returns `CANNOT_RECOMPUTE` before evaluation. A supplied JSON `null` passes JSON ingress but is rejected when the original result contract requires an object. Malformed supplied bytes fail ingress even where other data would allow a reconstruction.
+ 
+ ### Profile-scoped unavailable result
+ 
+@@ -579,7 +599,7 @@
+ {"evaluation":{"evidenceMember":"artifact","expectedDigest":"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad","observedDigest":null,"operation":"SHA256_EQUALS"},"outcome":"UNVERIFIABLE","reasonCode":"rvr.v0.required_evidence_unavailable","schema":"rvr.canonical-result.v0"}
+ ```
+ 
+-These 290 bytes hash to `7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1`. The following reports use the illustrative report contract above. The second row assumes a different original in this same profile, with a VERIFIED result for `abc`. Other profiles define their own canonical results.
++These 290 bytes, without a trailing LF, hash to `7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1`. The following reports use the illustrative report contract above. The second row assumes a different original in this same profile, with a VERIFIED result for `abc`. Other profiles define their own canonical results.
+ 
+ | Condition | Complete example report |
+ | --- | --- |
+@@ -593,9 +613,9 @@
+ 
+ A producer can commit misleading `UNAVAILABLE` state. Reproduction proves correct derivation from that committed descriptor, not objective historical unavailability. Profiles requiring a stronger claim must commit evidence proving absence or unavailability.
+ 
+-Withholding a required dependency or a committed-present payload can prevent later checks from exposing a contradictory original receipt. A `CANNOT_RECOMPUTE` disposition establishes neither receipt validity nor the absence of a contradiction.
+-
+-After successful ERC-8404 canonicalization of a locally supplied original result, a verifier can compare the digest of those canonical bytes with the committed `resultDigest` as a separate local diagnostic. This diagnostic does not change the normative validation order or the first-failure disposition. A `CANNOT_RECOMPUTE` disposition does not indicate that later checks were performed or passed and conveys no authorization to execute.
++Withholding a required dependency or committed-present payload can leave later contradictory receipt projections and profile-constraint violations unresolved. Where an actual original representation is required, withholding it can leave its validation unresolved. A candidate result whose digest differs from an unavailable original commitment exposes a difference without validating the original. A matching reconstructed witness cannot show that a withheld file would have passed raw representation checks or that the issuer ever held or delivered such bytes.
++
++After successful ERC-8404 canonicalization of a locally supplied original result, a verifier can compare the digest of those canonical bytes with the committed `resultDigest` as a separate local diagnostic. This diagnostic leaves the normative order and first disposition unchanged. Neither that diagnostic nor any recomputation status, disposition or verification outcome grants execution authorization. Authorization, disclosure, provenance and original-delivery requirements remain separate application checks.
+ 
+ ### Signatures and anchors do not upgrade semantics
+ 

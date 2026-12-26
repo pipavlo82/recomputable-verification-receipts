@@ -1,0 +1,1804 @@
+{
+  "controls": [
+    {
+      "expected": true,
+      "field": "quantity",
+      "id": "quantity-zero",
+      "parsed": true,
+      "wire": "\"0\""
+    },
+    {
+      "expected": true,
+      "field": "quantity",
+      "id": "quantity-one",
+      "parsed": true,
+      "wire": "\"1\""
+    },
+    {
+      "expected": true,
+      "field": "quantity",
+      "id": "quantity-three",
+      "parsed": true,
+      "wire": "\"3\""
+    },
+    {
+      "expected": true,
+      "field": "quantity",
+      "id": "quantity-ten",
+      "parsed": true,
+      "wire": "\"10\""
+    },
+    {
+      "expected": true,
+      "field": "quantity",
+      "id": "quantity-large",
+      "parsed": true,
+      "wire": "\"18446744073709551616\""
+    },
+    {
+      "expected": true,
+      "field": "quantity",
+      "id": "quantity-long",
+      "parsed": true,
+      "wire": "\"999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-empty",
+      "parsed": true,
+      "wire": "\"\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-leading-zero",
+      "parsed": true,
+      "wire": "\"03\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-double-zero",
+      "parsed": true,
+      "wire": "\"00\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-plus",
+      "parsed": true,
+      "wire": "\"+3\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-minus",
+      "parsed": true,
+      "wire": "\"-3\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-leading-space",
+      "parsed": true,
+      "wire": "\" 3\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-trailing-space",
+      "parsed": true,
+      "wire": "\"3 \""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-trailing-tab",
+      "parsed": true,
+      "wire": "\"3\\t\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-vertical-tab",
+      "parsed": true,
+      "wire": "\"3\\u000b\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-terminal-cr",
+      "parsed": true,
+      "wire": "\"3\\r\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-terminal-crlf",
+      "parsed": true,
+      "wire": "\"3\\r\\n\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-terminal-ls",
+      "parsed": true,
+      "wire": "\"3\\u2028\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-terminal-ps",
+      "parsed": true,
+      "wire": "\"3\\u2029\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-trailing-nbsp",
+      "parsed": true,
+      "wire": "\"3\\u00a0\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-terminal-nel",
+      "parsed": true,
+      "wire": "\"3\\u0085\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-terminal-zero-width",
+      "parsed": true,
+      "wire": "\"3\\u200b\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-fullwidth",
+      "parsed": true,
+      "wire": "\"\\uff13\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-arabic-indic",
+      "parsed": true,
+      "wire": "\"\\u0663\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-interior-space",
+      "parsed": true,
+      "wire": "\"1 2\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-interior-lf",
+      "parsed": true,
+      "wire": "\"3\\n4\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-multiple-lf",
+      "parsed": true,
+      "wire": "\"3\\n\\n\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-leading-lf",
+      "parsed": true,
+      "wire": "\"\\n3\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "descriptor-decimal-terminal-lf",
+      "parsed": true,
+      "wire": "\"3\\n\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "descriptor-decimal-terminal-lf-escape",
+      "parsed": true,
+      "wire": "\"3\\u000a\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-zero-terminal-lf",
+      "parsed": true,
+      "wire": "\"0\\n\""
+    },
+    {
+      "expected": true,
+      "field": "quantity",
+      "id": "quantity-frame-lf",
+      "parsed": true,
+      "wire": "\"3\"\n"
+    },
+    {
+      "expected": true,
+      "field": "quantity",
+      "id": "quantity-frame-crlf",
+      "parsed": true,
+      "wire": "\t \"3\"\r\n"
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-frame-unicode-line",
+      "parsed": false,
+      "wire": "\"3\"\u2028"
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-raw-lf-in-string",
+      "parsed": false,
+      "wire": "\"3\n\""
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-number",
+      "parsed": true,
+      "wire": "3"
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-null",
+      "parsed": true,
+      "wire": "null"
+    },
+    {
+      "expected": false,
+      "field": "quantity",
+      "id": "quantity-boolean",
+      "parsed": true,
+      "wire": "true"
+    },
+    {
+      "expected": true,
+      "field": "digest",
+      "id": "digest-plain",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\""
+    },
+    {
+      "expected": true,
+      "field": "digest",
+      "id": "digest-zeros",
+      "parsed": true,
+      "wire": "\"0000000000000000000000000000000000000000000000000000000000000000\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-uppercase",
+      "parsed": true,
+      "wire": "\"8ED3F6AD685B959EAD7022518E1AF76CD816F8E8EC7CCDDA1ED4018E8F2223F8\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-short",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-long",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f80\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-prefix",
+      "parsed": true,
+      "wire": "\"0x8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-trailing-cr",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\\r\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-trailing-crlf",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\\r\\n\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-trailing-ls",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\\u2028\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-trailing-ps",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\\u2029\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-trailing-space",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8 \""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "digest-trailing-tab",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\\t\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "descriptor-digest-terminal-lf",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\\n\""
+    },
+    {
+      "expected": false,
+      "field": "digest",
+      "id": "descriptor-digest-terminal-lf-escape",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\\u000a\""
+    },
+    {
+      "expected": true,
+      "field": "digest",
+      "id": "digest-frame-lf",
+      "parsed": true,
+      "wire": "\"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\"\n"
+    }
+  ],
+  "observations": {
+    "python-normal": {
+      "descriptor-decimal-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "descriptor-decimal-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "descriptor-digest-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "descriptor-digest-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "digest-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "digest-long": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-plain": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "digest-prefix": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-short": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-uppercase": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-zeros": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-arabic-indic": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-boolean": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-double-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-empty": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-frame-crlf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-frame-unicode-line": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-fullwidth": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-interior-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-interior-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-large": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-leading-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-leading-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-leading-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-long": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-minus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-multiple-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-null": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-number": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-one": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-plus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-raw-lf-in-string": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-ten": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-terminal-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-nel": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-zero-width": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-three": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-trailing-nbsp": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-vertical-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-zero": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-zero-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      }
+    },
+    "python-optimized": {
+      "descriptor-decimal-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "descriptor-decimal-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "descriptor-digest-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "descriptor-digest-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "digest-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "digest-long": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-plain": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "digest-prefix": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-short": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-uppercase": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-zeros": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-arabic-indic": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-boolean": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-double-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-empty": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-frame-crlf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-frame-unicode-line": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-fullwidth": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-interior-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-interior-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-large": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-leading-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-leading-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-leading-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-long": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-minus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-multiple-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-null": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-number": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-one": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-plus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-raw-lf-in-string": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-ten": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-terminal-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-nel": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-zero-width": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-three": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-trailing-nbsp": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-vertical-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-zero": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-zero-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      }
+    },
+    "python-repeat": {
+      "descriptor-decimal-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "descriptor-decimal-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "descriptor-digest-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "descriptor-digest-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "digest-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "digest-long": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-plain": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "digest-prefix": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-short": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-uppercase": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "digest-zeros": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-arabic-indic": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-boolean": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-double-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-empty": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-frame-crlf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-frame-unicode-line": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-fullwidth": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-interior-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-interior-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-large": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-leading-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-leading-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-leading-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-long": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-minus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-multiple-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-null": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-number": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-one": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-plus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-raw-lf-in-string": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-ten": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-terminal-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-nel": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-terminal-zero-width": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-three": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-trailing-nbsp": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-vertical-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false
+      },
+      "quantity-zero": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true
+      },
+      "quantity-zero-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": true
+      }
+    },
+    "typescript-normal": {
+      "descriptor-decimal-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "descriptor-decimal-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "descriptor-digest-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "descriptor-digest-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "digest-long": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-plain": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "digest-prefix": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-short": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-trailing-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-trailing-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-trailing-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-trailing-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-uppercase": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-zeros": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-arabic-indic": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-boolean": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-double-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-empty": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-frame-crlf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-frame-unicode-line": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-fullwidth": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-interior-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-interior-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-large": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-leading-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-leading-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-leading-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-long": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-minus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-multiple-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-null": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-number": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-one": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-plus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-raw-lf-in-string": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-ten": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-terminal-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-terminal-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-terminal-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-terminal-nel": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-terminal-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-terminal-zero-width": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-three": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-trailing-nbsp": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-vertical-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-zero": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-zero-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      }
+    },
+    "typescript-repeat": {
+      "descriptor-decimal-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "descriptor-decimal-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "descriptor-digest-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "descriptor-digest-terminal-lf-escape": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "digest-long": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-plain": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "digest-prefix": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-short": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-trailing-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-trailing-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-trailing-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-trailing-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "digest-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-uppercase": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "digest-zeros": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-arabic-indic": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-boolean": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-double-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-empty": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-frame-crlf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-frame-lf": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-frame-unicode-line": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-fullwidth": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-interior-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-interior-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-large": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-leading-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-leading-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-leading-zero": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-long": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-minus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-multiple-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-null": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-number": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-one": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-plus": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-raw-lf-in-string": {
+        "accepted": false,
+        "jsonParsed": false
+      },
+      "quantity-ten": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-terminal-cr": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-terminal-crlf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-terminal-ls": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-terminal-nel": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-terminal-ps": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      },
+      "quantity-terminal-zero-width": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-three": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-trailing-nbsp": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-trailing-space": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-trailing-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-vertical-tab": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": false
+      },
+      "quantity-zero": {
+        "accepted": true,
+        "jsonParsed": true,
+        "legacyMatch": true,
+        "multilineMatch": true
+      },
+      "quantity-zero-terminal-lf": {
+        "accepted": false,
+        "jsonParsed": true,
+        "legacyMatch": false,
+        "multilineMatch": true
+      }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "base_to_v3_sha256": "bd7c9922d018ff2b786a1223c89ed65078ccdebe2092738c04444387b70f06bd",
+  "patchesReconstructExactCandidate": true,
+  "preservedPriorReportExamples": 10,
+  "upstream_base": "d2a890e9f118f2faf784d842fb9b8cc0c9645836",
+  "upstream_last_normative_change": "9952d15e9791afe661e6e6d2510009d00e14035f",
+  "upstream_sha256": "2a3937f28fe36ec3962183608ae7af85e03fbaeb9e011d35603a4d67780b075d",
+  "v2_candidate_sha256": "cc10c495bc25e763a1582f98710b121527129fb29d983c1569c0c2783acff4ba",
+  "v2_head": "f68e6ffd18a6f95b88a86eeac47d8bb439e8bd19",
+  "v2_to_v3_sha256": "8167b92c1fcf08330548b845667738652a832f94b9f450c5e2dfd7f46225c265",
+  "v3_candidate_sha256": "578525ea794a30be65240599eb2855819b9eb9b15c68899eef0e7b3587ee7542"
+}

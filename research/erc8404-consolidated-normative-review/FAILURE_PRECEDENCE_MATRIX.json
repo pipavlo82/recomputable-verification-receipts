@@ -1,0 +1,1143 @@
+{
+  "healthy": {
+    "status": "REPRODUCED",
+    "reason": "IDENTICAL",
+    "last_stage": "evaluate",
+    "conditions": [],
+    "report_utf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+    "report_sha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+    "canonical_result_utf8": "{\"evaluation\":{\"evidenceMember\":\"artifact\",\"expectedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"observedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"operation\":\"SHA256_EQUALS\"},\"outcome\":\"VERIFIED\",\"reasonCode\":\"rvr.v0.digest_match\",\"schema\":\"rvr.canonical-result.v0\"}",
+    "canonical_result_sha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4",
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure",
+      "evaluate"
+    ]
+  },
+  "numeric-schema-keyword-and-raw-lf": {
+    "status": "REPRODUCED",
+    "reason": "IDENTICAL",
+    "last_stage": "evaluate",
+    "conditions": [
+      "schema-raw-lf"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+    "report_sha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+    "canonical_result_utf8": "{\"evaluation\":{\"evidenceMember\":\"artifact\",\"expectedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"observedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"operation\":\"SHA256_EQUALS\"},\"outcome\":\"VERIFIED\",\"reasonCode\":\"rvr.v0.digest_match\",\"schema\":\"rvr.canonical-result.v0\"}",
+    "canonical_result_sha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4",
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure",
+      "evaluate"
+    ]
+  },
+  "two-member-order": {
+    "status": "REPRODUCED",
+    "reason": "IDENTICAL",
+    "last_stage": "evaluate",
+    "conditions": [
+      "two-member-reversed"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+    "report_sha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+    "canonical_result_utf8": "{\"evaluation\":{\"evidenceMember\":\"artifact\",\"expectedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"observedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"operation\":\"SHA256_EQUALS\"},\"outcome\":\"VERIFIED\",\"reasonCode\":\"rvr.v0.digest_match\",\"schema\":\"rvr.canonical-result.v0\"}",
+    "canonical_result_sha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4",
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure",
+      "evaluate"
+    ]
+  },
+  "equivalent-escaped-receipt": {
+    "status": "REPRODUCED",
+    "reason": "IDENTICAL",
+    "last_stage": "evaluate",
+    "conditions": [
+      "receipt-escape"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+    "report_sha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+    "canonical_result_utf8": "{\"evaluation\":{\"evidenceMember\":\"artifact\",\"expectedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"observedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"operation\":\"SHA256_EQUALS\"},\"outcome\":\"VERIFIED\",\"reasonCode\":\"rvr.v0.digest_match\",\"schema\":\"rvr.canonical-result.v0\"}",
+    "canonical_result_sha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4",
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure",
+      "evaluate"
+    ]
+  },
+  "receipt-shape-before-profile-absence": {
+    "status": "GATE_REJECTED",
+    "reason": "RECEIPT_INVALID",
+    "last_stage": "receipt",
+    "conditions": [
+      "receipt-shape",
+      "profile-absent"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"RECEIPT_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "3ab7eaec777f94125e2253bbc52a6a7849555e734bc2131732dd8126df2f3fac",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt"
+    ]
+  },
+  "absent-profile": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "PROFILE_UNAVAILABLE",
+    "last_stage": "receipt",
+    "conditions": [
+      "profile-absent"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PROFILE_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "cdf2ac015497d512510a0f24a43b3322751cc5c389ba95204db28e9fede13ca5",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt"
+    ]
+  },
+  "profile-absence-before-bootstrap": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "PROFILE_UNAVAILABLE",
+    "last_stage": "receipt",
+    "conditions": [
+      "profile-absent",
+      "bootstrap-missing"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PROFILE_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "cdf2ac015497d512510a0f24a43b3322751cc5c389ba95204db28e9fede13ca5",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt"
+    ]
+  },
+  "bootstrap-missing": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "BOOTSTRAP_UNAVAILABLE",
+    "last_stage": "bootstrap",
+    "conditions": [
+      "bootstrap-missing"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"BOOTSTRAP_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "4e3a2824c6bf1355f9683d064950ca0823ee87b24c038ba3a271a49c4cb99acb",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap"
+    ]
+  },
+  "self-pinned-bootstrap": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "BOOTSTRAP_UNAVAILABLE",
+    "last_stage": "bootstrap",
+    "conditions": [
+      "self-pinned"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"BOOTSTRAP_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "4e3a2824c6bf1355f9683d064950ca0823ee87b24c038ba3a271a49c4cb99acb",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap"
+    ]
+  },
+  "bootstrap-unsupported": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "BOOTSTRAP_UNAVAILABLE",
+    "last_stage": "bootstrap",
+    "conditions": [
+      "bootstrap-no-capability"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"BOOTSTRAP_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "4e3a2824c6bf1355f9683d064950ca0823ee87b24c038ba3a271a49c4cb99acb",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap"
+    ]
+  },
+  "manifest-bootstrap-pin": {
+    "status": "GATE_REJECTED",
+    "reason": "BOOTSTRAP_PIN_MISMATCH",
+    "last_stage": "profile-identity",
+    "conditions": [
+      "bootstrap-pin"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"BOOTSTRAP_PIN_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "b96035968b070589184a3b22213cc3432b6d467bb732e1439e669d93ff2422e3",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity"
+    ]
+  },
+  "package-copy-wrong": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_DIGEST_MISMATCH",
+    "last_stage": "dependency-pins",
+    "conditions": [
+      "package-bootstrap-wrong"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_DIGEST_MISMATCH\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "3d50dc74ec86f960b69f51a043f26e88fcd57b5bdcdb870787cc857f61075b50",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins"
+    ]
+  },
+  "generic-profile-schema": {
+    "status": "GATE_REJECTED",
+    "reason": "PROFILE_SCHEMA_INVALID",
+    "last_stage": "profile-shape",
+    "conditions": [
+      "profile-shape"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PROFILE_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "52482bb2760bad499c1e340a71c5ef4651a87dfa8343f3cd50abd7ccd6f7ece5",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape"
+    ]
+  },
+  "schema-before-profile-digest": {
+    "status": "GATE_REJECTED",
+    "reason": "PROFILE_SCHEMA_INVALID",
+    "last_stage": "profile-shape",
+    "conditions": [
+      "profile-shape",
+      "profile-digest"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PROFILE_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "52482bb2760bad499c1e340a71c5ef4651a87dfa8343f3cd50abd7ccd6f7ece5",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape"
+    ]
+  },
+  "selected-profile-digest": {
+    "status": "GATE_REJECTED",
+    "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "last_stage": "profile-identity",
+    "conditions": [
+      "profile-digest"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"SELECTED_PROFILE_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "ce3df05c84c6c56640cb02c1d53149453427f0be8dadcebbaf562ccefb3a0cfc",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity"
+    ]
+  },
+  "profile-digest-before-availability": {
+    "status": "GATE_REJECTED",
+    "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+    "last_stage": "profile-identity",
+    "conditions": [
+      "profile-digest",
+      "dependency-missing"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"SELECTED_PROFILE_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "ce3df05c84c6c56640cb02c1d53149453427f0be8dadcebbaf562ccefb3a0cfc",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity"
+    ]
+  },
+  "dependency-missing": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_UNAVAILABLE",
+    "last_stage": "dependency-pins",
+    "conditions": [
+      "dependency-missing"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "d48a2ebe00239189e918290350a489e430e0407402e126f5727688f8ff4b1e60",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins"
+    ]
+  },
+  "dependency-wrong": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_DIGEST_MISMATCH",
+    "last_stage": "dependency-pins",
+    "conditions": [
+      "dependency-pin"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_DIGEST_MISMATCH\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "3d50dc74ec86f960b69f51a043f26e88fcd57b5bdcdb870787cc857f61075b50",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins"
+    ]
+  },
+  "present-missing": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "last_stage": "payload-availability",
+    "conditions": [
+      "missing-payload"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PRESENT_PAYLOAD_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "861ea39e6f463fe79aca73ab60bff7b03ea39eaa00f2b1fd906f0921023f2584",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability"
+    ]
+  },
+  "dependency-before-missing-payload": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_UNAVAILABLE",
+    "last_stage": "dependency-pins",
+    "conditions": [
+      "dependency-missing",
+      "missing-payload"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "d48a2ebe00239189e918290350a489e430e0407402e126f5727688f8ff4b1e60",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins"
+    ]
+  },
+  "missing-payload-before-original-digest": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "last_stage": "payload-availability",
+    "conditions": [
+      "missing-payload",
+      "original-digest"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PRESENT_PAYLOAD_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "861ea39e6f463fe79aca73ab60bff7b03ea39eaa00f2b1fd906f0921023f2584",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability"
+    ]
+  },
+  "missing-dependency-before-projection": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_UNAVAILABLE",
+    "last_stage": "dependency-pins",
+    "conditions": [
+      "dependency-missing",
+      "projection"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "d48a2ebe00239189e918290350a489e430e0407402e126f5727688f8ff4b1e60",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins"
+    ]
+  },
+  "missing-present-before-projection": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "last_stage": "payload-availability",
+    "conditions": [
+      "missing-payload",
+      "projection"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PRESENT_PAYLOAD_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "861ea39e6f463fe79aca73ab60bff7b03ea39eaa00f2b1fd906f0921023f2584",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability"
+    ]
+  },
+  "wrong-dependency-before-dialect": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_DIGEST_MISMATCH",
+    "last_stage": "dependency-pins",
+    "conditions": [
+      "dependency-pin",
+      "unknown-dialect"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_DIGEST_MISMATCH\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "3d50dc74ec86f960b69f51a043f26e88fcd57b5bdcdb870787cc857f61075b50",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins"
+    ]
+  },
+  "wrong-dependency-before-projection": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "DEPENDENCY_DIGEST_MISMATCH",
+    "last_stage": "dependency-pins",
+    "conditions": [
+      "dependency-pin",
+      "projection"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_DIGEST_MISMATCH\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "3d50dc74ec86f960b69f51a043f26e88fcd57b5bdcdb870787cc857f61075b50",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins"
+    ]
+  },
+  "missing-payload-before-dialect": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+    "last_stage": "payload-availability",
+    "conditions": [
+      "missing-payload",
+      "unknown-dialect"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PRESENT_PAYLOAD_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "861ea39e6f463fe79aca73ab60bff7b03ea39eaa00f2b1fd906f0921023f2584",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability"
+    ]
+  },
+  "unsupported-profile": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "UNSUPPORTED_PROFILE",
+    "last_stage": "required-capability",
+    "conditions": [
+      "unknown-profile"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"UNSUPPORTED_PROFILE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "bf2351f2a46f6a1bd64d93575665b0e7fda36d2f25567667dad0888706d4bd0b",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability"
+    ]
+  },
+  "unsupported-dialect": {
+    "status": "CANNOT_RECOMPUTE",
+    "reason": "UNSUPPORTED_DIALECT",
+    "last_stage": "required-capability",
+    "conditions": [
+      "unknown-dialect"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"UNSUPPORTED_DIALECT\",\"status\":\"CANNOT_RECOMPUTE\"}",
+    "report_sha256": "ae29dc23c179190662c49a8d8333973beea9e87c7c14bbf986c98bead85bbd3e",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability"
+    ]
+  },
+  "malformed-authenticated-schema": {
+    "status": "GATE_REJECTED",
+    "reason": "AUTHENTICATED_SCHEMA_INVALID",
+    "last_stage": "profile-constraints",
+    "conditions": [
+      "invalid-authenticated-schema"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"AUTHENTICATED_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "1ae7ed2094341b4f72fb63bbcb382a3929577b8eabbfc76de48cdb3940342f5c",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints"
+    ]
+  },
+  "malformed-authenticated-schema-json": {
+    "status": "GATE_REJECTED",
+    "reason": "AUTHENTICATED_SCHEMA_INVALID",
+    "last_stage": "required-capability",
+    "conditions": [
+      "malformed-schema-json"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"AUTHENTICATED_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "1ae7ed2094341b4f72fb63bbcb382a3929577b8eabbfc76de48cdb3940342f5c",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability"
+    ]
+  },
+  "constraint-violation": {
+    "status": "GATE_REJECTED",
+    "reason": "PROFILE_CONSTRAINTS_INVALID",
+    "last_stage": "profile-constraints",
+    "conditions": [
+      "constraint-violated"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PROFILE_CONSTRAINTS_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "3315ef844eef3520d9686ceb2e58c8d6cfe931b7479c12f02ec577f85fb119c4",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints"
+    ]
+  },
+  "original-shape-before-digest": {
+    "status": "GATE_REJECTED",
+    "reason": "ORIGINAL_SCHEMA_INVALID",
+    "last_stage": "original-shape",
+    "conditions": [
+      "original-shape",
+      "original-digest"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape"
+    ]
+  },
+  "original-result-digest": {
+    "status": "GATE_REJECTED",
+    "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+    "last_stage": "original-digest",
+    "conditions": [
+      "original-digest"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "12895b91782e2206c01ccd16a6c70bfbbfc78c5d059798f7cb982af8ab7c0844",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest"
+    ]
+  },
+  "original-digest-before-projection": {
+    "status": "GATE_REJECTED",
+    "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+    "last_stage": "original-digest",
+    "conditions": [
+      "original-digest",
+      "projection"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "12895b91782e2206c01ccd16a6c70bfbbfc78c5d059798f7cb982af8ab7c0844",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest"
+    ]
+  },
+  "projection-after-restoration": {
+    "status": "GATE_REJECTED",
+    "reason": "ORIGINAL_PROJECTION_MISMATCH",
+    "last_stage": "original-projection",
+    "conditions": [
+      "projection"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection"
+    ]
+  },
+  "projection-before-resolved-payload-mismatch": {
+    "status": "GATE_REJECTED",
+    "reason": "ORIGINAL_PROJECTION_MISMATCH",
+    "last_stage": "original-projection",
+    "conditions": [
+      "projection",
+      "wrong-payload"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection"
+    ]
+  },
+  "resolved-payload-mismatch": {
+    "status": "GATE_REJECTED",
+    "reason": "PAYLOAD_IDENTITY_MISMATCH",
+    "last_stage": "candidate-closure",
+    "conditions": [
+      "wrong-payload"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PAYLOAD_IDENTITY_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "8ae447fd6a0ae3363de1c77c2642a317dd2892559162c1b566be27eb1ec15252",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure"
+    ]
+  },
+  "exact-raw-payload-lf-mismatch": {
+    "status": "GATE_REJECTED",
+    "reason": "PAYLOAD_IDENTITY_MISMATCH",
+    "last_stage": "candidate-closure",
+    "conditions": [
+      "payload-lf"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"PAYLOAD_IDENTITY_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "8ae447fd6a0ae3363de1c77c2642a317dd2892559162c1b566be27eb1ec15252",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure"
+    ]
+  },
+  "exact-raw-payload-lf-evaluates": {
+    "status": "DIVERGED",
+    "reason": "IDENTITY_DIVERGED",
+    "last_stage": "evaluate",
+    "conditions": [
+      "payload-lf-matched"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTITY_DIVERGED\",\"status\":\"DIVERGED\",\"verificationOutcome\":\"REFUTED\",\"verificationReason\":\"rvr.v0.digest_mismatch\"}",
+    "report_sha256": "111d0e2e37921ca93455b2c76d363806a12a59581318fb7ff3fafe42ae0eadee",
+    "canonical_result_utf8": "{\"evaluation\":{\"evidenceMember\":\"artifact\",\"expectedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"observedDigest\":\"edeaaff3f1774ad2888673770c6d64097e391bc362d7d6fb34982ddf0efd18cb\",\"operation\":\"SHA256_EQUALS\"},\"outcome\":\"REFUTED\",\"reasonCode\":\"rvr.v0.digest_mismatch\",\"schema\":\"rvr.canonical-result.v0\"}",
+    "canonical_result_sha256": "996756face87bbc748a90c1fc0b3e9f53a7bdc6b59f60a619d57c70cc4709694",
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure",
+      "evaluate"
+    ]
+  },
+  "descriptor-decimal-terminal-lf": {
+    "status": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "last_stage": "candidate-closure",
+    "conditions": [
+      "descriptor-lf-quantity"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"CLOSURE_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "9c082b0bde1804baa756330df0898c471fd43a5d63dd7d362cbd5990f559abfc",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure"
+    ]
+  },
+  "descriptor-digest-terminal-lf": {
+    "status": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "last_stage": "candidate-closure",
+    "conditions": [
+      "descriptor-lf-digest"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"CLOSURE_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "9c082b0bde1804baa756330df0898c471fd43a5d63dd7d362cbd5990f559abfc",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure"
+    ]
+  },
+  "declared-unavailable-reproduced": {
+    "status": "REPRODUCED",
+    "reason": "IDENTICAL",
+    "last_stage": "evaluate",
+    "conditions": [
+      "unavailable-same"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"UNVERIFIABLE\",\"verificationReason\":\"rvr.v0.required_evidence_unavailable\"}",
+    "report_sha256": "f371145d24cb5d9c1cb7ab88292e907e9d31c9f6a59f367cb620a1ab965e8b77",
+    "canonical_result_utf8": "{\"evaluation\":{\"evidenceMember\":\"artifact\",\"expectedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"observedDigest\":null,\"operation\":\"SHA256_EQUALS\"},\"outcome\":\"UNVERIFIABLE\",\"reasonCode\":\"rvr.v0.required_evidence_unavailable\",\"schema\":\"rvr.canonical-result.v0\"}",
+    "canonical_result_sha256": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1",
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure",
+      "evaluate"
+    ]
+  },
+  "declared-unavailable-diverged": {
+    "status": "DIVERGED",
+    "reason": "IDENTITY_DIVERGED",
+    "last_stage": "evaluate",
+    "conditions": [
+      "unavailable"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTITY_DIVERGED\",\"status\":\"DIVERGED\",\"verificationOutcome\":\"UNVERIFIABLE\",\"verificationReason\":\"rvr.v0.required_evidence_unavailable\"}",
+    "report_sha256": "8b87815a99ee6fae3c8a6214babdbbd8fc0516452d8f162c081ba86b68b8376a",
+    "canonical_result_utf8": "{\"evaluation\":{\"evidenceMember\":\"artifact\",\"expectedDigest\":\"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad\",\"observedDigest\":null,\"operation\":\"SHA256_EQUALS\"},\"outcome\":\"UNVERIFIABLE\",\"reasonCode\":\"rvr.v0.required_evidence_unavailable\",\"schema\":\"rvr.canonical-result.v0\"}",
+    "canonical_result_sha256": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1",
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure",
+      "evaluate"
+    ]
+  },
+  "unavailable-with-payload": {
+    "status": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "last_stage": "candidate-closure",
+    "conditions": [
+      "unavailable-with-payload"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"CLOSURE_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "9c082b0bde1804baa756330df0898c471fd43a5d63dd7d362cbd5990f559abfc",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure"
+    ]
+  },
+  "duplicate-descriptor": {
+    "status": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "last_stage": "candidate-closure",
+    "conditions": [
+      "duplicate"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"CLOSURE_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "9c082b0bde1804baa756330df0898c471fd43a5d63dd7d362cbd5990f559abfc",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure"
+    ]
+  },
+  "hidden-payload": {
+    "status": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "last_stage": "candidate-closure",
+    "conditions": [
+      "hidden"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"CLOSURE_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "9c082b0bde1804baa756330df0898c471fd43a5d63dd7d362cbd5990f559abfc",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure"
+    ]
+  },
+  "bad-candidate-descriptors-deferred": {
+    "status": "GATE_REJECTED",
+    "reason": "CLOSURE_INVALID",
+    "last_stage": "candidate-closure",
+    "conditions": [
+      "malformed-descriptors"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"CLOSURE_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "9c082b0bde1804baa756330df0898c471fd43a5d63dd7d362cbd5990f559abfc",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection",
+      "candidate-closure"
+    ]
+  },
+  "bad-descriptors-do-not-mask-original": {
+    "status": "GATE_REJECTED",
+    "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+    "last_stage": "original-digest",
+    "conditions": [
+      "malformed-descriptors",
+      "original-digest"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "12895b91782e2206c01ccd16a6c70bfbbfc78c5d059798f7cb982af8ab7c0844",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest"
+    ]
+  },
+  "identity-bom": {
+    "status": "GATE_REJECTED",
+    "reason": "RECEIPT_INVALID",
+    "last_stage": "receipt",
+    "conditions": [
+      "leading-bom"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"RECEIPT_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "3ab7eaec777f94125e2253bbc52a6a7849555e734bc2131732dd8126df2f3fac",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt"
+    ]
+  },
+  "identity-invalid-utf8": {
+    "status": "GATE_REJECTED",
+    "reason": "RECEIPT_INVALID",
+    "last_stage": "receipt",
+    "conditions": [
+      "non-utf8"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"RECEIPT_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "3ab7eaec777f94125e2253bbc52a6a7849555e734bc2131732dd8126df2f3fac",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt"
+    ]
+  },
+  "internal-feff-not-bom": {
+    "status": "GATE_REJECTED",
+    "reason": "ORIGINAL_PROJECTION_MISMATCH",
+    "last_stage": "original-projection",
+    "conditions": [
+      "internal-feff"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt",
+      "bootstrap",
+      "profile-shape",
+      "profile-identity",
+      "dependency-pins",
+      "payload-availability",
+      "required-capability",
+      "profile-constraints",
+      "original-shape",
+      "original-digest",
+      "original-projection"
+    ]
+  },
+  "decoded-duplicate-key": {
+    "status": "GATE_REJECTED",
+    "reason": "RECEIPT_INVALID",
+    "last_stage": "receipt",
+    "conditions": [
+      "duplicate-wire-key"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"RECEIPT_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "3ab7eaec777f94125e2253bbc52a6a7849555e734bc2131732dd8126df2f3fac",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt"
+    ]
+  },
+  "lone-surrogate": {
+    "status": "GATE_REJECTED",
+    "reason": "RECEIPT_INVALID",
+    "last_stage": "receipt",
+    "conditions": [
+      "lone-surrogate"
+    ],
+    "report_utf8": "{\"evaluationPerformed\":false,\"reason\":\"RECEIPT_INVALID\",\"status\":\"GATE_REJECTED\"}",
+    "report_sha256": "3ab7eaec777f94125e2253bbc52a6a7849555e734bc2131732dd8126df2f3fac",
+    "canonical_result_utf8": null,
+    "canonical_result_sha256": null,
+    "trace": [
+      "receipt"
+    ]
+  }
+}
