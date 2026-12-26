@@ -1,0 +1,10 @@
+Compiling 36 files with Solc 0.8.28
+Solc 0.8.28 finished in 8.65s
+Compiler run successful!
+
+Ran 2 tests for test/StateReplay.t.sol:StateReplay
+[PASS] testAdjacentStateChangesNativeResult() (gas: 285601)
+[PASS] testAllRecordedAllocations() (gas: 25015470)
+Suite result: ok. 2 passed; 0 failed; 0 skipped; finished in 635.71ms (656.30ms CPU time)
+
+Ran 1 test suite in 645.40ms (635.71ms CPU time): 2 tests passed, 0 failed, 0 skipped (2 total tests)

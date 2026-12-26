@@ -1,0 +1,1 @@
+{"answer":{"error":{"code":-32000,"message":"historical state 37200050f1be82b4af81bb4626eb670b727f58f6ecd62c589fe2c50ac5d76c0d is not available"},"id":1,"jsonrpc":"2.0"},"host":"ethereum-sepolia.publicnode.com","http":200,"method":"eth_getProof","params":["0xD75355B2b637287f8EdeDe2c82d282B12c7fd2e2",["0x0"],"0xbb0862"]}

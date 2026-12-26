@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "wsl",
+    "-d",
+    "Ubuntu",
+    "--",
+    "bash",
+    "-c",
+    "cd \"$1\" && bash scripts/setup.sh",
+    "_",
+    "/mnt/d/PAVLO HQ/Workspaces/erc8523-accf-rvr-veca-lab-20261202/accf"
+  ],
+  "cwd": "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\bundle",
+  "exit": 127
+}

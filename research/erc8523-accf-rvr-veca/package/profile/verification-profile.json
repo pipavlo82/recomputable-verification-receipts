@@ -1,0 +1,120 @@
+{
+  "canonicalByteContract": {
+    "arrayOrder": "preserved-with-duplicates",
+    "domain": "null-boolean-unicode-scalar-string-array-object",
+    "encoding": "UTF-8",
+    "id": "rvr-canonical-json-v0",
+    "lineSeparators": "U+2028-and-U+2029-literal",
+    "numbers": "forbidden",
+    "objectKeyOrder": "unicode-scalar-value-ascending",
+    "solidus": "literal",
+    "stringEscaping": "rvr-json-string-escaping-v0",
+    "unicode": "scalar-values-only-no-normalization",
+    "whitespace": "none"
+  },
+  "canonicalResultContract": {
+    "outcomeProjection": "/outcome",
+    "reasonCodeProjection": "/reasonCode",
+    "schemaPath": "schema.json",
+    "schemaPointer": "#/$defs/result",
+    "schemaSha256": "b9c7a4e97d73e86bc0a5113d7d1b7ab2c200e6946b0faf76a42c6c84f562fe06"
+  },
+  "conformanceVectorSet": {
+    "digest": "6b99a8ecec625201a13bd240a9d8b123c7e944f7608f76c37a378b8c3727b624",
+    "digestRule": "sha256-utf8-sorted-path-tab-file-sha256-lf-rows",
+    "id": "external-accf-lab",
+    "members": [
+      {
+        "id": "lab-outcomes",
+        "path": "outcomes.json",
+        "requiredForRecomputation": false,
+        "sha256": "6a39e556e43dcf427699bea7119cd7ea12243fb58e5999ef16d5c52db95e0075"
+      }
+    ]
+  },
+  "dependencyResolution": {
+    "base": "SUPPLIED_PROFILE_PACKAGE_ROOT",
+    "locatorRole": "NORMATIVE_PACKAGE_RELATIVE_PATH",
+    "pathFormat": "relative-posix-no-empty-dot-dotdot-or-colon-segments",
+    "verificationOrder": "resolve-read-sha256-match-use"
+  },
+  "evidenceSetContract": {
+    "digestRule": "sha256-utf8-rvr-canonical-json-v0-normalized-member-order",
+    "schemaPath": "schema.json",
+    "schemaPointer": "#/$defs/evidenceSet",
+    "schemaSha256": "b9c7a4e97d73e86bc0a5113d7d1b7ab2c200e6946b0faf76a42c6c84f562fe06"
+  },
+  "externalContextPolicy": {
+    "ambientInputs": "FORBIDDEN",
+    "immutableCommitments": [
+      "claim.captureDigest",
+      "claim.policy",
+      "claim.unit",
+      "claim.accfProfile",
+      "claim.authorizationRevision",
+      "claim.chain",
+      "claim.block",
+      "claim.timepoint",
+      "claim.registries",
+      "claim.runtimeHashes",
+      "claim.allocationSha256"
+    ],
+    "mode": "COMMITTED_SNAPSHOTS_ONLY"
+  },
+  "profileId": "accf-cell-completeness-experimental-v0",
+  "profileSchemaContract": {
+    "constraints": {
+      "id": "profile-constraints",
+      "path": "constraints.schema.json",
+      "requiredForRecomputation": true,
+      "sha256": "957439142df35f4d5dda6d08e79785b4b9d483813148c5da5cce88852df0dbe6"
+    },
+    "manifest": {
+      "id": "manifest-schema",
+      "path": "generic.schema.json",
+      "requiredForRecomputation": true,
+      "sha256": "148afeb484d3866c1caae82e574182c1b748dd461dfaeb1d8095ecf4905690c1"
+    }
+  },
+  "reasonCodeNamespace": {
+    "gateRejections": [
+      "rvr.gate.schema_invalid",
+      "rvr.gate.identity_mismatch",
+      "rvr.gate.result_projection_mismatch",
+      "rvr.gate.evidence_closure_incomplete"
+    ],
+    "recomputation": [
+      "rvr.recompute.identical",
+      "rvr.recompute.canonical_result_diverged",
+      "rvr.recompute.normative_dependency_unavailable",
+      "rvr.recompute.normative_dependency_identity_mismatch",
+      "rvr.recompute.committed_evidence_unavailable"
+    ],
+    "verification": [
+      "accf.v0.current_complete",
+      "accf.v0.applicable_negative",
+      "accf.v0.current_support_insufficient"
+    ]
+  },
+  "resultHashRules": {
+    "algorithm": "SHA-256",
+    "encoding": "UTF-8-exactly-once",
+    "input": "rvr-canonical-json-v0(canonicalResult)",
+    "output": "lowercase-hex-no-prefix"
+  },
+  "schema": "rvr.verification-profile.v0",
+  "schemaContracts": [
+    {
+      "id": "external-accf-schema",
+      "path": "schema.json",
+      "requiredForRecomputation": true,
+      "sha256": "b9c7a4e97d73e86bc0a5113d7d1b7ab2c200e6946b0faf76a42c6c84f562fe06"
+    }
+  ],
+  "verificationSpecification": {
+    "id": "external-accf-spec",
+    "path": "SPEC.md",
+    "requiredForRecomputation": true,
+    "sha256": "67fc9f1b0b57387b5804a02e856d2d148668aafdcee396d2f019694431f3e51a"
+  }
+}

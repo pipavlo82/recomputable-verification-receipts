@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "git",
+    "diff",
+    "--exit-code",
+    "HEAD",
+    "--",
+    "assets",
+    "ERCS"
+  ],
+  "cwd": "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\accf",
+  "exit": 0
+}

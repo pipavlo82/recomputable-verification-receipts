@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "externalContextPolicy": {
+      "properties": {
+        "mode": {
+          "const": "COMMITTED_SNAPSHOTS_ONLY"
+        }
+      }
+    },
+    "profileId": {
+      "const": "accf-cell-completeness-experimental-v0"
+    }
+  },
+  "required": [
+    "profileId",
+    "externalContextPolicy"
+  ],
+  "type": "object"
+}

@@ -1,0 +1,222 @@
+{
+  "allocation_from_adjacent_state": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "alternative_authenticated_state": {
+    "expected": "DIVERGED",
+    "observed": "DIVERGED",
+    "pass": true
+  },
+  "arrays_preserve_order": {
+    "expected": true,
+    "observed": true,
+    "pass": true
+  },
+  "changed_allocation": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "changed_context": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "changed_policy": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "changed_profile": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "changed_rows": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "changed_unit": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "contradictory_projection": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "duplicate": {
+    "expected": "REJECT",
+    "observed": "REJECT",
+    "pass": true
+  },
+  "dynamic_read_from_other_state": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "escaped_duplicate": {
+    "expected": "REJECT",
+    "observed": "REJECT",
+    "pass": true
+  },
+  "extraneous_payload": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "high_surrogate": {
+    "expected": "REJECT",
+    "observed": "REJECT",
+    "pass": true
+  },
+  "low_surrogate": {
+    "expected": "REJECT",
+    "observed": "REJECT",
+    "pass": true
+  },
+  "missing_allocation": {
+    "expected": "CANNOT_RECOMPUTE",
+    "observed": "CANNOT_RECOMPUTE",
+    "pass": true
+  },
+  "missing_context": {
+    "expected": "CANNOT_RECOMPUTE",
+    "observed": "CANNOT_RECOMPUTE",
+    "pass": true
+  },
+  "missing_policy": {
+    "expected": "CANNOT_RECOMPUTE",
+    "observed": "CANNOT_RECOMPUTE",
+    "pass": true
+  },
+  "missing_rows": {
+    "expected": "CANNOT_RECOMPUTE",
+    "observed": "CANNOT_RECOMPUTE",
+    "pass": true
+  },
+  "missing_unit": {
+    "expected": "CANNOT_RECOMPUTE",
+    "observed": "CANNOT_RECOMPUTE",
+    "pass": true
+  },
+  "no_unicode_normalization": {
+    "expected": true,
+    "observed": true,
+    "pass": true
+  },
+  "number": {
+    "expected": "REJECT",
+    "observed": "REJECT",
+    "pass": true
+  },
+  "optional_escapes": {
+    "expected": "7b2261223a222fe280a85c6e227d",
+    "observed": "7b2261223a222fe280a85c6e227d",
+    "pass": true
+  },
+  "original_result_identity": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "producer_only_no_caller_anchor": {
+    "expected": "CANNOT_RECOMPUTE",
+    "observed": "CANNOT_RECOMPUTE",
+    "pass": true
+  },
+  "registry_runtime_disagrees_with_state": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "required_schema_missing": {
+    "expected": "CANNOT_RECOMPUTE",
+    "observed": "CANNOT_RECOMPUTE",
+    "pass": true
+  },
+  "required_schema_wrong_bytes": {
+    "expected": "CANNOT_RECOMPUTE",
+    "observed": "CANNOT_RECOMPUTE",
+    "pass": true
+  },
+  "selector_accfProfile": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "selector_authorizationRevision": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "selector_block": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "selector_captureDigest": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "selector_chain": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "selector_policy": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "selector_registries": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "selector_runtimeHashes": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "selector_timepoint": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "selector_unit": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "seventh_core_field": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "unicode_scalar_order": {
+    "expected": "d3de80fa0633739b82cd52ea8b5f72f67bc8b853f18a0ad984d077525df331df",
+    "observed": "d3de80fa0633739b82cd52ea8b5f72f67bc8b853f18a0ad984d077525df331df",
+    "pass": true
+  },
+  "unrecognized_anchor_kind": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "valid_snapshot_for_other_policy": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  },
+  "wrong_allocation_sha256": {
+    "expected": "GATE_REJECTED",
+    "observed": "GATE_REJECTED",
+    "pass": true
+  }
+}

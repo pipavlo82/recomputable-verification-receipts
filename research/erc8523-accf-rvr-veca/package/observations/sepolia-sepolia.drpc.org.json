@@ -1,0 +1,23 @@
+[
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_chainId",
+      "params": []
+    },
+    "error": "HTTP Error 400: Bad Request"
+  },
+  {
+    "request": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "eth_getBlockByNumber",
+      "params": [
+        "0xbae788",
+        false
+      ]
+    },
+    "error": "HTTP Error 400: Bad Request"
+  }
+]
