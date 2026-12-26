@@ -1,0 +1,26 @@
+name: TSUNAGI RVR v0
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  conformance:
+    name: TSUNAGI RVR v0 (${{ matrix.language }})
+    strategy:
+      fail-fast: false
+      matrix:
+        # Auto-discovery also selects the V4 rows, whose ZIP lives on the research branch.
+        include:
+          - language: Python
+            row: pipavlo82-rvr-v0-python
+          - language: TypeScript
+            row: pipavlo82-rvr-v0-typescript
+    uses: ogasurfproject-jpg/tsunagi/.github/workflows/tsunagi-conformance.yml@e29cfc8afc78e77b6b7c88dcd5465e0848c78c78
+    with:
+      row: ${{ matrix.row }}
