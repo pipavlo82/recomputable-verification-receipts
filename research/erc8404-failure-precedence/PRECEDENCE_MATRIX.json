@@ -1,0 +1,2048 @@
+{
+  "oracle": "Pinned ERC recomputation steps1-5; early shape/profile admission before availability, projections after availability; resolved payload mismatch is step5 gate",
+  "matrix": {
+    "python-rc2": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.v0.digest_match",
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.evidence_closure_incomplete",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "unavailableDependencyId": "verification-profile-manifest-schema",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "unavailableDependencyId": "verification-profile-manifest-schema",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      }
+    ],
+    "typescript-rc2": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.v0.digest_match",
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+        },
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt identity mismatch: resultDigest",
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.evidence_closure_incomplete",
+          "evaluationPerformed": false
+        },
+        "error": "Error: missing payload: subject",
+        "match": false
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "unavailableDependencyId": "verification-profile-manifest-schema",
+          "evaluationPerformed": false
+        },
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "unavailableDependencyId": "verification-profile-manifest-schema",
+          "evaluationPerformed": false
+        },
+        "match": true
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: payload digest mismatch: subject",
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt identity mismatch: resultDigest",
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt: $.outcome: required",
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt identity mismatch: verificationProfileDigest",
+        "match": true
+      }
+    ],
+    "python-published": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.v0.digest_match",
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "unavailableEvidenceMemberId": "subject",
+          "evidenceFailureKind": "UNRESOLVED_COMMITTED_PRESENT",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "dependencyId": "verification-profile-manifest-schema",
+          "dependencyFailureKind": "UNRESOLVED",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_identity_mismatch",
+          "dependencyId": "verification-profile-manifest-schema",
+          "dependencyFailureKind": "IDENTITY_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      }
+    ],
+    "typescript-published": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.v0.digest_match",
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+        },
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt identity mismatch: resultDigest",
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "unavailableEvidenceMemberId": "subject",
+          "evidenceFailureKind": "UNRESOLVED_COMMITTED_PRESENT",
+          "evaluationPerformed": false
+        },
+        "match": true
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "dependencyId": "verification-profile-manifest-schema",
+          "dependencyFailureKind": "UNRESOLVED",
+          "evaluationPerformed": false
+        },
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_identity_mismatch",
+          "dependencyId": "verification-profile-manifest-schema",
+          "dependencyFailureKind": "IDENTITY_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "match": true
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: payload digest mismatch: subject",
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt identity mismatch: resultDigest",
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt: $.outcome: required",
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt identity mismatch: verificationProfileDigest",
+        "match": true
+      }
+    ],
+    "python-pr11": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.v0.digest_match",
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "unavailableEvidenceMemberId": "subject",
+          "evidenceFailureKind": "UNRESOLVED_COMMITTED_PRESENT",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "dependencyId": "verification-profile-manifest-schema",
+          "dependencyFailureKind": "UNRESOLVED",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_identity_mismatch",
+          "dependencyId": "verification-profile-manifest-schema",
+          "dependencyFailureKind": "IDENTITY_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      }
+    ],
+    "typescript-pr11": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.v0.digest_match",
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+        },
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt identity mismatch: resultDigest",
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "unavailableEvidenceMemberId": "subject",
+          "evidenceFailureKind": "UNRESOLVED_COMMITTED_PRESENT",
+          "evaluationPerformed": false
+        },
+        "match": true
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "dependencyId": "verification-profile-manifest-schema",
+          "dependencyFailureKind": "UNRESOLVED",
+          "evaluationPerformed": false
+        },
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_identity_mismatch",
+          "dependencyId": "verification-profile-manifest-schema",
+          "dependencyFailureKind": "IDENTITY_MISMATCH",
+          "evaluationPerformed": false
+        },
+        "match": true
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: payload digest mismatch: subject",
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt identity mismatch: resultDigest",
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": false
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt contradicts canonical result projection",
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt: $.outcome: required",
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": "Error: receipt identity mismatch: verificationProfileDigest",
+        "match": true
+      }
+    ],
+    "judge-protocol-rvr-v0": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.judge-protocol.v0.score_meets_threshold",
+          "canonicalResult": {
+            "schema": "rvr.canonical-result.judge-protocol.v0",
+            "proposition": "rvr.judge-protocol.v0.deliverable_meets_criteria",
+            "outcome": "VERIFIED",
+            "reasonCode": "rvr.judge-protocol.v0.score_meets_threshold",
+            "evaluation": {
+              "procedure": "JUDGE_PROTOCOL_CHECKER_DERIVATION_V0",
+              "checkerContract": "judge-protocol-checkers-v1",
+              "judgeByteContract": "judge-protocol-sorted-json-v1",
+              "chainSemantics": "SNAPSHOT_BOUND_CANONICALITY_NOT_ESTABLISHED",
+              "timestampSemantics": "RECORDED_NOT_REDERIVED",
+              "jobId": "186779",
+              "snapshotBlock": {
+                "number": "64444860",
+                "hash": "0x2fe35d9298605c98f0628d7aae88953be501200dafc13d4d9503cf82a5782f96"
+              },
+              "criteriaHash": "0x81d6e6c194b5aae25941ecc9eddd83ea1381b28ce0f7d8b5f8a2154c89674df8",
+              "deliverableCommitment": "0x5dd655db2232bbe03c8d28a3a94ad1d4a145cab01198151c33631c1770715907",
+              "checks": [
+                {
+                  "index": "0",
+                  "kind": "length",
+                  "weight": "1",
+                  "pass": true
+                },
+                {
+                  "index": "1",
+                  "kind": "contains",
+                  "weight": "1",
+                  "pass": true
+                }
+              ],
+              "score": "100",
+              "threshold": "100",
+              "pass": true,
+              "evidenceHash": "0x97d13c80c64eaa9c628b92b5f5375f7f97fa998dd0773109c9045147c0506caa",
+              "onChainVerdict": "PASS",
+              "verdictAgreement": "MATCHES"
+            }
+          }
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "evaluationPerformed": false,
+          "constraintsApplied": true
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "evaluationPerformed": false,
+          "constraintsApplied": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_identity_mismatch",
+          "evaluationPerformed": false,
+          "constraintsApplied": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "evaluationPerformed": false,
+          "constraintsApplied": true
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "evaluationPerformed": false,
+          "constraintsApplied": true
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "evaluationPerformed": false,
+          "constraintsApplied": true
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "evaluationPerformed": false,
+          "constraintsApplied": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_identity_mismatch",
+          "evaluationPerformed": false,
+          "constraintsApplied": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      }
+    ],
+    "invinoveritas-signed-verdict-v0": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.invinoveritas.v0.signed_verdict_bindings_verified",
+          "canonicalResult": {
+            "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v0",
+            "proposition": "rvr.invinoveritas.v0.signed_verdict_artifact_bindings",
+            "outcome": "VERIFIED",
+            "reasonCode": "rvr.invinoveritas.v0.signed_verdict_bindings_verified",
+            "evaluation": {
+              "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V0",
+              "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+              "artifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+              "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+              "policyDigest": "fb6cbc3b42fe53305dc6771f468d3f6167499255ca86444a933c479f9c0dbaf0",
+              "declaredPolicyDigest": "fb6cbc3b42fe53305dc6771f468d3f6167499255ca86444a933c479f9c0dbaf0",
+              "decisionDigest": "76c38b150e16527c1e02fa98717622d7a8428f565ae7383c4d4547a2b07a1909",
+              "declaredDecisionDigest": "76c38b150e16527c1e02fa98717622d7a8428f565ae7383c4d4547a2b07a1909",
+              "eventDigest": "c899910492c47e9088098634aafa199e76437d35ba6859de663b8b76d503046a",
+              "declaredEventDigest": "c899910492c47e9088098634aafa199e76437d35ba6859de663b8b76d503046a",
+              "contentDigest": "70b774052a9ce40200e8a51e677e6a1b3d2af22afd759ac968d2333676d0eb55",
+              "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+              "producerVerdict": "approve_with_concerns",
+              "signatureCheck": "VALID"
+            }
+          }
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      }
+    ],
+    "invinoveritas-signed-verdict-v1": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.invinoveritas.v1.signed_verdict_bindings_verified",
+          "canonicalResult": {
+            "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v1",
+            "proposition": "rvr.invinoveritas.v1.signed_verdict_artifact_bindings",
+            "outcome": "VERIFIED",
+            "reasonCode": "rvr.invinoveritas.v1.signed_verdict_bindings_verified",
+            "evaluation": {
+              "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V1",
+              "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+              "freshnessSemantics": "COMMITMENT_REPRODUCED_CANONICALITY_NOT_ESTABLISHED",
+              "artifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+              "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+              "policyDigest": "4f09fa9bd2acc638aaed6c833a863c20763fe14a092d5604c2009146415e73aa",
+              "declaredPolicyDigest": "4f09fa9bd2acc638aaed6c833a863c20763fe14a092d5604c2009146415e73aa",
+              "decisionDigest": "fd54fc11f98353f8357716dbebd676e1e86f7f2fb14410fc70731f45523ebb10",
+              "declaredDecisionDigest": "fd54fc11f98353f8357716dbebd676e1e86f7f2fb14410fc70731f45523ebb10",
+              "freshnessBeaconDigest": "b7dfdbf3276e76fe989e5afd002967705478b80df4ebedb1725406d23f08ce5b",
+              "declaredFreshnessBeaconDigest": "b7dfdbf3276e76fe989e5afd002967705478b80df4ebedb1725406d23f08ce5b",
+              "eventDigest": "c573e7124eedff4d364ced76acfcb6e12402feeab8a37fc8b1380a6f08b6e220",
+              "declaredEventDigest": "c573e7124eedff4d364ced76acfcb6e12402feeab8a37fc8b1380a6f08b6e220",
+              "contentDigest": "127e577076b8214ad5715aaa4ade2bc642bbb724edfa8f92110c1922cec67e2b",
+              "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+              "producerVerdict": "reject",
+              "signatureCheck": "VALID"
+            }
+          }
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      }
+    ],
+    "erc8281-committed-receipt-snapshot-v0": [
+      {
+        "id": "positive",
+        "expected": "REPRODUCED",
+        "actual": "REPRODUCED",
+        "result": {
+          "recomputationStatus": "REPRODUCED",
+          "reasonCode": "rvr.recompute.identical",
+          "evaluationPerformed": true,
+          "verificationOutcome": "VERIFIED",
+          "verificationReasonCode": "rvr.erc8281.v0.commitment_verified",
+          "canonicalResult": {
+            "schema": "rvr.canonical-result.erc8281-committed-receipt-snapshot.v0",
+            "proposition": "rvr.erc8281.v0.observation_commitment_at_committed_receipt_snapshot",
+            "outcome": "VERIFIED",
+            "reasonCode": "rvr.erc8281.v0.commitment_verified",
+            "evaluation": {
+              "procedure": "ERC8281_RECOMPUTE_COMPARE_CONFIRM_INCLUSION",
+              "snapshotAssurance": "COMMITTED_RECEIPT_SNAPSHOT",
+              "hashFunction": "sha2-256",
+              "observationDigest": "9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "envelopeDigest": "9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "receiptSnapshotDigest": "d24f0205dc33c88108f1fa0caaf2d45c286298f72083fd4545cd5fe28ef7776d",
+              "chainId": "42161",
+              "transactionHash": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854",
+              "blockNumber": "352800417",
+              "blockHash": "0x31147401e22d1747af6e1411cf8837a12f27a08d6397e363cd93230059557c3d",
+              "receiptLogPosition": "0",
+              "emittingContract": "0x0c0117ac70000000000000000000000000000001",
+              "onChainDigest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+              "committer": "0xc0aa17de0000000000000000000000000000beef"
+            }
+          }
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "reason-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "result-digest-only",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "CANNOT_RECOMPUTE",
+        "result": {
+          "recomputationStatus": "CANNOT_RECOMPUTE",
+          "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "dependency-mismatch",
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+      },
+      {
+        "id": "payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "outcome+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "reason+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "result-digest+payload-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-missing",
+        "expected": "CANNOT_RECOMPUTE",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": false
+      },
+      {
+        "id": "outcome+dependency-mismatch",
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+      },
+      {
+        "id": "outcome+payload-mismatch",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.result_projection_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "malformed+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.schema_invalid",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      },
+      {
+        "id": "profile+payload-missing",
+        "expected": "GATE_REJECTED",
+        "actual": "GATE_REJECTED",
+        "result": {
+          "reasonCode": "rvr.gate.identity_mismatch",
+          "evaluationPerformed": false
+        },
+        "error": null,
+        "match": true
+      }
+    ],
+    "rust-rc2-typed-helper": [
+      {
+        "actual": "REPRODUCED",
+        "evaluationPerformed": true,
+        "id": "positive",
+        "reasonCode": "rvr.v0.digest_match",
+        "verificationOutcome": "VERIFIED"
+      },
+      {
+        "actual": "REPRODUCED",
+        "evaluationPerformed": true,
+        "id": "outcome-only",
+        "reasonCode": "rvr.v0.digest_match",
+        "verificationOutcome": "VERIFIED"
+      },
+      {
+        "actual": "REPRODUCED",
+        "evaluationPerformed": true,
+        "id": "reason-only",
+        "reasonCode": "rvr.v0.digest_match",
+        "verificationOutcome": "VERIFIED"
+      },
+      {
+        "actual": "DIVERGED",
+        "evaluationPerformed": true,
+        "id": "result-digest-only",
+        "reasonCode": "rvr.v0.digest_match",
+        "verificationOutcome": "VERIFIED"
+      },
+      {
+        "actual": "REVIEWER_ERROR_RETURN",
+        "error": "missing payload: subject",
+        "evaluationPerformed": "NOT_REPORTED",
+        "id": "payload-missing"
+      },
+      {
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Unchanged typed recompute helper has no dependency context or malformed-envelope ingress; no fictitious adapter added",
+        "id": "dependency-missing"
+      },
+      {
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Unchanged typed recompute helper has no dependency context or malformed-envelope ingress; no fictitious adapter added",
+        "id": "dependency-mismatch"
+      },
+      {
+        "actual": "REVIEWER_ERROR_RETURN",
+        "error": "payload digest mismatch: subject",
+        "evaluationPerformed": "NOT_REPORTED",
+        "id": "payload-mismatch"
+      },
+      {
+        "actual": "REVIEWER_ERROR_RETURN",
+        "error": "missing payload: subject",
+        "evaluationPerformed": "NOT_REPORTED",
+        "id": "outcome+payload-missing"
+      },
+      {
+        "actual": "REVIEWER_ERROR_RETURN",
+        "error": "missing payload: subject",
+        "evaluationPerformed": "NOT_REPORTED",
+        "id": "reason+payload-missing"
+      },
+      {
+        "actual": "REVIEWER_ERROR_RETURN",
+        "error": "missing payload: subject",
+        "evaluationPerformed": "NOT_REPORTED",
+        "id": "result-digest+payload-missing"
+      },
+      {
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Unchanged typed recompute helper has no dependency context or malformed-envelope ingress; no fictitious adapter added",
+        "id": "outcome+dependency-missing"
+      },
+      {
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Unchanged typed recompute helper has no dependency context or malformed-envelope ingress; no fictitious adapter added",
+        "id": "outcome+dependency-mismatch"
+      },
+      {
+        "actual": "REVIEWER_ERROR_RETURN",
+        "error": "payload digest mismatch: subject",
+        "evaluationPerformed": "NOT_REPORTED",
+        "id": "outcome+payload-mismatch"
+      },
+      {
+        "actual": "NOT_APPLICABLE",
+        "explanation": "Unchanged typed recompute helper has no dependency context or malformed-envelope ingress; no fictitious adapter added",
+        "id": "malformed+payload-missing"
+      },
+      {
+        "actual": "REVIEWER_ERROR_RETURN",
+        "error": "missing payload: subject",
+        "evaluationPerformed": "NOT_REPORTED",
+        "id": "profile+payload-missing"
+      }
+    ]
+  },
+  "normalization": "GATE_REJECTED normalizes thrown gate exception; REVIEWER_ERROR_RETURN is NOT equated with structured gate or CANNOT_RECOMPUTE",
+  "external_dependency_mismatch_limit": "Three external APIs expose only a boolean; individual digest mismatch marked NOT_APPLICABLE at that API"
+}

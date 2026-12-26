@@ -1,0 +1,349 @@
+{
+  "profile": "invinoveritas-signed-verdict-v0",
+  "profileDigest": "b9254fc40c3c13110fb98f080127af7c448a7b19d24944c25a0936859f139d70",
+  "gate": {
+    "gate": "RVR_INVINO_SIGNED_VERDICT_PASS",
+    "profileId": "rvr-invinoveritas-signed-verdict-v0",
+    "proposition": "rvr.invinoveritas.v0.signed_verdict_artifact_bindings",
+    "verificationProfileDigest": "b9254fc40c3c13110fb98f080127af7c448a7b19d24944c25a0936859f139d70",
+    "packageDigest": "4f902ce983e35680b3801f2b163a4953d8ac00892ba21c667544cdfcaa961caa",
+    "packageMembers": 11,
+    "upstream": {
+      "repository": "babyblueviper1/invinoveritas",
+      "revision": "25a239afabc1bb5f066e0738e6a1a7a75535f0e5",
+      "path": "examples/rvr-verdict-worked-example/verdict_proof.json",
+      "gitBlob": "e400c8f9ec188115d7710298cc22c59e7de5ab65",
+      "byteLength": "12332",
+      "sha256": "d2817c525e1cfd2a7838d9e3b6b203dd44cb18daa21361d0620f45235da0b98b"
+    },
+    "cryptography": {
+      "eventIdentity": "NIP-01",
+      "signature": "BIP-340",
+      "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7"
+    },
+    "semanticFailures": {
+      "passed": 6,
+      "total": 6,
+      "results": {
+        "artifact-digest-mismatch": "rvr.invinoveritas.v0.artifact_digest_mismatch",
+        "policy-commitment-mismatch": "rvr.invinoveritas.v0.policy_commitment_mismatch",
+        "issuer-pubkey-mismatch": "rvr.invinoveritas.v0.issuer_pubkey_mismatch",
+        "event-id-mismatch": "rvr.invinoveritas.v0.event_id_mismatch",
+        "signature-invalid": "rvr.invinoveritas.v0.signature_invalid",
+        "decision-binding-mismatch": "rvr.invinoveritas.v0.event_decision_binding_mismatch"
+      }
+    },
+    "cases": {
+      "REPRODUCED": {
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.invinoveritas.v0.signed_verdict_bindings_verified",
+        "canonicalResult": {
+          "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v0",
+          "proposition": "rvr.invinoveritas.v0.signed_verdict_artifact_bindings",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.invinoveritas.v0.signed_verdict_bindings_verified",
+          "evaluation": {
+            "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V0",
+            "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+            "artifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "policyDigest": "fb6cbc3b42fe53305dc6771f468d3f6167499255ca86444a933c479f9c0dbaf0",
+            "declaredPolicyDigest": "fb6cbc3b42fe53305dc6771f468d3f6167499255ca86444a933c479f9c0dbaf0",
+            "decisionDigest": "76c38b150e16527c1e02fa98717622d7a8428f565ae7383c4d4547a2b07a1909",
+            "declaredDecisionDigest": "76c38b150e16527c1e02fa98717622d7a8428f565ae7383c4d4547a2b07a1909",
+            "eventDigest": "c899910492c47e9088098634aafa199e76437d35ba6859de663b8b76d503046a",
+            "declaredEventDigest": "c899910492c47e9088098634aafa199e76437d35ba6859de663b8b76d503046a",
+            "contentDigest": "70b774052a9ce40200e8a51e677e6a1b3d2af22afd759ac968d2333676d0eb55",
+            "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+            "producerVerdict": "approve_with_concerns",
+            "signatureCheck": "VALID"
+          }
+        }
+      },
+      "DIVERGED": {
+        "recomputationStatus": "DIVERGED",
+        "reasonCode": "rvr.recompute.canonical_result_diverged",
+        "evaluationPerformed": true,
+        "verificationOutcome": "REFUTED",
+        "verificationReasonCode": "rvr.invinoveritas.v0.artifact_digest_mismatch",
+        "canonicalResult": {
+          "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v0",
+          "proposition": "rvr.invinoveritas.v0.signed_verdict_artifact_bindings",
+          "outcome": "REFUTED",
+          "reasonCode": "rvr.invinoveritas.v0.artifact_digest_mismatch",
+          "evaluation": {
+            "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V0",
+            "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+            "artifactDigest": "e6e85f6811b75835ee558e7365220aabaf5964aae8b39af68bf1251e618f0b91",
+            "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "policyDigest": "fb6cbc3b42fe53305dc6771f468d3f6167499255ca86444a933c479f9c0dbaf0",
+            "declaredPolicyDigest": "fb6cbc3b42fe53305dc6771f468d3f6167499255ca86444a933c479f9c0dbaf0",
+            "decisionDigest": "76c38b150e16527c1e02fa98717622d7a8428f565ae7383c4d4547a2b07a1909",
+            "declaredDecisionDigest": "76c38b150e16527c1e02fa98717622d7a8428f565ae7383c4d4547a2b07a1909",
+            "eventDigest": "c899910492c47e9088098634aafa199e76437d35ba6859de663b8b76d503046a",
+            "declaredEventDigest": "c899910492c47e9088098634aafa199e76437d35ba6859de663b8b76d503046a",
+            "contentDigest": "70b774052a9ce40200e8a51e677e6a1b3d2af22afd759ac968d2333676d0eb55",
+            "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+            "producerVerdict": "approve_with_concerns",
+            "signatureCheck": "VALID"
+          }
+        }
+      },
+      "UNVERIFIABLE_REPRODUCED": {
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "verificationOutcome": "UNVERIFIABLE",
+        "verificationReasonCode": "rvr.invinoveritas.v0.required_artifact_unavailable",
+        "canonicalResult": {
+          "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v0",
+          "proposition": "rvr.invinoveritas.v0.signed_verdict_artifact_bindings",
+          "outcome": "UNVERIFIABLE",
+          "reasonCode": "rvr.invinoveritas.v0.required_artifact_unavailable",
+          "evaluation": {
+            "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V0",
+            "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+            "artifactDigest": null,
+            "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "policyDigest": null,
+            "declaredPolicyDigest": "fb6cbc3b42fe53305dc6771f468d3f6167499255ca86444a933c479f9c0dbaf0",
+            "decisionDigest": null,
+            "declaredDecisionDigest": "76c38b150e16527c1e02fa98717622d7a8428f565ae7383c4d4547a2b07a1909",
+            "eventDigest": null,
+            "declaredEventDigest": "c899910492c47e9088098634aafa199e76437d35ba6859de663b8b76d503046a",
+            "contentDigest": null,
+            "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+            "producerVerdict": null,
+            "signatureCheck": "NOT_PERFORMED"
+          }
+        }
+      },
+      "CANNOT_RECOMPUTE": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+        "evaluationPerformed": false
+      },
+      "NORMATIVE_DEPENDENCY_CANNOT_RECOMPUTE": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+        "evaluationPerformed": false
+      },
+      "TAMPERED_PROFILE_CONSTRAINTS_PIN": {
+        "gateStatus": "REJECTED",
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "constraintsApplied": false
+      },
+      "PROJECTION_NEGATIVE_CONTROL": {
+        "gateStatus": "REJECTED",
+        "reasonCode": "rvr.gate.result_projection_mismatch"
+      },
+      "HIDDEN_STATE_NEGATIVE_CONTROL": {
+        "gateStatus": "REJECTED",
+        "reasonCode": "rvr.gate.evidence_closure_incomplete",
+        "evaluationPerformed": false
+      },
+      "JUDGMENT_BOUNDARY": {
+        "verificationOutcome": "VERIFIED",
+        "producerVerdict": "approve_with_concerns",
+        "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+        "producerVerdictEqualsRvrOutcome": false
+      }
+    }
+  },
+  "rows": [
+    {
+      "id": "positive",
+      "expected": "REPRODUCED",
+      "actual": "REPRODUCED",
+      "result": {
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.invinoveritas.v0.signed_verdict_bindings_verified",
+        "canonicalResult": {
+          "schema": "rvr.canonical-result.invinoveritas-signed-verdict.v0",
+          "proposition": "rvr.invinoveritas.v0.signed_verdict_artifact_bindings",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.invinoveritas.v0.signed_verdict_bindings_verified",
+          "evaluation": {
+            "procedure": "INVINO_SIGNED_VERDICT_BINDING_VERIFY_V0",
+            "judgmentSemantics": "COMMITTED_AUTHENTICATED_NOT_REDERIVED",
+            "artifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "declaredArtifactDigest": "8a2f048f6d269923a91825beae44e397df0fb73cdb0a386ca6908ebb4c5fb19f",
+            "policyDigest": "fb6cbc3b42fe53305dc6771f468d3f6167499255ca86444a933c479f9c0dbaf0",
+            "declaredPolicyDigest": "fb6cbc3b42fe53305dc6771f468d3f6167499255ca86444a933c479f9c0dbaf0",
+            "decisionDigest": "76c38b150e16527c1e02fa98717622d7a8428f565ae7383c4d4547a2b07a1909",
+            "declaredDecisionDigest": "76c38b150e16527c1e02fa98717622d7a8428f565ae7383c4d4547a2b07a1909",
+            "eventDigest": "c899910492c47e9088098634aafa199e76437d35ba6859de663b8b76d503046a",
+            "declaredEventDigest": "c899910492c47e9088098634aafa199e76437d35ba6859de663b8b76d503046a",
+            "contentDigest": "70b774052a9ce40200e8a51e677e6a1b3d2af22afd759ac968d2333676d0eb55",
+            "issuerPubkey": "6786e18a864893a900bd9858e650f67ccc3513f248fed374b591e2ff6922fbb7",
+            "producerVerdict": "approve_with_concerns",
+            "signatureCheck": "VALID"
+          }
+        }
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "outcome-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "reason-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "result-digest-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "dependency-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "dependency-mismatch",
+      "actual": "NOT_APPLICABLE",
+      "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+    },
+    {
+      "id": "payload-mismatch",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "outcome+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "reason+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "result-digest+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+dependency-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+dependency-mismatch",
+      "actual": "NOT_APPLICABLE",
+      "explanation": "Recompute API exposes only dependencies_available, no individual dependency-byte override. Do not equate false availability with digest mismatch."
+    },
+    {
+      "id": "outcome+payload-mismatch",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "malformed+payload-missing",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.schema_invalid",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "profile+payload-missing",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    }
+  ]
+}
