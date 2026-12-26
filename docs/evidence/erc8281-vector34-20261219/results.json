@@ -1,0 +1,104 @@
+{
+  "reference": {
+    "directControl": {
+      "after": {
+        "valid": true
+      },
+      "before": {
+        "reason": "receipt_tx_hash_mismatch",
+        "valid": false
+      }
+    },
+    "lookups": {
+      "direct": {
+        "pair": {
+          "31": "receipt_tx_hash_mismatch",
+          "34": "receipt_tx_hash_mismatch"
+        },
+        "reasonDifferences": [
+          "31"
+        ],
+        "verdictsMatched": 33
+      },
+      "indexed": {
+        "pair": {
+          "31": "receipt_not_found",
+          "34": "receipt_not_found"
+        },
+        "reasonDifferences": [
+          "34"
+        ],
+        "verdictsMatched": 33
+      },
+      "published": {
+        "pair": {
+          "31": "receipt_not_found",
+          "34": "receipt_tx_hash_mismatch"
+        },
+        "reasonDifferences": [],
+        "verdictsMatched": 33
+      }
+    },
+    "suite": {
+      "failedWithParentVerifier": [
+        "34"
+      ],
+      "merge": "ef6cf0419ca318d3ad217e88ae19b9d8ffe168c7",
+      "parentVerifier": "899c3000c277870836e9985f36102da250c09cb4",
+      "passed": 34,
+      "passedWithParentVerifier": 33
+    }
+  },
+  "snapshotProfile": {
+    "derivedPair": {
+      "addedBlockHash": "0x31147401e22d1747af6e1411cf8837a12f27a08d6397e363cd93230059557c3d",
+      "results": {
+        "01": {
+          "againstOtherReceipt": "DIVERGED",
+          "againstSelf": "REPRODUCED",
+          "receipt": {
+            "claimDigest": "dafa85a021ce56090d805d1cd74b0b67f29d435c789b1edc9d9a464da000a664",
+            "evidenceSetDigest": "e000c0f6a0f794a3f8dec5fb25ab2df425bec29ad0b75874351b09b615a8f737",
+            "outcome": "VERIFIED",
+            "reasonCode": "rvr.erc8281.v0.commitment_verified",
+            "resultDigest": "6fb5c7c2ed545e1bd988c1ae4a1b590912f572800229c08b601ce68e59ccabff",
+            "verificationProfileDigest": "cb7cc9ab4e544a56c0272a260990152f4af4060f2977a8550ecc3e6f14e5de6a"
+          }
+        },
+        "34": {
+          "againstOtherReceipt": "DIVERGED",
+          "againstSelf": "REPRODUCED",
+          "receipt": {
+            "claimDigest": "dafa85a021ce56090d805d1cd74b0b67f29d435c789b1edc9d9a464da000a664",
+            "evidenceSetDigest": "c7700c1187edb53101072c0cce6084086c8103433c4d31ed19b85900aa966c98",
+            "outcome": "REFUTED",
+            "reasonCode": "rvr.erc8281.v0.transaction_hash_mismatch",
+            "resultDigest": "fce8e3107aa469e8bdfa9fcf2e8195a1ca33115e72ac4d01732b2e11566b01f1",
+            "verificationProfileDigest": "cb7cc9ab4e544a56c0272a260990152f4af4060f2977a8550ecc3e6f14e5de6a"
+          }
+        }
+      }
+    },
+    "originalEnvelopes": {
+      "01": {
+        "evaluationPerformed": false,
+        "gate": "REJECTED",
+        "missing": "block_hash",
+        "reasonCode": "rvr.gate.schema_invalid"
+      },
+      "31": {
+        "evaluationPerformed": false,
+        "gate": "REJECTED",
+        "missing": "block_hash",
+        "reasonCode": "rvr.gate.schema_invalid"
+      },
+      "34": {
+        "evaluationPerformed": false,
+        "gate": "REJECTED",
+        "missing": "block_hash",
+        "reasonCode": "rvr.gate.schema_invalid"
+      }
+    },
+    "packageDigest": "dadc31725fa9f5a5cfb3e20c6849b4043e78d29b30bd7a016aca9184cb8588ba"
+  }
+}
