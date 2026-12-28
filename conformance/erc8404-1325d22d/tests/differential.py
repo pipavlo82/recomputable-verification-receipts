@@ -3,10 +3,31 @@ import copy
 import json
 import random
 
-from cases import ALPHA, b64, encode, sha
+from cases import ALPHA, G, H, PROFILE, Case, b64, encode, sha
+
+
+def pointer_cases():
+    """Exercise both bootstrap pointer patterns before profile capability checks."""
+    for field in ("outcomeProjection", "schemaPointer"):
+        prefix = "#/" if field == "schemaPointer" else "/"
+        for char in ("\n", "\r", "\u2028", "\u2029", "\u0085"):
+            case = Case(f"{field}-U+{ord(char):04X}")
+            case.manifest["canonicalResultContract"][field] = prefix + "a" + char + "b"
+            raw = encode(case.manifest)
+            case.supply(PROFILE, raw)
+            case.h["verificationProfileDigest"] = sha(raw)
+            if char == "\u0085":  # Not an ECMAScript line terminator.
+                yield case.done("4", H, "PROFILE_UNSUPPORTED", "skip")
+            else:
+                yield case.done("1", G, "PROFILE_SCHEMA_INVALID", "skip")
 
 
 def differential(run_both):
+    pointers = list(pointer_cases())
+    results = run_both([packet for _, packet, _ in pointers])
+    for (name, _, expected), result in zip(pointers, results, strict=True):
+        assert result["called"] == "0" and result["bytes"] == b64(expected), name
+
     rng = random.Random(8404)
 
     def point():
@@ -56,5 +77,5 @@ def differential(run_both):
             node[trail[-1]] = value
             packets.append({"request":b64(encode(c)), "files":{}})
     observations = run_both(packets)
-    return {"unicodeTrees":len(vectors), "fieldSubstitutions":len(packets),
+    return {"pointerCases":len(pointers), "unicodeTrees":len(vectors), "fieldSubstitutions":len(packets),
             "fieldReportsSHA256":sha(encode(observations))}

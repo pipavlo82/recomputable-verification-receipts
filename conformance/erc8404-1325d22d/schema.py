@@ -9,9 +9,15 @@ from codec import Invalid, check, obj, text
 
 DIALECT = "https://json-schema.org/draft/2020-12/schema"
 BOOT = "148afeb484d3866c1caae82e574182c1b748dd461dfaeb1d8095ecf4905690c1"
+# ECMAScript dot excludes four line terminators. Python dot excludes only LF.
+# Map just the two approved pointer expressions. Keep all other patterns literal.
+POINTER_PATTERNS = {
+    r"^/.*$": r"^/[^\n\r\u2028\u2029]*$",
+    r"^#(?:/.*)?$": r"^#(?:/[^\n\r\u2028\u2029]*)?$",
+}
 PATTERNS = {
     r"^[0-9a-f]{64}$", r"^[A-Za-z0-9][A-Za-z0-9._-]*$",
-    r"^[^/\\:][^\\:]*$", r"^#(?:/.*)?$", r"^/.*$",
+    r"^[^/\\:][^\\:]*$", *POINTER_PATTERNS,
     r"^(0|[1-9][0-9]*)$",
 }
 KEYS = set("$schema $id title description type const enum required properties "
@@ -131,6 +137,8 @@ class Schema:
         if type(data) is str:
             if "minLength" in node and len(data) < count(node["minLength"]):
                 return False
-            if "pattern" in node and re.fullmatch(node["pattern"], data, re.ASCII) is None:
-                return False
+            if "pattern" in node:
+                pattern = POINTER_PATTERNS.get(node["pattern"], node["pattern"])
+                if re.fullmatch(pattern, data, re.ASCII) is None:
+                    return False
         return True
