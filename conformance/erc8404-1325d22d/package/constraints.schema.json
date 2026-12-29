@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/rvr/1325d22d/constraints",
+  "type": "object",
+  "required": [
+    "profileId"
+  ],
+  "properties": {
+    "profileId": {
+      "const": "rvr-sha256-equals-erc8404-1325d22d-1"
+    }
+  }
+}

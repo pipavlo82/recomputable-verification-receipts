@@ -1,0 +1,49 @@
+{
+  "profileId": "rvr-sha256-equals-erc8404-1325d22d-1",
+  "procedure": "ethereum/ERCs@1325d22d77de61030c2a4b7fe26a7b74c286486a/ERCS/erc-8404.md",
+  "procedureSha256": "a6f18d2dbbb54d6f6e66d3c4d4d28e820c35459e6b47edf8d9c0eee70322ce1f",
+  "operation": "SHA256_EQUALS",
+  "statement": "The exact payload of claim.evidenceMember has the SHA-256 in claim.expectedDigest. All members are committed. Resolve each dependency only inside the supplied package and use the independently authenticated bootstrap schema.",
+  "outcomes": {
+    "VERIFIED": "The named PRESENT payload matches. Project rvr.v0.digest_match.",
+    "REFUTED": "The named PRESENT payload has a different digest. Project rvr.v0.digest_mismatch.",
+    "UNVERIFIABLE": "The named member is UNAVAILABLE. Project rvr.v0.required_evidence_unavailable and record null observedDigest."
+  },
+  "result": "Carry operation, evidenceMember and expectedDigest from the claim and observedDigest from the actual payload or null. Use the committed result schema and project outcome and reasonCode literally. Never derive a semantic outcome from a gate, hold or evaluator failure.",
+  "order": "ERC-8404 ordered procedure. At step 3 use manifest, constraints, specification, vector members and schema contracts in that order, skipping optional dependencies. Check original syntax and shape before result digest and both projections. At step 5 check hidden input and shape before exact closure. Diagnostics describe the winning check only.",
+  "registry": {
+    "namespace": "local-sha256-1325d22d",
+    "scope": "all-applicable",
+    "aliases": "forbidden",
+    "discovery": "static-local-defs",
+    "roles": [
+      {
+        "dependency": "constraints",
+        "uri": "https://example.invalid/rvr/1325d22d/constraints",
+        "dialect": "https://json-schema.org/draft/2020-12/schema",
+        "roots": [
+          "#"
+        ]
+      },
+      {
+        "dependency": "contracts",
+        "uri": "https://example.invalid/rvr/1325d22d/contracts",
+        "dialect": "https://json-schema.org/draft/2020-12/schema",
+        "roots": [
+          "#",
+          "#/$defs/claim",
+          "#/$defs/evidenceSet",
+          "#/$defs/canonicalResult"
+        ]
+      }
+    ]
+  },
+  "schemaRules": "Closed 2020-12 subset. Each role is the one document root at the pinned dependency. Use unique exact HTTPS IDs, no aliases, no network. Follow local $defs references and properties, items and oneOf recursively. Declarations outside those paths are dormant. Generic manifest schema has a separate bootstrap namespace. Unlisted catalog entries are integrity only.",
+  "report": "rvr.ordered.observation.1",
+  "normalization": "Sort descriptors by decoded member id, Unicode scalar ascending without normalization. Preserve all other arrays and exact strings. A named unavailable member alone yields observedDigest null. No ambient inputs.",
+  "input": "Use exactly one receipt or receiptBase64 and one candidate. The candidate has claim, evidenceSet and exactly one of the payloads array or the unique-id payloadsBase64 object. Each array entry has exactly id and base64. Canonically padded RFC 4648 base64 including the empty string resolves a payload. No originalBase64 means absence. An unsolicited deliveryBase64 has no effect without an authenticated obligation.",
+  "authority": "Use the manifest dependency IDs bootstrap, constraints, specification and contracts. Schema locations are the document root and its local pointers in each role. The root IDs use lowercase HTTPS host example.invalid with plain nonempty ASCII path segments. For these canonical IDs, compare the bytes of resolved identity without an empty fragment. Embedded resources, aliases and external references are outside the local profile. A reference to a missing local definition is invalid.",
+  "policy": "No original is required unless a committed obligation says so. deliveryEvidenceDigest has no assigned role. Only legacyDeliveryPin is a legacy commitment. Variant delivery rules and snapshots are for separate test profiles. The selected base profile does not authenticate real-world delivery.",
+  "tieBreak": "Profile order within a gate is envelope before content, digest before projections, shared diagnostic for either projection, original requirement before delivery requirement and registry roles in listed order after established defects take precedence over unavailable capability. Closure uses one diagnostic for all violations.",
+  "validation": "The evaluation schema must hold and the outcome and reason must follow the observed and expected digests. A missing or different representation cannot override a matching supplied-original obligation."
+}

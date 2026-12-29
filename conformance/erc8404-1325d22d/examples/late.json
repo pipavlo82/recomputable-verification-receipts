@@ -1,0 +1,33 @@
+{
+  "receipt": {
+    "claimDigest": "f78fe1440441acfecc29e43d807e3a3d4751fab83bb9df56cfbcfa787dcc7ebf",
+    "evidenceSetDigest": "595eb30c62c3a51abf017be75389eca0d3851b8cbe04ffc5535eb216127658db",
+    "outcome": "REFUTED",
+    "reasonCode": "rvr.v0.digest_match",
+    "resultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46",
+    "verificationProfileDigest": "5851d0dc41a18c5d6c570f79b5f95bdcfc7632883d65378a38fbac81a529fea1"
+  },
+  "candidate": {
+    "claim": {
+      "schema": "rvr.claim.sha256-equals.v0",
+      "operation": "SHA256_EQUALS",
+      "evidenceMember": "subject",
+      "expectedDigest": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8"
+    },
+    "evidenceSet": {
+      "schema": "rvr.evidence-set.v0",
+      "members": [
+        {
+          "id": "subject",
+          "status": "PRESENT",
+          "mediaType": "application/octet-stream",
+          "byteLength": "5",
+          "digest": "8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8"
+        }
+      ]
+    },
+    "payloadsBase64": {
+      "subject": "YWxwaGE="
+    }
+  }
+}

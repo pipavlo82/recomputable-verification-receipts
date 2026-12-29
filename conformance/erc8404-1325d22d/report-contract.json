@@ -1,0 +1,115 @@
+{
+  "name": "rvr.ordered.observation",
+  "version": "1",
+  "scope": "The two inputs describe the same independently authenticated comparison context. Its identifier is a lower-case SHA-256. Missing or unequal context identifiers do not authorize a byte comparison.",
+  "options": {
+    "wire": {
+      "type": "enum",
+      "values": [
+        "canonical",
+        "json"
+      ],
+      "default": "canonical"
+    }
+  },
+  "framing": "Exactly one UTF-8 JSON report. No duplicate decoded names, numbers, BOM or lone surrogates. The canonical option requires exact RVR canonical UTF-8 bytes. The json option also accepts alternate valid RVR JSON spellings. Unknown options are invalid. Option names match the decoded scalar sequence exactly.",
+  "fields": "Use the semantic fields and applicability from ERC-8404 at 1325d22d77de61030c2a4b7fe26a7b74c286486a. diagnostic contains only step and reason. A result-bearing arm additionally carries canonicalResultBase64. Accepted evidence carries deliveryAcceptance with evidenceDigest and, for a replacement rule, ruleDigest.",
+  "validation": "Check required fields, tag, stage, invocation, allowed scopes, diagnostic, accepted-evidence digest shape and canonical result. Comparison validates report structure. Independent validation of source records, policy applicability, profile and proof of delivery remains with the caller.",
+  "diagnostics": {
+    "1": {
+      "GATE_REJECTED": [
+        "RECEIPT_SHAPE",
+        "PROFILE_SCHEMA_INVALID"
+      ],
+      "CANNOT_RECOMPUTE": [
+        "MANIFEST_UNAVAILABLE",
+        "BOOTSTRAP_UNAVAILABLE"
+      ]
+    },
+    "2": {
+      "GATE_REJECTED": [
+        "SELECTED_PROFILE_DIGEST_MISMATCH",
+        "BOOTSTRAP_PIN_MISMATCH"
+      ]
+    },
+    "3": {
+      "CANNOT_RECOMPUTE": [
+        "DEPENDENCY_UNAVAILABLE",
+        "DEPENDENCY_DIGEST_MISMATCH",
+        "PRESENT_PAYLOAD_UNAVAILABLE"
+      ]
+    },
+    "4": {
+      "CANNOT_RECOMPUTE": [
+        "PROFILE_UNSUPPORTED"
+      ]
+    },
+    "5": {
+      "GATE_REJECTED": [
+        "CLOSURE_INVALID"
+      ]
+    },
+    "7": {
+      "EVALUATION_FAILED": [
+        "INVOCATION_FAILED"
+      ]
+    },
+    "8": {
+      "EVALUATION_FAILED": [
+        "INVALID_CANDIDATE_RESULT"
+      ]
+    },
+    "9": {
+      "GATE_REJECTED": [
+        "ORIGINAL_PROJECTION_MISMATCH"
+      ],
+      "DIVERGED": [
+        "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED"
+      ]
+    },
+    "10": {
+      "DIVERGED": [
+        "IDENTITY_DIVERGED"
+      ],
+      "REPRODUCED": [
+        "IDENTICAL"
+      ]
+    },
+    "4a": {
+      "GATE_REJECTED": [
+        "DECLARATION_INVALID"
+      ]
+    },
+    "4b": {
+      "GATE_REJECTED": [
+        "RESOURCE_BINDING",
+        "MISSING_AUTHORITY",
+        "INVALID_RESOURCE"
+      ],
+      "CANNOT_RECOMPUTE": [
+        "UNSUPPORTED_CAPABILITY"
+      ]
+    },
+    "4c": {
+      "GATE_REJECTED": [
+        "PROFILE_CONSTRAINT",
+        "UNKNOWN_REASON",
+        "INVALID_SCHEMA"
+      ]
+    },
+    "4d": {
+      "GATE_REJECTED": [
+        "ORIGINAL_INGRESS_INVALID",
+        "RAW_ORIGINAL_MISMATCH",
+        "ORIGINAL_RESULT_INVALID",
+        "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "ORIGINAL_PROJECTION_MISMATCH",
+        "DELIVERY_INVALID"
+      ],
+      "CANNOT_RECOMPUTE": [
+        "ORIGINAL_UNAVAILABLE",
+        "DELIVERY_UNAVAILABLE"
+      ]
+    }
+  }
+}

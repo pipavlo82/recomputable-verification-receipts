@@ -1,0 +1,135 @@
+{
+  "schema": "rvr.verification-profile.v0",
+  "profileId": "rvr-sha256-equals-erc8404-1325d22d-1",
+  "profileSchemaContract": {
+    "manifest": {
+      "id": "bootstrap",
+      "path": "manifest.schema.json",
+      "requiredForRecomputation": true,
+      "sha256": "148afeb484d3866c1caae82e574182c1b748dd461dfaeb1d8095ecf4905690c1"
+    },
+    "constraints": {
+      "id": "constraints",
+      "path": "constraints.schema.json",
+      "requiredForRecomputation": true,
+      "sha256": "021c6bf61f14b7343ede64d61560e8cfa1b6c79c9c056b7b2bad6102e7af1e66"
+    }
+  },
+  "dependencyResolution": {
+    "base": "SUPPLIED_PROFILE_PACKAGE_ROOT",
+    "pathFormat": "relative-posix-no-empty-dot-dotdot-or-colon-segments",
+    "locatorRole": "NORMATIVE_PACKAGE_RELATIVE_PATH",
+    "verificationOrder": "resolve-read-sha256-match-use"
+  },
+  "verificationSpecification": {
+    "id": "specification",
+    "path": "specification.json",
+    "requiredForRecomputation": true,
+    "sha256": "9ad3fe19da1b5e88d84033d968130e22260b792fee216bfe4c9d4fce2635d19a"
+  },
+  "conformanceVectorSet": {
+    "id": "rvr-ordered-examples-1325d22d-1",
+    "members": [
+      {
+        "id": "vectors",
+        "path": "vectors.json",
+        "requiredForRecomputation": false,
+        "sha256": "381baa250564b8ff64167fb8c54b1fd0c586eb0f54bf2e90b4ea2bcb5fb911a5"
+      }
+    ],
+    "digest": "f037a23e0417ae6a502b25e6984694ede8f50d113cfe71b3bc864f725a213da0",
+    "digestRule": "sha256-utf8-sorted-path-tab-file-sha256-lf-rows"
+  },
+  "canonicalByteContract": {
+    "id": "rvr-canonical-json-v0",
+    "encoding": "UTF-8",
+    "domain": "null-boolean-unicode-scalar-string-array-object",
+    "objectKeyOrder": "unicode-scalar-value-ascending",
+    "arrayOrder": "preserved-with-duplicates",
+    "unicode": "scalar-values-only-no-normalization",
+    "numbers": "forbidden",
+    "stringEscaping": "rvr-json-string-escaping-v0",
+    "solidus": "literal",
+    "lineSeparators": "U+2028-and-U+2029-literal",
+    "whitespace": "none"
+  },
+  "schemaContracts": [
+    {
+      "id": "contracts",
+      "path": "contracts.schema.json",
+      "requiredForRecomputation": true,
+      "sha256": "041e290e25da6c2a88f7be286a777c8157225079ef48d478c6daf97b9d6f37bd"
+    },
+    {
+      "id": "catalog",
+      "path": "catalog.bin",
+      "requiredForRecomputation": true,
+      "sha256": "f299859658717d1ea23909285e0708498d6cd96f6538a19dd2410a3238f47200"
+    }
+  ],
+  "evidenceSetContract": {
+    "schemaPath": "contracts.schema.json",
+    "schemaSha256": "041e290e25da6c2a88f7be286a777c8157225079ef48d478c6daf97b9d6f37bd",
+    "schemaPointer": "#/$defs/evidenceSet",
+    "digestRule": "sha256-utf8-rvr-canonical-json-v0-normalized-member-order"
+  },
+  "canonicalResultContract": {
+    "schemaPath": "contracts.schema.json",
+    "schemaSha256": "041e290e25da6c2a88f7be286a777c8157225079ef48d478c6daf97b9d6f37bd",
+    "schemaPointer": "#/$defs/canonicalResult",
+    "outcomeProjection": "/outcome",
+    "reasonCodeProjection": "/reasonCode"
+  },
+  "resultHashRules": {
+    "algorithm": "SHA-256",
+    "input": "rvr-canonical-json-v0(canonicalResult)",
+    "encoding": "UTF-8-exactly-once",
+    "output": "lowercase-hex-no-prefix"
+  },
+  "reasonCodeNamespace": {
+    "verification": [
+      "rvr.v0.digest_match",
+      "rvr.v0.digest_mismatch",
+      "rvr.v0.required_evidence_unavailable"
+    ],
+    "recomputation": [
+      "IDENTICAL",
+      "IDENTITY_DIVERGED",
+      "RESULT_DIGEST_DIVERGED_ORIGINAL_UNVALIDATED",
+      "BOOTSTRAP_UNAVAILABLE",
+      "MANIFEST_UNAVAILABLE",
+      "DEPENDENCY_UNAVAILABLE",
+      "DEPENDENCY_DIGEST_MISMATCH",
+      "PRESENT_PAYLOAD_UNAVAILABLE",
+      "PROFILE_UNSUPPORTED",
+      "UNSUPPORTED_CAPABILITY",
+      "ORIGINAL_UNAVAILABLE",
+      "DELIVERY_UNAVAILABLE"
+    ],
+    "gateRejections": [
+      "RECEIPT_SHAPE",
+      "PROFILE_SCHEMA_INVALID",
+      "SELECTED_PROFILE_DIGEST_MISMATCH",
+      "BOOTSTRAP_PIN_MISMATCH",
+      "DECLARATION_INVALID",
+      "MISSING_AUTHORITY",
+      "RESOURCE_BINDING",
+      "INVALID_RESOURCE",
+      "PROFILE_CONSTRAINT",
+      "UNKNOWN_REASON",
+      "ORIGINAL_INGRESS_INVALID",
+      "RAW_ORIGINAL_MISMATCH",
+      "ORIGINAL_RESULT_INVALID",
+      "ORIGINAL_RESULT_DIGEST_MISMATCH",
+      "ORIGINAL_PROJECTION_MISMATCH",
+      "DELIVERY_INVALID",
+      "CLOSURE_INVALID",
+      "INVALID_SCHEMA"
+    ]
+  },
+  "externalContextPolicy": {
+    "mode": "FORBIDDEN_UNLESS_COMMITTED",
+    "ambientInputs": "FORBIDDEN",
+    "immutableCommitments": []
+  }
+}
