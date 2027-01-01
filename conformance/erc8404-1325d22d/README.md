@@ -65,12 +65,20 @@ For report comparison, `comparison.py` and `comparison.ts` expose `compare(left,
 
 ## Coverage and limits
 
-The decision suite contains 183 named tests and 720 combinations, covering 884 distinct input packages across 903 executions per implementation. The suite checks the nine combined failures, the three original availability reports, all sixteen paired-control decisions, the three UNAVAILABLE cases, and additional gate, evaluation, policy, comparison and serialization cases. See [the exact examples](https://github.com/ethereum/ERCs/blob/1325d22d77de61030c2a4b7fe26a7b74c286486a/ERCS/erc-8404.md#L708-L765). Each example is instantiated as concrete input. The test driver maps the richer observations back to the illustrative fields. It also checks exact independent expected bytes, the actual invocation counter, dependency reads and cross-runtime issuance.
+The decision suite contains 184 named tests and 720 combinations, covering 885 distinct input packages across 904 executions per implementation. The suite checks the nine combined failures, the three original availability reports, all sixteen paired-control decisions, the three UNAVAILABLE cases, and additional gate, evaluation, policy, comparison and serialization cases. See [the exact examples](https://github.com/ethereum/ERCs/blob/1325d22d77de61030c2a4b7fe26a7b74c286486a/ERCS/erc-8404.md#L708-L765). Each example is instantiated as concrete input. The test driver maps the richer observations back to the illustrative fields. It also checks exact independent expected bytes, the actual invocation counter, dependency reads and cross-runtime issuance.
+
+Both CLIs replay [GitSerge-crypto's example for issue #14](https://github.com/pipavlo82/recomputable-verification-receipts/issues/14#issuecomment-8278059522). The test changes only `receipt.outcome` in `alpha.json` from `VERIFIED` to `REFUTED`. The first two runs use identical request bytes. All three stop before evaluation.
+
+| Case | Test action | Step | Decision | Reason |
+| --- | --- | --- | --- | --- |
+| `issue14-spec` | Withhold `specification.json` | 3 | `CANNOT_RECOMPUTE` | `DEPENDENCY_UNAVAILABLE` |
+| `C4-restored` | Restore the file | 4d | `GATE_REJECTED` | `ORIGINAL_PROJECTION_MISMATCH` |
+| `issue14` | Empty `payloadsBase64` | 3 | `CANNOT_RECOMPUTE` | `PRESENT_PAYLOAD_UNAVAILABLE` |
 
 - The profile adopts the v0 data shapes and the stable reason labels for this proposition. Its own committed specification, schema roots, procedure and identity are distinct.
 - The only installed profile is the one above. The adapters pin the generic bootstrap schema independently of the supplied package. Required files are read relative to an explicit root, cached and authenticated before interpretation. Use an immutable local package during a run.
 - The local validator covers the authenticated closed subset of JSON Schema 2020-12 with local definitions, static roots and no aliases. The registry checks all applicable resources. This is a bounded implementation. It does not implement arbitrary network resolution, additional schema vocabularies, remote profiles or wallet policy.
 - Delivery, snapshots and alternative schema capabilities use separate synthetic, explicitly admitted test profiles in `tests/`. Only the test driver supplies those pins. The delivery fixture is an authenticated test assertion with a fixed digest and predefined statement. It establishes no real-world delivery. No test option is consumed by the normal CLI.
-- Python and TypeScript implement separate decision paths with shared fixtures and expectations. Agreement is local interoperability evidence. External replication by another author remains outstanding.
+- Python and TypeScript implement separate decision paths with shared fixtures and expectations. Agreement is local interoperability evidence. GitSerge-crypto reported the issue #14 cases in Python only.
 
 Use [the historical adapters](../rvr-v0/README.md) for historical data. Keep external Lean replay profiles and other profiles under their own commitments. Changing a committed procedure requires a separate profile digest.

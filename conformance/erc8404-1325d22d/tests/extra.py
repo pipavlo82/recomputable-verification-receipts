@@ -1,6 +1,6 @@
 """Regression controls. Each artificial authority is isolated from normal CLI admission."""
 from cases import (
-    ALPHA, CONSTRAINTS, D, F, G, H, HEADER, PKG, PROFILE, R, SCHEMA, VECTORS,
+    ALPHA, CONSTRAINTS, D, F, G, H, HEADER, PKG, PROFILE, R, SCHEMA, SPEC, VECTORS,
     ZERO, Case, b64, base64, deepcopy, encode, json, missing, present, sha,
 )
 
@@ -28,6 +28,7 @@ def core():
     c.h["resultDigest"] = ZERO
     yield c.done("4d", G, "ORIGINAL_RESULT_DIGEST_MISMATCH", "bad")
     yield Case("C4-restored").conflict().done("4d", G, "ORIGINAL_PROJECTION_MISMATCH", "bad")
+    yield Case("issue14-spec").conflict().missing(SPEC).done("3", H, "DEPENDENCY_UNAVAILABLE", "skip")
     yield Case("issue14").no_payload().conflict().done("3", H, "PRESENT_PAYLOAD_UNAVAILABLE", "skip")
     yield Case("issue14-late").no_payload().conflict().no_original().done("3", H, "PRESENT_PAYLOAD_UNAVAILABLE", "skip")
     c = Case("reason-conflict")
