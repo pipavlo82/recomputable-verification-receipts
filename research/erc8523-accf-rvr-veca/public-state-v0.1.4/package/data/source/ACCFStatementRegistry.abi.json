@@ -1,0 +1,1735 @@
+[
+  {
+    "inputs": [
+      {
+        "internalType": "address",
+        "name": "unitRegistry",
+        "type": "address"
+      },
+      {
+        "internalType": "address",
+        "name": "profileRegistry",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "constructor"
+  },
+  {
+    "inputs": [],
+    "name": "ADAPTER_GAS",
+    "outputs": [
+      {
+        "internalType": "uint256",
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "ADAPTER_RESERVE",
+    "outputs": [
+      {
+        "internalType": "uint256",
+        "name": "",
+        "type": "uint256"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "CLOCK_MODE",
+    "outputs": [
+      {
+        "internalType": "string",
+        "name": "",
+        "type": "string"
+      }
+    ],
+    "stateMutability": "pure",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bool",
+        "name": "liveEvidence",
+        "type": "bool"
+      }
+    ],
+    "name": "applicability",
+    "outputs": [
+      {
+        "internalType": "bool",
+        "name": "applicable",
+        "type": "bool"
+      },
+      {
+        "internalType": "uint32",
+        "name": "flags",
+        "type": "uint32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "clock",
+    "outputs": [
+      {
+        "internalType": "uint48",
+        "name": "",
+        "type": "uint48"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "policyId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "evaluate",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "enum ACCFTypes.Result",
+            "name": "overall",
+            "type": "uint8"
+          },
+          {
+            "internalType": "enum ACCFTypes.Result[3]",
+            "name": "axes",
+            "type": "uint8[3]"
+          },
+          {
+            "internalType": "bool",
+            "name": "cellComplete",
+            "type": "bool"
+          },
+          {
+            "internalType": "bool",
+            "name": "baseline",
+            "type": "bool"
+          },
+          {
+            "internalType": "bool",
+            "name": "stateAccepted",
+            "type": "bool"
+          },
+          {
+            "internalType": "enum ACCFTypes.OperatingState",
+            "name": "state",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint32",
+            "name": "flags",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint48",
+            "name": "timepoint",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint256",
+            "name": "open",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "receipt",
+            "type": "bytes32"
+          }
+        ],
+        "internalType": "struct ACCFTypes.Evaluation",
+        "name": "ev",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "evidenceOf",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "address",
+            "name": "adapter",
+            "type": "address"
+          },
+          {
+            "internalType": "address",
+            "name": "source",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "recordId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "commitment",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bool",
+            "name": "dynamic",
+            "type": "bool"
+          }
+        ],
+        "internalType": "struct ACCFTypes.EvidenceRef[]",
+        "name": "",
+        "type": "tuple[]"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "policyId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "isCellComplete",
+    "outputs": [
+      {
+        "internalType": "bool",
+        "name": "",
+        "type": "bool"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "components": [
+          {
+            "internalType": "bytes32",
+            "name": "unitId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "profileId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint8",
+            "name": "axis",
+            "type": "uint8"
+          },
+          {
+            "internalType": "enum ACCFTypes.Result",
+            "name": "result",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint256",
+            "name": "coverage",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "dependencies",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "expectedDigest",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "methodId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint48",
+            "name": "observedFrom",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint48",
+            "name": "observedTo",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint48",
+            "name": "validUntil",
+            "type": "uint48"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "evidenceHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "string",
+            "name": "evidenceURI",
+            "type": "string"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "supersedes",
+            "type": "bytes32"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "adapter",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "source",
+                "type": "address"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "recordId",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "commitment",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bool",
+                "name": "dynamic",
+                "type": "bool"
+              }
+            ],
+            "internalType": "struct ACCFTypes.EvidenceRef[]",
+            "name": "refs",
+            "type": "tuple[]"
+          }
+        ],
+        "internalType": "struct ACCFTypes.StatementInput",
+        "name": "input",
+        "type": "tuple"
+      }
+    ],
+    "name": "issue",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "components": [
+          {
+            "internalType": "bytes32",
+            "name": "unitId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "profileId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint8",
+            "name": "axis",
+            "type": "uint8"
+          },
+          {
+            "internalType": "enum ACCFTypes.Result",
+            "name": "result",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint256",
+            "name": "coverage",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "dependencies",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "expectedDigest",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "methodId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint48",
+            "name": "observedFrom",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint48",
+            "name": "observedTo",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint48",
+            "name": "validUntil",
+            "type": "uint48"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "evidenceHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "string",
+            "name": "evidenceURI",
+            "type": "string"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "supersedes",
+            "type": "bytes32"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "adapter",
+                "type": "address"
+              },
+              {
+                "internalType": "address",
+                "name": "source",
+                "type": "address"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "recordId",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bytes32",
+                "name": "commitment",
+                "type": "bytes32"
+              },
+              {
+                "internalType": "bool",
+                "name": "dynamic",
+                "type": "bool"
+              }
+            ],
+            "internalType": "struct ACCFTypes.EvidenceRef[]",
+            "name": "refs",
+            "type": "tuple[]"
+          }
+        ],
+        "internalType": "struct ACCFTypes.StatementInput[]",
+        "name": "inputs",
+        "type": "tuple[]"
+      }
+    ],
+    "name": "issueBatch",
+    "outputs": [
+      {
+        "internalType": "bytes32[]",
+        "name": "statementIds",
+        "type": "bytes32[]"
+      }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "profileId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "assessor",
+        "type": "address"
+      },
+      {
+        "internalType": "uint256",
+        "name": "index",
+        "type": "uint256"
+      }
+    ],
+    "name": "latestOf",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "policyId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "policyOf",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "address",
+            "name": "owner",
+            "type": "address"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "profileId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "uint48",
+            "name": "maxAge",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint8",
+            "name": "mixing",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint8",
+            "name": "conflictRule",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint8",
+            "name": "acceptedStates",
+            "type": "uint8"
+          },
+          {
+            "internalType": "bool",
+            "name": "liveEvidence",
+            "type": "bool"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "contentHash",
+            "type": "bytes32"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "assessor",
+                "type": "address"
+              },
+              {
+                "internalType": "uint8",
+                "name": "axes",
+                "type": "uint8"
+              }
+            ],
+            "internalType": "struct ACCFTypes.AssessorRule[]",
+            "name": "assessors",
+            "type": "tuple[]"
+          },
+          {
+            "internalType": "bytes32[]",
+            "name": "methods",
+            "type": "bytes32[]"
+          },
+          {
+            "components": [
+              {
+                "internalType": "uint256",
+                "name": "requirements",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint48",
+                "name": "maxAge",
+                "type": "uint48"
+              }
+            ],
+            "internalType": "struct ACCFTypes.WindowLimit[]",
+            "name": "windowLimits",
+            "type": "tuple[]"
+          }
+        ],
+        "internalType": "struct ACCFTypes.Policy",
+        "name": "",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "profiles",
+    "outputs": [
+      {
+        "internalType": "address",
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "components": [
+          {
+            "internalType": "bytes32",
+            "name": "profileId",
+            "type": "bytes32"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "assessor",
+                "type": "address"
+              },
+              {
+                "internalType": "uint8",
+                "name": "axes",
+                "type": "uint8"
+              }
+            ],
+            "internalType": "struct ACCFTypes.AssessorRule[]",
+            "name": "assessors",
+            "type": "tuple[]"
+          },
+          {
+            "internalType": "bytes32[]",
+            "name": "methods",
+            "type": "bytes32[]"
+          },
+          {
+            "internalType": "uint48",
+            "name": "maxAge",
+            "type": "uint48"
+          },
+          {
+            "components": [
+              {
+                "internalType": "uint256",
+                "name": "requirements",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint48",
+                "name": "maxAge",
+                "type": "uint48"
+              }
+            ],
+            "internalType": "struct ACCFTypes.WindowLimit[]",
+            "name": "windowLimits",
+            "type": "tuple[]"
+          },
+          {
+            "internalType": "uint8",
+            "name": "mixing",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint8",
+            "name": "conflictRule",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint8",
+            "name": "acceptedStates",
+            "type": "uint8"
+          },
+          {
+            "internalType": "bool",
+            "name": "liveEvidence",
+            "type": "bool"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "contentHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "string",
+            "name": "uri",
+            "type": "string"
+          }
+        ],
+        "internalType": "struct ACCFTypes.PolicyInput",
+        "name": "input",
+        "type": "tuple"
+      }
+    ],
+    "name": "registerPolicy",
+    "outputs": [
+      {
+        "internalType": "bytes32",
+        "name": "policyId",
+        "type": "bytes32"
+      }
+    ],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "reasonHash",
+        "type": "bytes32"
+      }
+    ],
+    "name": "revoke",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "statementOf",
+    "outputs": [
+      {
+        "components": [
+          {
+            "internalType": "bytes32",
+            "name": "unitId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "profileId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "address",
+            "name": "assessor",
+            "type": "address"
+          },
+          {
+            "internalType": "uint8",
+            "name": "axis",
+            "type": "uint8"
+          },
+          {
+            "internalType": "enum ACCFTypes.Result",
+            "name": "result",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint48",
+            "name": "issuedAt",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint32",
+            "name": "manifestVersion",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint32",
+            "name": "boundaryVersion",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint32",
+            "name": "controlVersion",
+            "type": "uint32"
+          },
+          {
+            "internalType": "uint48",
+            "name": "observedFrom",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint48",
+            "name": "observedTo",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint48",
+            "name": "validUntil",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint48",
+            "name": "revokedAt",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint48",
+            "name": "authorizationExpiry",
+            "type": "uint48"
+          },
+          {
+            "internalType": "uint256",
+            "name": "coverage",
+            "type": "uint256"
+          },
+          {
+            "internalType": "uint256",
+            "name": "dependencies",
+            "type": "uint256"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "dependencyDigest",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "manifestRoot",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "methodId",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "evidenceHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "supersedes",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "revocationReason",
+            "type": "bytes32"
+          }
+        ],
+        "internalType": "struct ACCFTypes.Statement",
+        "name": "",
+        "type": "tuple"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes4",
+        "name": "interfaceId",
+        "type": "bytes4"
+      }
+    ],
+    "name": "supportsInterface",
+    "outputs": [
+      {
+        "internalType": "bool",
+        "name": "",
+        "type": "bool"
+      }
+    ],
+    "stateMutability": "pure",
+    "type": "function"
+  },
+  {
+    "inputs": [],
+    "name": "units",
+    "outputs": [
+      {
+        "internalType": "address",
+        "name": "",
+        "type": "address"
+      }
+    ],
+    "stateMutability": "view",
+    "type": "function"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "adapter",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "source",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "recordId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "commitment",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "bool",
+        "name": "dynamic",
+        "type": "bool"
+      }
+    ],
+    "name": "EvidenceReferenced",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "policyId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "owner",
+        "type": "address"
+      },
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "profileId",
+        "type": "bytes32"
+      },
+      {
+        "components": [
+          {
+            "internalType": "bytes32",
+            "name": "profileId",
+            "type": "bytes32"
+          },
+          {
+            "components": [
+              {
+                "internalType": "address",
+                "name": "assessor",
+                "type": "address"
+              },
+              {
+                "internalType": "uint8",
+                "name": "axes",
+                "type": "uint8"
+              }
+            ],
+            "internalType": "struct ACCFTypes.AssessorRule[]",
+            "name": "assessors",
+            "type": "tuple[]"
+          },
+          {
+            "internalType": "bytes32[]",
+            "name": "methods",
+            "type": "bytes32[]"
+          },
+          {
+            "internalType": "uint48",
+            "name": "maxAge",
+            "type": "uint48"
+          },
+          {
+            "components": [
+              {
+                "internalType": "uint256",
+                "name": "requirements",
+                "type": "uint256"
+              },
+              {
+                "internalType": "uint48",
+                "name": "maxAge",
+                "type": "uint48"
+              }
+            ],
+            "internalType": "struct ACCFTypes.WindowLimit[]",
+            "name": "windowLimits",
+            "type": "tuple[]"
+          },
+          {
+            "internalType": "uint8",
+            "name": "mixing",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint8",
+            "name": "conflictRule",
+            "type": "uint8"
+          },
+          {
+            "internalType": "uint8",
+            "name": "acceptedStates",
+            "type": "uint8"
+          },
+          {
+            "internalType": "bool",
+            "name": "liveEvidence",
+            "type": "bool"
+          },
+          {
+            "internalType": "bytes32",
+            "name": "contentHash",
+            "type": "bytes32"
+          },
+          {
+            "internalType": "string",
+            "name": "uri",
+            "type": "string"
+          }
+        ],
+        "indexed": false,
+        "internalType": "struct ACCFTypes.PolicyInput",
+        "name": "policy",
+        "type": "tuple"
+      }
+    ],
+    "name": "PolicyRegistered",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "profileId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "address",
+        "name": "assessor",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint8",
+        "name": "axis",
+        "type": "uint8"
+      },
+      {
+        "indexed": false,
+        "internalType": "enum ACCFTypes.Result",
+        "name": "result",
+        "type": "uint8"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "coverage",
+        "type": "uint256"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint256",
+        "name": "dependencies",
+        "type": "uint256"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "dependencyDigest",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "methodId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint48",
+        "name": "observedFrom",
+        "type": "uint48"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint48",
+        "name": "observedTo",
+        "type": "uint48"
+      },
+      {
+        "indexed": false,
+        "internalType": "uint48",
+        "name": "validUntil",
+        "type": "uint48"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "evidenceHash",
+        "type": "bytes32"
+      },
+      {
+        "indexed": false,
+        "internalType": "string",
+        "name": "evidenceURI",
+        "type": "string"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "supersedes",
+        "type": "bytes32"
+      }
+    ],
+    "name": "StatementIssued",
+    "type": "event"
+  },
+  {
+    "anonymous": false,
+    "inputs": [
+      {
+        "indexed": true,
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      },
+      {
+        "indexed": true,
+        "internalType": "address",
+        "name": "assessor",
+        "type": "address"
+      },
+      {
+        "indexed": false,
+        "internalType": "bytes32",
+        "name": "reasonHash",
+        "type": "bytes32"
+      }
+    ],
+    "name": "StatementRevoked",
+    "type": "event"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "account",
+        "type": "address"
+      }
+    ],
+    "name": "AccountNotApproved",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint8",
+        "name": "limit",
+        "type": "uint8"
+      }
+    ],
+    "name": "AllowanceWidened",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "key",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "AlreadyClaimed",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "groupId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "memberId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "AlreadyMember",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "AlreadyRevoked",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint8",
+        "name": "classId",
+        "type": "uint8"
+      }
+    ],
+    "name": "BaselineClassMissing",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "index",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint8",
+        "name": "classId",
+        "type": "uint8"
+      }
+    ],
+    "name": "BaselineConditional",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "index",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint8",
+        "name": "classId",
+        "type": "uint8"
+      }
+    ],
+    "name": "BaselineDependencyOmitted",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "coverage",
+        "type": "uint256"
+      }
+    ],
+    "name": "CoverageOffAxis",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "required",
+        "type": "uint256"
+      },
+      {
+        "internalType": "uint256",
+        "name": "given",
+        "type": "uint256"
+      }
+    ],
+    "name": "DependencyOmitted",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "uint8",
+        "name": "limit",
+        "type": "uint8"
+      }
+    ],
+    "name": "DerivationLimit",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "DerivationNotPermitted",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "DescriptorRequired",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "DetailsRequired",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "EmptyCoverage",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "missing",
+        "type": "uint256"
+      }
+    ],
+    "name": "EntryMissing",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InsufficientGas",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidAddress",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "key",
+        "type": "bytes32"
+      }
+    ],
+    "name": "InvalidClaimKey",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "dependencies",
+        "type": "uint256"
+      }
+    ],
+    "name": "InvalidDependencies",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidEntries",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidExpiry",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint8",
+        "name": "kind",
+        "type": "uint8"
+      }
+    ],
+    "name": "InvalidKind",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidPolicy",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidRank",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint256",
+        "name": "index",
+        "type": "uint256"
+      }
+    ],
+    "name": "InvalidRequirement",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidState",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "InvalidSupersedes",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidValidity",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "InvalidWindow",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "NotApplicableRefused",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "caller",
+        "type": "address"
+      }
+    ],
+    "name": "NotAssessor",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "account",
+        "type": "address"
+      }
+    ],
+    "name": "NotAuthorized",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "key",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "NotClaimed",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "groupId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "memberId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "NotMember",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "profileId",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "address",
+        "name": "caller",
+        "type": "address"
+      }
+    ],
+    "name": "NotPublisher",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "NothingChanged",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "OutstandingRelations",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "profileId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "ProfileExists",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "proposalId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "ProposalNotOpen",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "Retired",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "SameUnit",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "expectedDigest",
+        "type": "bytes32"
+      },
+      {
+        "internalType": "bytes32",
+        "name": "currentDigest",
+        "type": "bytes32"
+      }
+    ],
+    "name": "StateChanged",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "TermsMismatch",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "TooManyOperators",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "TooManyReferences",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "TooManyRequirements",
+    "type": "error"
+  },
+  {
+    "inputs": [],
+    "name": "UnexpectedChange",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "policyId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "UnknownPolicy",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "profileId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "UnknownProfile",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "statementId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "UnknownStatement",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "bytes32",
+        "name": "unitId",
+        "type": "bytes32"
+      }
+    ],
+    "name": "UnknownUnit",
+    "type": "error"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "uint48",
+        "name": "observedFrom",
+        "type": "uint48"
+      },
+      {
+        "internalType": "uint48",
+        "name": "bornAt",
+        "type": "uint48"
+      }
+    ],
+    "name": "WindowPrecedesUnit",
+    "type": "error"
+  }
+]

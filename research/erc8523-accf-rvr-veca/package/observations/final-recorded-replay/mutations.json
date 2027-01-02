@@ -1,0 +1,1349 @@
+{
+  "counts": {
+    "EQUIVALENT": 0,
+    "INVALID": 0,
+    "KILLED": 21,
+    "NOT_TESTED": 0,
+    "SURVIVED": 0
+  },
+  "mutations": [
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x899fdf09df419a5ab9cb2ab5a808342c3e5551e8e73530c7af08533315608b1d",
+          "axes": [
+            "2",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "UNVERIFIABLE",
+          "flags": "0",
+          "observed": "REFUTED",
+          "open": "134217727",
+          "overall": "2",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x35e8a9a8b0ee53c5c29bb025a35bf6690042782c1720efdbefd1b02db5258f66",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "8",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "revocation",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "if False:f|=8",
+      "old": "if revoked:f|=8",
+      "physicalDigest": "4788fd72c8e011c5647910e3d788287c787c0c83bd40833a7de76fb9185eb7b8",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x35e8a9a8b0ee53c5c29bb025a35bf6690042782c1720efdbefd1b02db5258f66",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "8",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "revoked-negative"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x9ec80f8578c5444172257fa13ed69d55d2057f2d83dea55f9062a84229e88a6b",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "UNVERIFIABLE",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x0b1114ef2ca843078e691e5200b83051cafa68bc07b61338ea5c9364007db9a4",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "4",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "expiry_inclusive",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "now>expiry",
+      "old": "now>=expiry",
+      "physicalDigest": "393f48af24bc3cb1edd421e9057c912fc00186429812d927d6bb93e262ea66b9",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x0b1114ef2ca843078e691e5200b83051cafa68bc07b61338ea5c9364007db9a4",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "4",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "expiry-at"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xa8a3a7bac0f8ad3793f1cf47c56806f38de004d3b74d1564442e805087b9a25a",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "VERIFIED",
+          "flags": "4",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x0bf5cca798cbd96ae3c52c62c741ee9131f2ad9c46e9bdea567b51a3f3bf5b19",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "VERIFIED",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "issued_age_boundary",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "now>=issued+age",
+      "old": "now>issued+age",
+      "physicalDigest": "8b05970a829645c0fc3ec96c30388bb1a1c3ac38d4a8a24fe166f0dc9478e40e",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x0bf5cca798cbd96ae3c52c62c741ee9131f2ad9c46e9bdea567b51a3f3bf5b19",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "VERIFIED",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "age-at"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xf32b0cc16b9cdb07cd6fdc3384920a9c79196a441dbbbd9d5b719a1b821e78f8",
+          "axes": [
+            "0",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "VERIFIED",
+          "flags": "4",
+          "observed": "UNVERIFIABLE",
+          "open": "1",
+          "overall": "0",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x98e0c1d91b24e5ffb7a268f0f94ee71afb3807d81d223cdcc584be70fceed4b7",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "VERIFIED",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "window_boundary",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "now>=end+limit",
+      "old": "now>end+limit",
+      "physicalDigest": "a2fa40d01011ab556869c8012b74db3e1cc07a689abcb899863e9731c09b65cf",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x98e0c1d91b24e5ffb7a268f0f94ee71afb3807d81d223cdcc584be70fceed4b7",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "VERIFIED",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "window-at"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xbdb6400faeb887ebbd649c759f1dd696d88bd2ee8775ec1dcadadd3298e5c83d",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "UNVERIFIABLE",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xdc9a6670261ee5b6c2e963c1b259aba443eddd0996a2f83b4f94eb17c6e7d7dd",
+          "axes": [
+            "0",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "4",
+          "observed": "UNVERIFIABLE",
+          "open": "1",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "widest_limit",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "if limits and now>end+max(lim for _,lim in limits):",
+      "old": "if any(mask>>i&1 and now>end+limit for mask,limit in limits):",
+      "physicalDigest": "a497275fb3ad01161e5563f8fc9d8d966a94c5e30e7a42cfbdb33b2f0d5b6330",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xdc9a6670261ee5b6c2e963c1b259aba443eddd0996a2f83b4f94eb17c6e7d7dd",
+          "axes": [
+            "0",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "4",
+          "observed": "UNVERIFIABLE",
+          "open": "1",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "window-after"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x6adcec02b8e917205b199b6e440dfdceb9358f6a6515231bb0f9d2672897055a",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "VERIFIED",
+          "flags": "2048",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x25beae1cdd1bce92c6197b09a6ca5a3379fa74c8dc2f586f261e66ceb429b8a9",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "VERIFIED",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "grant_expiry_boundary",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "now>=authExpiry",
+      "old": "now>authExpiry",
+      "physicalDigest": "aaecdfcea329a566bcf1b804963800c657e83ab8ca78a91cb8b66fa130011961",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x25beae1cdd1bce92c6197b09a6ca5a3379fa74c8dc2f586f261e66ceb429b8a9",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "VERIFIED",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "grant-at"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xbf89ff8a4d1bf2c43c2e80eeef0dd372308500aa56f8c6ce21904808bc2823e0",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "UNVERIFIABLE",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xd4fc9a540f37a72011057cb4cde085dfbc33b7487bb0a215671276f546329abb",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "16",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "dependency_match",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "if False:f|=16",
+      "old": "if old!=new:f|=16",
+      "physicalDigest": "ddb15b2700d60a18cf6dfe1e04916789eac7d1d1ae5a935975d08c1a81f78497",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xd4fc9a540f37a72011057cb4cde085dfbc33b7487bb0a215671276f546329abb",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "16",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "revision-changed"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x892468bbde69d13f5055555e7c8c7f3fde4a39450a5be9faca0c533fc30c99e8",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "UNVERIFIABLE",
+          "flags": "16",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xd4fc9a540f37a72011057cb4cde085dfbc33b7487bb0a215671276f546329abb",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "16",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "revision_receipt",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "desc,bv,cv,0,mv,state,now)",
+      "old": "desc,bv,cv,revision,mv,state,now)",
+      "physicalDigest": "226c29b3ecb042861106975629ffb152d9fbc8f92d1295aefab9da90a86b3aac",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xd4fc9a540f37a72011057cb4cde085dfbc33b7487bb0a215671276f546329abb",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "16",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "revision-changed"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xcc3d21932dc55a3cfae0807a353f87e01859d0537b8595bc23a486a5a862a6bb",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "UNVERIFIABLE",
+          "flags": "4096",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xcc3d21932dc55a3cfae0807a353f87e01859d0537b8595bc23a486a5a862a6bb",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "4096",
+          "observed": "UNVERIFIABLE",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "snapshot_as_current",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "cc[i]=result",
+      "old": "cc[i]=0 if f&4096 else result",
+      "physicalDigest": "8b080a628d3ee1f429b096f12398e4a367cc41b4f76da6e78909d2d0c9e385de",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xcc3d21932dc55a3cfae0807a353f87e01859d0537b8595bc23a486a5a862a6bb",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "4096",
+          "observed": "UNVERIFIABLE",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "snapshot"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xa3547100fe28b521449a016f3787653e5be3173430ec91ee32270bbe617c5a88",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "UNVERIFIABLE",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xfe8a5a7fedb7746af3d291961ec9a02bb58d6d44d8018fd26b9dea2a1a4443df",
+          "axes": [
+            "0",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "32",
+          "observed": "UNVERIFIABLE",
+          "open": "1023",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "unsupported_probe_as_support",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "if False or (status==1",
+      "old": "if status==2 or (status==1",
+      "physicalDigest": "ab8778525c5814cc6e7fd2726024b4c2730e778ec4fc0c3de706141e9d18f5b6",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xfe8a5a7fedb7746af3d291961ec9a02bb58d6d44d8018fd26b9dea2a1a4443df",
+          "axes": [
+            "0",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "32",
+          "observed": "UNVERIFIABLE",
+          "open": "1023",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "live-lapsed"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x14b0607b867f33faa4cb34f00a472880f28aee4137dbe4286f30378cdf9ae6a4",
+          "axes": [
+            "0",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "2",
+          "observed": "REFUTED",
+          "open": "1023",
+          "overall": "0",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x14b0607b867f33faa4cb34f00a472880f28aee4137dbe4286f30378cdf9ae6a4",
+          "axes": [
+            "0",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "2",
+          "observed": "UNVERIFIABLE",
+          "open": "1023",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "error_as_refutation",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "if (verified==2 and overall==2) or flags&2 else",
+      "old": "if verified==2 and overall==2 else",
+      "physicalDigest": "ebbac927d4561148396f62604595883523a1b01e195373669e10530591f1cb64",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x14b0607b867f33faa4cb34f00a472880f28aee4137dbe4286f30378cdf9ae6a4",
+          "axes": [
+            "0",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "2",
+          "observed": "UNVERIFIABLE",
+          "open": "1023",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "live-error"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x9ef6067a0ea680ad3e5795bd55674155ee9eb1a39d5fc364a45b8e556c5a4837",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "0",
+          "observed": "REFUTED",
+          "open": "134217727",
+          "overall": "0",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x9ef6067a0ea680ad3e5795bd55674155ee9eb1a39d5fc364a45b8e556c5a4837",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "0",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "pending_as_refutation",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "if overall in (0,2) else",
+      "old": "if verified==2 and overall==2 else",
+      "physicalDigest": "24e28b1b02d0f297b24ff0f54d375169796ea24e3024a81c0b4fd084db19d37b",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x9ef6067a0ea680ad3e5795bd55674155ee9eb1a39d5fc364a45b8e556c5a4837",
+          "axes": [
+            "0",
+            "0",
+            "0"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "0",
+          "observed": "UNVERIFIABLE",
+          "open": "134217727",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "missing"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x8d259a9e32c0068e0ef76b6775cebcff542b22090dcd20c104746e3284b007e2",
+          "axes": [
+            "2",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "4096",
+          "observed": "REFUTED",
+          "open": "1023",
+          "overall": "2",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x8d259a9e32c0068e0ef76b6775cebcff542b22090dcd20c104746e3284b007e2",
+          "axes": [
+            "2",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "4096",
+          "observed": "UNVERIFIABLE",
+          "open": "1023",
+          "overall": "2",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "snapshot_negative_as_current",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "if overall==2 else",
+      "old": "if verified==2 and overall==2 else",
+      "physicalDigest": "7cf8238467a12b6da80eacc863d2ebb66d64aab6509b9d8c91f637bb7e574b49",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x8d259a9e32c0068e0ef76b6775cebcff542b22090dcd20c104746e3284b007e2",
+          "axes": [
+            "2",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "4096",
+          "observed": "UNVERIFIABLE",
+          "open": "1023",
+          "overall": "2",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "snapshot-negative"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xb268a3660aead4713c7dbe6d0638db861568a8b95f4bbc76595164dd3970a4cf",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": false,
+          "expected": "VERIFIED",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x7aa079cd137641ecbc30e988c698b8f4e7d46676d67d1a98d982240f1c74424b",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "VERIFIED",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "consulted_index",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "consulted,k,0,sid,f,result",
+      "old": "consulted,k,i,sid,f,result",
+      "physicalDigest": "95177ea9f8753bf5ceda34594603fbb2e7f2e4c6a803e8bbced443e3fb94f425",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x7aa079cd137641ecbc30e988c698b8f4e7d46676d67d1a98d982240f1c74424b",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 27,
+          "entireSolidityReturnMatches": true,
+          "expected": "VERIFIED",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "complete"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0x847a47621b2127044f05a3574a8ebec76fe1127f0e0309686b22fe980b7b3e66",
+          "axes": [
+            "1",
+            "1",
+            "1"
+          ],
+          "consultedRows": 54,
+          "entireSolidityReturnMatches": false,
+          "expected": "UNVERIFIABLE",
+          "flags": "0",
+          "observed": "VERIFIED",
+          "open": "0",
+          "overall": "1",
+          "pass": false,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xa28503737c508f7aaea6c5180829bfef3e30aa9506778c364fd244d91e78034d",
+          "axes": [
+            "1",
+            "1",
+            "0"
+          ],
+          "consultedRows": 54,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "1",
+          "observed": "UNVERIFIABLE",
+          "open": "0",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "id": "conflict_first_wins",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "if rule in (0,1):return next",
+      "old": "if rule==1:return next",
+      "physicalDigest": "9ada3892538be24aa963cbaa3ec94d139bedded1ba3694f0ff78158192318240",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "accfReceipt": "0xa28503737c508f7aaea6c5180829bfef3e30aa9506778c364fd244d91e78034d",
+          "axes": [
+            "1",
+            "1",
+            "0"
+          ],
+          "consultedRows": 54,
+          "entireSolidityReturnMatches": true,
+          "expected": "UNVERIFIABLE",
+          "flags": "1",
+          "observed": "UNVERIFIABLE",
+          "open": "0",
+          "overall": "0",
+          "pass": true,
+          "replay": "REPRODUCED"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "axis-conflict"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "DIVERGED",
+          "pass": false
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "id": "policy_selection",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "need(True,'policy choice')",
+      "old": "need(claim['policy']==hx(pid),'policy choice')",
+      "physicalDigest": "5768b4f42b368fad9a67d48d5b8b0e5f959261c85ae45a246838077d7963bc31",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "@selector_policy"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "DIVERGED",
+          "pass": false
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "id": "chain_selection",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "",
+      "old": "claim['chain']==str(chain) and ",
+      "physicalDigest": "37592c4f1cfd0460a704cc688169d7b3f6d7aa0fcbbde3932b20ce6e515544c7",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "@selector_chain"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "DIVERGED",
+          "pass": false
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "id": "caller_authorization_revision",
+      "initial": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "module": "accf",
+      "new": "need(True,",
+      "old": "need(claim['authorizationRevision']==str(revision),",
+      "physicalDigest": "fa5cfd24233caf37f7cd3cd9f0959981eb4489d422f11af6169aab54446fe0b9",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "e5377aeee1d8421a740f85bf13576f33924065338656e4cb9fcce5f56a72890b",
+      "witness": "@selector_authorizationRevision"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "DIVERGED",
+          "pass": false
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "id": "capture_integrity",
+      "initial": "3f4798930610592cfd9d527cb5d373d05f571817009e6e137c21e68b7f46cb5a",
+      "module": "engine",
+      "new": "need(True,",
+      "old": "need(esid==trust['readsetDigest'] and esid==claim['captureDigest'],",
+      "physicalDigest": "84f2ac053c6404db36dd4e3bfa9e2a9f1b073f84a0badeccbe740eb78012bc51",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "3f4798930610592cfd9d527cb5d373d05f571817009e6e137c21e68b7f46cb5a",
+      "witness": "@dynamic_read_from_other_state"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "authorization": true,
+          "pass": false,
+          "status": "UNVERIFIABLE"
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "authorization": false,
+          "pass": true,
+          "status": "UNVERIFIABLE"
+        },
+        "stderr": ""
+      },
+      "id": "authorization_from_receipt_alone",
+      "initial": "c16360127cc6bdb824c205184bd46e57f16fd3aeec2cfe58d812d9a9fb9fe412",
+      "module": "veca",
+      "new": "'authorized': core['consumer_status'] == V",
+      "old": "'authorized': status == V",
+      "physicalDigest": "645565f2458e31b358559f84f5b02b6a4f31fe166acea3ed806d54632a2bbe39",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "authorization": false,
+          "pass": true,
+          "status": "UNVERIFIABLE"
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "c16360127cc6bdb824c205184bd46e57f16fd3aeec2cfe58d812d9a9fb9fe412",
+      "witness": "!verified_receipt_bytes_without_action_contract"
+    },
+    {
+      "changed": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "DIVERGED",
+          "pass": false
+        },
+        "stderr": ""
+      },
+      "classification": "KILLED",
+      "healthy": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "id": "allocation_runtime_binding",
+      "initial": "3f4798930610592cfd9d527cb5d373d05f571817009e6e137c21e68b7f46cb5a",
+      "module": "engine",
+      "new": "True",
+      "old": "code.startswith('0x') and hx(keccak(bytes.fromhex(code[2:])))==expected_code",
+      "physicalDigest": "cf7ff1d42b711b17f93b81a21088b5180a657ded071142305392a2f66505bb42",
+      "restored": {
+        "exit": 0,
+        "observation": {
+          "expected": "GATE_REJECTED",
+          "observed": "GATE_REJECTED",
+          "pass": true
+        },
+        "stderr": ""
+      },
+      "restoredDigest": "3f4798930610592cfd9d527cb5d373d05f571817009e6e137c21e68b7f46cb5a",
+      "witness": "@registry_runtime_disagrees_with_state"
+    }
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "name": "normal-differential",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "replay.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\normal"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "normal-controls",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "controls.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\normal\\controls.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "normal-package-controls",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "package_controls.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\normal\\package-controls.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "normal-source-audit",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "audit_sources.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\normal\\source-audit.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "normal-complete-bundle-bytes",
+      "match": true
+    },
+    {
+      "name": "normal-negative-open-bundle-bytes",
+      "match": true
+    },
+    {
+      "name": "normal-snapshot-bundle-bytes",
+      "match": true
+    },
+    {
+      "name": "normal-differential-bytes",
+      "match": true
+    },
+    {
+      "name": "normal-controls-bytes",
+      "match": true
+    },
+    {
+      "name": "normal-package-controls-bytes",
+      "match": true
+    },
+    {
+      "name": "normal-source-audit-bytes",
+      "match": true
+    },
+    {
+      "name": "repeat-differential",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "replay.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\repeat"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "repeat-controls",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "controls.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\repeat\\controls.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "repeat-package-controls",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "package_controls.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\repeat\\package-controls.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "repeat-source-audit",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "audit_sources.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\repeat\\source-audit.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "repeat-complete-bundle-bytes",
+      "match": true
+    },
+    {
+      "name": "repeat-negative-open-bundle-bytes",
+      "match": true
+    },
+    {
+      "name": "repeat-snapshot-bundle-bytes",
+      "match": true
+    },
+    {
+      "name": "repeat-differential-bytes",
+      "match": true
+    },
+    {
+      "name": "repeat-controls-bytes",
+      "match": true
+    },
+    {
+      "name": "repeat-package-controls-bytes",
+      "match": true
+    },
+    {
+      "name": "repeat-source-audit-bytes",
+      "match": true
+    },
+    {
+      "name": "optimized-differential",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-O",
+        "replay.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\optimized"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "optimized-controls",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-O",
+        "controls.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\optimized\\controls.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "optimized-package-controls",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-O",
+        "package_controls.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\optimized\\package-controls.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "optimized-source-audit",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "-O",
+        "audit_sources.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\optimized\\source-audit.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "optimized-complete-bundle-bytes",
+      "match": true
+    },
+    {
+      "name": "optimized-negative-open-bundle-bytes",
+      "match": true
+    },
+    {
+      "name": "optimized-snapshot-bundle-bytes",
+      "match": true
+    },
+    {
+      "name": "optimized-differential-bytes",
+      "match": true
+    },
+    {
+      "name": "optimized-controls-bytes",
+      "match": true
+    },
+    {
+      "name": "optimized-package-controls-bytes",
+      "match": true
+    },
+    {
+      "name": "optimized-source-audit-bytes",
+      "match": true
+    },
+    {
+      "name": "native-veca",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "veca_controls.py",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\veca-deps",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\veca.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "veca-bytes",
+      "match": true
+    },
+    {
+      "name": "physical-mutations",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "mutations.py",
+        "--out",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\mutations.json"
+      ],
+      "exit": 0
+    },
+    {
+      "name": "mutations-bytes",
+      "match": true
+    },
+    {
+      "name": "rvr-source-gate",
+      "argv": [
+        "C:\\Users\\msi\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+        "-B",
+        "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\final-local-replay\\rvr-core\\conformance\\rvr-v0\\adapter.py",
+        "--check"
+      ],
+      "exit": 0
+    }
+  ]
+}

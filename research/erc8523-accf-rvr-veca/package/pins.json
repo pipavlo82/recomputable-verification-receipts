@@ -1,0 +1,371 @@
+{
+  "accfFiling": {
+    "head": "4e99172f1a1684ef7383a00905e35790b57a4493",
+    "originalSpecSha256": "29114fd33b1ce13ad7fb306d207291ee3d370026abe634ad55ed14169005bdf5",
+    "pr": 2237,
+    "repo": "garyyang-finchip/ERCs",
+    "state": "open"
+  },
+  "erc8404": {
+    "latestFileCommit": "9952d15e9791afe661e6e6d2510009d00e14035f",
+    "mergedUpdateCommit": "9952d15e9791afe661e6e6d2510009d00e14035f",
+    "sha256": "2a3937f28fe36ec3962183608ae7af85e03fbaeb9e011d35603a4d67780b075d"
+  },
+  "filingFiles": [
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "4ccc9a408176fcaf165f6565341a005693149e81",
+      "path": "ERCS/erc-8523.md",
+      "releaseGitBlob": "4ccc9a408176fcaf165f6565341a005693149e81"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "d321c2ca6fe69b90384c0ed48711ea6a0acb7d2c",
+      "path": "assets/erc-8523/contracts/ACCFBaseline.sol",
+      "releaseGitBlob": "d321c2ca6fe69b90384c0ed48711ea6a0acb7d2c"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "79d2ae3455ef0fdc1a467614b99797fc279a603a",
+      "path": "assets/erc-8523/contracts/ACCFErrors.sol",
+      "releaseGitBlob": "79d2ae3455ef0fdc1a467614b99797fc279a603a"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "0e1fa529bb0546582f5fab55debc5c4b31d7b920",
+      "path": "assets/erc-8523/contracts/ACCFGrantLib.sol",
+      "releaseGitBlob": "0e1fa529bb0546582f5fab55debc5c4b31d7b920"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "85bf3edff6acbeee6ad14993e88e2b7f453455f2",
+      "path": "assets/erc-8523/contracts/ACCFManifestLib.sol",
+      "releaseGitBlob": "85bf3edff6acbeee6ad14993e88e2b7f453455f2"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "d84781ce6af2c936295fbe2b0b18437d8a7eb827",
+      "path": "assets/erc-8523/contracts/ACCFProfileRegistry.sol",
+      "releaseGitBlob": "d84781ce6af2c936295fbe2b0b18437d8a7eb827"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "8d02970b244e8122eae6865f454f3277c39d4f4e",
+      "path": "assets/erc-8523/contracts/ACCFStatementRegistry.sol",
+      "releaseGitBlob": "8d02970b244e8122eae6865f454f3277c39d4f4e"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "aae70f56197346a7a031fc4ed2122d1bb88ec3bc",
+      "path": "assets/erc-8523/contracts/ACCFUnitRegistry.sol",
+      "releaseGitBlob": "aae70f56197346a7a031fc4ed2122d1bb88ec3bc"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "a36424a9c27b8201a0f0ef1aa91138de69348372",
+      "path": "assets/erc-8523/contracts/adapters/ACCFAdapter8419.sol",
+      "releaseGitBlob": "a36424a9c27b8201a0f0ef1aa91138de69348372"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "54c82beb4b0c22f9abc6a7c70857e2ffdef88fd1",
+      "path": "assets/erc-8523/contracts/adapters/ACCFAdapter8468.sol",
+      "releaseGitBlob": "54c82beb4b0c22f9abc6a7c70857e2ffdef88fd1"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "43ed1ec5692e8ba5e2e8f881a07118f85d6c3020",
+      "path": "assets/erc-8523/contracts/adapters/ACCFAdapter8490.sol",
+      "releaseGitBlob": "43ed1ec5692e8ba5e2e8f881a07118f85d6c3020"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "12a7b426898a276b7fa341ccdf55fb0da284b2cf",
+      "path": "assets/erc-8523/contracts/examples/ACCFInteractionGate.sol",
+      "releaseGitBlob": "12a7b426898a276b7fa341ccdf55fb0da284b2cf"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "3cc3187a8d5a9bc574f67f1d029022615f9b7f15",
+      "path": "assets/erc-8523/contracts/interfaces/ACCFTypes.sol",
+      "releaseGitBlob": "3cc3187a8d5a9bc574f67f1d029022615f9b7f15"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "bb196db0c275cc4194cb728b32088a806aacbd3a",
+      "path": "assets/erc-8523/contracts/interfaces/IACCFEvidenceAdapter.sol",
+      "releaseGitBlob": "bb196db0c275cc4194cb728b32088a806aacbd3a"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "932b89b1cd827438ca60886e60307ef1672b12cf",
+      "path": "assets/erc-8523/contracts/interfaces/IACCFProfiles.sol",
+      "releaseGitBlob": "932b89b1cd827438ca60886e60307ef1672b12cf"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "d350d6a73730081018e3d961f260471db76d409f",
+      "path": "assets/erc-8523/contracts/interfaces/IACCFStatements.sol",
+      "releaseGitBlob": "d350d6a73730081018e3d961f260471db76d409f"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "d60f78602203e7129d916f663c1a37f043c93037",
+      "path": "assets/erc-8523/contracts/interfaces/IACCFUnits.sol",
+      "releaseGitBlob": "d60f78602203e7129d916f663c1a37f043c93037"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "3468c96c293b10ca68922a532f8ad9a43309b82b",
+      "path": "assets/erc-8523/examples/case-a/descriptor.json",
+      "releaseGitBlob": "3468c96c293b10ca68922a532f8ad9a43309b82b"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "3e6cd3de9f76506a0db53e373441287641f79aeb",
+      "path": "assets/erc-8523/examples/case-a/manifest-upgraded.json",
+      "releaseGitBlob": "3e6cd3de9f76506a0db53e373441287641f79aeb"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "dffe97655bdbbbd26269664e00928bed7a26794b",
+      "path": "assets/erc-8523/examples/case-a/manifest.json",
+      "releaseGitBlob": "dffe97655bdbbbd26269664e00928bed7a26794b"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "1117c1cb3ba1b912526f8f33102260b6b0037f61",
+      "path": "assets/erc-8523/examples/case-a/statement-economic-model-reassessed.json",
+      "releaseGitBlob": "1117c1cb3ba1b912526f8f33102260b6b0037f61"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "820b66a358f92b391a415458a86b4a31ed9a2090",
+      "path": "assets/erc-8523/examples/case-a/statement-economic-model.json",
+      "releaseGitBlob": "820b66a358f92b391a415458a86b4a31ed9a2090"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "df6cd4f7598fc3d9e454ec76546e81a57b94d788",
+      "path": "assets/erc-8523/examples/case-a/statement-economic.json",
+      "releaseGitBlob": "df6cd4f7598fc3d9e454ec76546e81a57b94d788"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "1b840a93fe2e034277e6e9cd41f47fa596c9e958",
+      "path": "assets/erc-8523/examples/case-a/statement-infrastructure-model.json",
+      "releaseGitBlob": "1b840a93fe2e034277e6e9cd41f47fa596c9e958"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "26c5bdd18cc5f251511dad9ca6f45946f6f7e198",
+      "path": "assets/erc-8523/examples/case-a/statement-infrastructure.json",
+      "releaseGitBlob": "26c5bdd18cc5f251511dad9ca6f45946f6f7e198"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "fe0e73a690f481c3c26194d2ff0ee2d52990a073",
+      "path": "assets/erc-8523/examples/case-a/statement-protocol-model.json",
+      "releaseGitBlob": "fe0e73a690f481c3c26194d2ff0ee2d52990a073"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "ffb689ee04fc9adb0c14aba696d0d600cb616bb4",
+      "path": "assets/erc-8523/examples/case-a/statement-protocol.json",
+      "releaseGitBlob": "ffb689ee04fc9adb0c14aba696d0d600cb616bb4"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "ddf6826f676fd1c29d7f933cbabe0afe92ee3e54",
+      "path": "assets/erc-8523/examples/case-a/transition-upgrade.json",
+      "releaseGitBlob": "ddf6826f676fd1c29d7f933cbabe0afe92ee3e54"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "565128a834a85b0dd1f3792228af6fd84511edfe",
+      "path": "assets/erc-8523/examples/case-b/descriptor-child.json",
+      "releaseGitBlob": "565128a834a85b0dd1f3792228af6fd84511edfe"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "a9620883eb8b80f6540cb58daeded59b3d44374e",
+      "path": "assets/erc-8523/examples/case-b/descriptor-successor.json",
+      "releaseGitBlob": "a9620883eb8b80f6540cb58daeded59b3d44374e"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "829508cb19ebb825fe8f3a13e4611448dbb01c30",
+      "path": "assets/erc-8523/examples/case-b/transition-derivation.json",
+      "releaseGitBlob": "829508cb19ebb825fe8f3a13e4611448dbb01c30"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "45ad5d24a2a67876005df8f751fee19cea457515",
+      "path": "assets/erc-8523/examples/case-b/transition-succession.json",
+      "releaseGitBlob": "45ad5d24a2a67876005df8f751fee19cea457515"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "0ec70b687823be91557f890e7ed6fa39b7174c74",
+      "path": "assets/erc-8523/examples/case-c/descriptor-group.json",
+      "releaseGitBlob": "0ec70b687823be91557f890e7ed6fa39b7174c74"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "aac659df53cc5287f8093d1450dee94e669ac056",
+      "path": "assets/erc-8523/examples/case-c/descriptor-member-b.json",
+      "releaseGitBlob": "aac659df53cc5287f8093d1450dee94e669ac056"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "a60179eec7369484db48d9c9ca6e747b9579e26a",
+      "path": "assets/erc-8523/examples/case-c/interaction-terms.json",
+      "releaseGitBlob": "a60179eec7369484db48d9c9ca6e747b9579e26a"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "70193b369e270e43e52bb5be08cb8ce3c21849f8",
+      "path": "assets/erc-8523/examples/case-c/membership-terms.json",
+      "releaseGitBlob": "70193b369e270e43e52bb5be08cb8ce3c21849f8"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "e49a8c5193fac6d390de8f32cc19d9d54d67a88d",
+      "path": "assets/erc-8523/examples/case-c/statement-economic-group.json",
+      "releaseGitBlob": "e49a8c5193fac6d390de8f32cc19d9d54d67a88d"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "990a41f7af1c488c53e77be9a2a5feacab6698ed",
+      "path": "assets/erc-8523/examples/policy.json",
+      "releaseGitBlob": "990a41f7af1c488c53e77be9a2a5feacab6698ed"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "c2fd8fd22e5c170ef53ec099b4198f66800ef02c",
+      "path": "assets/erc-8523/examples/profile.json",
+      "releaseGitBlob": "c2fd8fd22e5c170ef53ec099b4198f66800ef02c"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "dc4acd387180c627d2ad49e299abf4ab8119435e",
+      "path": "assets/erc-8523/reference-mapping.json",
+      "releaseGitBlob": "dc4acd387180c627d2ad49e299abf4ab8119435e"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "61adc322a0692f6c4a57f11032919174c51de6a7",
+      "path": "assets/erc-8523/schemas/manifest.schema.json",
+      "releaseGitBlob": "61adc322a0692f6c4a57f11032919174c51de6a7"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "daf538146ca2190bb48d76258f6f56029df2f351",
+      "path": "assets/erc-8523/schemas/policy.schema.json",
+      "releaseGitBlob": "daf538146ca2190bb48d76258f6f56029df2f351"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "65df6cb5a5f3df4641c0d0ecbbe55cdee16c68c1",
+      "path": "assets/erc-8523/schemas/profile.schema.json",
+      "releaseGitBlob": "65df6cb5a5f3df4641c0d0ecbbe55cdee16c68c1"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "fe4b3f2a6170068fd001b112220dade6a0ff1b9f",
+      "path": "assets/erc-8523/schemas/statement.schema.json",
+      "releaseGitBlob": "fe4b3f2a6170068fd001b112220dade6a0ff1b9f"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "497e14b3eb90800983c8fdf8598ac70546d6fab9",
+      "path": "assets/erc-8523/schemas/transition.schema.json",
+      "releaseGitBlob": "497e14b3eb90800983c8fdf8598ac70546d6fab9"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "e31f841f22eaf6c23948812b05bf47d6a33a1447",
+      "path": "assets/erc-8523/schemas/unit-descriptor.schema.json",
+      "releaseGitBlob": "e31f841f22eaf6c23948812b05bf47d6a33a1447"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "506b457314e18f4ad318464d331bc3c5e6e66175",
+      "path": "assets/erc-8523/vectors/baseline.json",
+      "releaseGitBlob": "506b457314e18f4ad318464d331bc3c5e6e66175"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "ed43cbc6cf6154109a5ce999036b548b562c1c52",
+      "path": "assets/erc-8523/vectors/commitments.json",
+      "releaseGitBlob": "ed43cbc6cf6154109a5ce999036b548b562c1c52"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "c1641cd2ebcc0fe747e1f88d7d735ea3f5eae025",
+      "path": "assets/erc-8523/vectors/constants.json",
+      "releaseGitBlob": "c1641cd2ebcc0fe747e1f88d7d735ea3f5eae025"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "8549ae939e0d9934aa0dea377c7e9c982fd7fdf2",
+      "path": "assets/erc-8523/vectors/economic.json",
+      "releaseGitBlob": "8549ae939e0d9934aa0dea377c7e9c982fd7fdf2"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "4fe7a905294a51009a6b3f1687e9289511c720fc",
+      "path": "assets/erc-8523/vectors/interfaces.json",
+      "releaseGitBlob": "4fe7a905294a51009a6b3f1687e9289511c720fc"
+    },
+    {
+      "checkoutMatch": true,
+      "filingGitBlob": "de2f601df714c99b8c93840ff76fdbb3b9532e0d",
+      "path": "assets/erc-8523/vectors/manifest.json",
+      "releaseGitBlob": "de2f601df714c99b8c93840ff76fdbb3b9532e0d"
+    }
+  ],
+  "garyReply": {
+    "post": 77684,
+    "postNumber": 10,
+    "url": "https://ethereum-magicians.org/t/erc-8523-ai-cell-completeness-framework-accf/30539/10",
+    "version": 1
+  },
+  "observedUTC": "2026-12-02T13:25:53.499856+00:00",
+  "sources": {
+    "accf": {
+      "archiveSHA256": "19b961b31a8e2887d258352ac71c20253cadbaa75cc91423a5375d5fc3493673",
+      "observedMain": "7fbbf3b8c3dc5a8de098a656ca6474ca9b9115d4",
+      "repo": "garyyang-finchip/ai-cell-completeness",
+      "selected": "7fbbf3b8c3dc5a8de098a656ca6474ca9b9115d4"
+    },
+    "rvr": {
+      "archiveSHA256": "8e5987e40b9817e435166a46616fe1eeb33d5561af14de13b4d28b75093668cc",
+      "observedMain": "9dd36e882dd372f264b77b179130948aa5adcbde",
+      "repo": "pipavlo82/recomputable-verification-receipts",
+      "selected": "9dd36e882dd372f264b77b179130948aa5adcbde"
+    },
+    "veca": {
+      "archiveSHA256": "5f0212763f7d49520c0421e525cd2747012e3d4694723edff672b63905bbdf0f",
+      "observedMain": "29155372c6a16f23d1bc2091f2f3671c51e0da4c",
+      "repo": "trustless-ai/verifiable-execution-claim-authorization",
+      "selected": "29155372c6a16f23d1bc2091f2f3671c51e0da4c"
+    }
+  },
+  "tools": {
+    "forge": "forge Version: 1.7.1\nCommit SHA: 4072e48705af9d93e3c0f6e29e93b5e9a40caed8\nBuild Timestamp: 2026-05-08T07:50:55.527285345Z (1778226655)\nBuild Profile: dist",
+    "forgeStd": "77041d2ce690e692d6e03cc812b57d1ddaa4d505",
+    "node": "v22.15.0",
+    "npm": "10.9.2",
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "pythonPackages": {
+      "eth-abi": "6.0.0b1",
+      "eth-hash": "0.8.0",
+      "eth-utils": "6.0.0",
+      "jsonschema": "4.26.0",
+      "pycryptodome": "3.23.0"
+    },
+    "solc": "0.8.28",
+    "system": "Windows-11-10.0.26300-SP0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "argv": [
+    "wsl",
+    "-d",
+    "Ubuntu",
+    "--exec",
+    "cat",
+    "/etc/os-release"
+  ],
+  "cwd": "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\bundle",
+  "exit": 0
+}

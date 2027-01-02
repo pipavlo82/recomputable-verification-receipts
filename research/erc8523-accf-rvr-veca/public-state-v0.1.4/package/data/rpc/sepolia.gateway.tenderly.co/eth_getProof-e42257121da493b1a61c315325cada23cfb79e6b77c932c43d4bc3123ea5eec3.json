@@ -1,0 +1,1 @@
+{"answer":{"error":{"code":-32602,"message":"invalid params"},"id":1,"jsonrpc":"2.0"},"host":"sepolia.gateway.tenderly.co","http":200,"method":"eth_getProof","params":["0xD75355B2b637287f8EdeDe2c82d282B12c7fd2e2",["0x0"],{"blockHash":"0x7722120612c41d75d633bdea522d82fc934df60d5968912d80ec93ddf3b6bf0b","requireCanonical":true}]}

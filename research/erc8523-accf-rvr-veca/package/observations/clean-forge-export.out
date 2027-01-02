@@ -1,0 +1,35 @@
+Compiling 1 files with Solc 0.8.28
+Solc 0.8.28 finished in 21.84s
+Compiler run successful!
+
+Ran 27 tests for test/ExternalExport.t.sol:ExternalExport
+[PASS] testConflict() (gas: 26486299)
+[PASS] testDynamic() (gas: 61524390)
+[PASS] testExpiry() (gas: 5752801)
+[PASS] testGrantExpiry() (gas: 5919111)
+[PASS] testMissing() (gas: 404824)
+[PASS] testNativeAdapters() (gas: 24711453)
+[PASS] testNegative() (gas: 1444073)
+[PASS] testPolicyAge() (gas: 5904612)
+[PASS] testPos() (gas: 3220979)
+[PASS] testRevision() (gas: 3252632)
+[PASS] testRevoked() (gas: 1471657)
+[PASS] testWindow() (gas: 6065166)
+[PASS] test_8419_assertion_about_another_subject_or_scheme() (gas: 640607)
+[PASS] test_8419_assertion_expiry() (gas: 2932118)
+[PASS] test_8419_assertion_supports_and_lapses_on_revocation() (gas: 3268010)
+[PASS] test_8468_binding_of_another_adopter_or_subject() (gas: 1277250)
+[PASS] test_8468_binding_supports_and_lapses_on_suspension() (gas: 3408557)
+[PASS] test_8490_record_of_another_subject_version_or_root() (gas: 966940)
+[PASS] test_8490_record_supports_and_lapses_when_overdue() (gas: 3163699)
+[PASS] test_a_reference_supports_its_proposition_and_not_the_axis() (gas: 1274853)
+[PASS] test_adapter_cannot_exhaust_or_flood_the_evaluation() (gas: 14425172)
+[PASS] test_adapter_error_is_reported_apart_from_a_finding() (gas: 16285440)
+[PASS] test_adapter_methods_are_distinct() (gas: 19958)
+[PASS] test_adapter_that_cannot_determine() (gas: 2493095)
+[PASS] test_every_reference_of_a_statement_has_to_hold() (gas: 3519476)
+[PASS] test_result_does_not_depend_on_the_callers_gas() (gas: 5376104)
+[PASS] test_static_reference_does_not_need_reading() (gas: 3353683)
+Suite result: ok. 27 passed; 0 failed; 0 skipped; finished in 133.29ms (720.45ms CPU time)
+
+Ran 1 test suite in 140.55ms (133.29ms CPU time): 27 tests passed, 0 failed, 0 skipped (27 total tests)

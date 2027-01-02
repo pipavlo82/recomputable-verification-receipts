@@ -1,0 +1,53 @@
+name: ACCF v0.1.5 Research Replay
+
+on:
+  push:
+    branches: [research/erc8523-accf-rvr-veca]
+    paths:
+      - 'research/erc8523-accf-rvr-veca/public-state-v0.1.5/**'
+      - '.github/workflows/accf-v015-research.yml'
+  pull_request:
+    paths:
+      - 'research/erc8523-accf-rvr-veca/public-state-v0.1.5/**'
+      - '.github/workflows/accf-v015-research.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      ACCF_ROOT: research/erc8523-accf-rvr-veca
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.12.10"
+      - name: Set up Node for the historical authorization control
+        uses: actions/setup-node@v7
+        with:
+          node-version: "22.15.0"
+      - name: Verify publication files and install pinned dependencies
+        run: |
+          cd "$ACCF_ROOT/public-state-v0.1.5"
+          sha256sum -c SHA256SUMS
+          python -m pip install -r requirements.txt
+          python -m pip check
+      - name: Replay exact v0.1.5 evidence in normal and optimized modes
+        run: |
+          cd "$ACCF_ROOT/public-state-v0.1.5"
+          python -B replay_publication.py > "$RUNNER_TEMP/accf-v015-normal.log"
+          cat "$RUNNER_TEMP/accf-v015-normal.log"
+          python -B -O replay_publication.py > "$RUNNER_TEMP/accf-v015-optimized.log"
+          cmp "$RUNNER_TEMP/accf-v015-normal.log" "$RUNNER_TEMP/accf-v015-optimized.log"
+      - name: Replay frozen ACCF v0.1.4 public-state evidence
+        run: |
+          cd "$ACCF_ROOT/public-state-v0.1.4"
+          printf '%s  %s\n' 6ec6e1602c59a527b72fa3412480a3e5d777d80e78a5dac2def07e8c7ac61e50 evidence/ACCF_Sepolia_v0.1.4_Gary_followup.zip | sha256sum -c
+          python -B package/replay_offline.py

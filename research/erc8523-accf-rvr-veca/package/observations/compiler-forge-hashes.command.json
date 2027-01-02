@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "wsl",
+    "-d",
+    "Ubuntu",
+    "--exec",
+    "sha256sum",
+    "/home/msi/.local/share/svm/0.8.28/solc-0.8.28",
+    "/home/msi/.foundry/bin/forge"
+  ],
+  "cwd": "D:\\PAVLO HQ\\Workspaces\\erc8523-accf-rvr-veca-lab-20261202\\bundle",
+  "exit": 0
+}

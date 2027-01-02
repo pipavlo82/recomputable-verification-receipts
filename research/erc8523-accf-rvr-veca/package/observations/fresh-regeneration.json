@@ -1,0 +1,118 @@
+{
+  "age-after": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "age-at": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "axis-conflict": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "axis-priority": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "complete": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "expiry-at": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "expiry-before": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "grant-after": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "grant-at": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "live-error": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "live-expiry": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "live-lapsed": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "live-negative": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "live-support": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "live-unknown": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "missing": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "native-overdue": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "native-resumed": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "native-revoked": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "native-suspended": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "native-three": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "negative-open": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "require-unanimous": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "revision-changed": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "revoked-negative": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "snapshot-negative": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "snapshot": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "window-after": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  },
+  "window-at": {
+    "captureIdentical": true,
+    "allocationIdentical": true
+  }
+}

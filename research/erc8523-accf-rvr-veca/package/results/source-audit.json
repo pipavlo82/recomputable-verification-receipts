@@ -1,0 +1,55 @@
+{
+  "archives": {
+    "accf": {
+      "members": 169,
+      "pass": true
+    },
+    "rvr": {
+      "members": 13,
+      "pass": true
+    },
+    "veca": {
+      "members": 52,
+      "pass": true
+    }
+  },
+  "erc8404Spec": "2a3937f28fe36ec3962183608ae7af85e03fbaeb9e011d35603a4d67780b075d",
+  "filing": {
+    "matched": 52,
+    "specExact": true,
+    "total": 52
+  },
+  "historicalAnchor": [
+    "0xaa36a7",
+    "0x2c95d3591cf332410b0ef0363b34c9507107c81d340faa56a55ea8568fb12af5",
+    "0xdcb736ac6a5aa1d832e9fe8e5dc23a9e13bf18513b56cafbe940074621b32af9",
+    "0x6b0e7f58"
+  ],
+  "matchingUnits": [
+    "alpha",
+    "beta",
+    "child",
+    "group"
+  ],
+  "pass": true,
+  "v013Rpc": {
+    "historical-ethereum-sepolia-rpc.publicnode.com.json": {
+      "alpha": "MATCH",
+      "beta": "MATCH",
+      "child": "UNAVAILABLE",
+      "group": "MATCH"
+    },
+    "historical-sepolia.gateway.tenderly.co.json": {
+      "alpha": "MATCH",
+      "beta": "MATCH",
+      "child": "MATCH",
+      "group": "MATCH"
+    },
+    "sepolia-ethereum-sepolia-rpc.publicnode.com.json": {
+      "alpha": "MATCH",
+      "beta": "UNAVAILABLE",
+      "child": "MATCH",
+      "group": "MATCH"
+    }
+  }
+}

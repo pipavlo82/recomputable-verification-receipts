@@ -1,0 +1,22 @@
+{
+  "archive": "ACCF_Sepolia_v0.1.4_Gary_followup.zip",
+  "sha256": "6ec6e1602c59a527b72fa3412480a3e5d777d80e78a5dac2def07e8c7ac61e50",
+  "size": 7121442,
+  "manifested": 642,
+  "extractedRuns": [
+    {
+      "mode": [
+        "normal"
+      ],
+      "exit": 0,
+      "logSha256": "bbf79a23f31b6c0ee199cf2271424a844af47f0f7a36e7c00290addda3d6f3db"
+    },
+    {
+      "mode": [
+        "-O"
+      ],
+      "exit": 0,
+      "logSha256": "bbf79a23f31b6c0ee199cf2271424a844af47f0f7a36e7c00290addda3d6f3db"
+    }
+  ]
+}
