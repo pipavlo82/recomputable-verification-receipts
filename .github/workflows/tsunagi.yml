@@ -21,6 +21,6 @@ jobs:
             row: pipavlo82-rvr-v0-python
           - language: TypeScript
             row: pipavlo82-rvr-v0-typescript
-    uses: ogasurfproject-jpg/tsunagi/.github/workflows/tsunagi-conformance.yml@e29cfc8afc78e77b6b7c88dcd5465e0848c78c78
+    uses: ogasurfproject-jpg/tsunagi/.github/workflows/tsunagi-conformance.yml@0d9a8c64d6fb1121399119945ba22d0dbe853a73
     with:
       row: ${{ matrix.row }}
