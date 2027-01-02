@@ -1,0 +1,643 @@
+{
+  "source_anchors": {
+    "erc_file_commit": "9952d15e9791afe661e6e6d2510009d00e14035f",
+    "second_reading": "https://github.com/pipavlo82/recomputable-verification-receipts/blob/fb5ca52ee622159a2377f898cd10e2feaad7ebb0/research/erc8404-second-reading/FINDINGS_MATRIX.json",
+    "second_reading_crosswalk": "https://github.com/pipavlo82/recomputable-verification-receipts/blob/fb5ca52ee622159a2377f898cd10e2feaad7ebb0/research/erc8404-second-reading/OPEN_NORMATIVE_QUESTIONS.md",
+    "precedence_review": "https://github.com/pipavlo82/recomputable-verification-receipts/blob/5dbdb0fd0798a508eb473543d812afa8d9a23a5d/research/erc8404-failure-precedence/FINDINGS_MATRIX.json",
+    "external_terminal_lf": "https://github.com/pipavlo82/recomputable-verification-receipts/blob/5dbdb0fd0798a508eb473543d812afa8d9a23a5d/research/erc8404-failure-precedence/post-disclosure/terminal-lf/EXTERNAL_FIX_VALIDATION.md",
+    "issue_14": "https://github.com/pipavlo82/recomputable-verification-receipts/issues/14",
+    "merged_escape_clarification": "https://github.com/ethereum/ERCs/pull/2261",
+    "tsunagi_board": "https://github.com/ogasurfproject-jpg/horizon-shield/blob/f9db90e4a3f4efc9e39fc738571e975d689441ed/ops/tsunagi/BOARD.md"
+  },
+  "historical_toshikatsu_dispositions": {
+    "F1": "CONFIRMED",
+    "F2": "PARTIAL",
+    "F3": "CONFIRMED",
+    "F4": "CONFIRMED",
+    "F5": "NOT_CONFIRMED",
+    "F6": "PARTIAL",
+    "F7": "PARTIAL"
+  },
+  "scope": "Consolidated items can include several sources. Historical seven-finding labels retain their original counts.",
+  "findings": [
+    {
+      "id": "A1",
+      "question": "Trusted bootstrap identity independent of profile and untrusted package",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "F1",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#dependency-resolution",
+        "clause": "generic profile schema paragraph"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Trust provision",
+      "new_controls": [
+        "self-pinned-bootstrap",
+        "bootstrap-missing",
+        "bootstrap-unsupported"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Select and authenticate against a verifier-trusted exact-byte digest. Package bytes may supply content once authenticated.",
+      "compatibility_impact": "A verifier needs a trusted pin before using a package copy. Existing package and profile bytes can satisfy that pin without reissuance."
+    },
+    {
+      "id": "A2",
+      "question": "Package integrity versus trusted identity; package-copy versus bootstrap roles",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "F1",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#dependency-resolution",
+        "clause": "per-dependency resolve/read/hash/use rules"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Trust provision",
+      "new_controls": [
+        "manifest-bootstrap-pin",
+        "package-copy-wrong"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Compare the manifest pin after profile identity. Independently enforce a required package dependency pin in step 3.",
+      "compatibility_impact": "A self-consistent but independently untrusted schema cannot bootstrap admission. A separately acquired trusted copy cannot repair missing package evidence."
+    },
+    {
+      "id": "B1",
+      "question": "Missing PRESENT payload before malformed original commitments",
+      "reviewer": "CryptoGeekPT (Tiago Pinto), RVR issue #14",
+      "review_reference": "#14",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#recomputation-procedure",
+        "clause": "steps 3–5"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Common procedure",
+      "new_controls": [
+        "present-missing",
+        "missing-present-before-projection",
+        "missing-payload-before-original-digest",
+        "projection-after-restoration"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Keep availability before original validation. Add paired combined and restored controls.",
+      "compatibility_impact": "The text already requires availability first. A historical adapter with early original validation needs a separate migration."
+    },
+    {
+      "id": "B2",
+      "question": "Missing required dependency before original projection",
+      "reviewer": "CryptoGeekPT (Tiago Pinto), RVR issue #14",
+      "review_reference": "#14",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#recomputation-procedure",
+        "clause": "steps 3–4"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Common procedure",
+      "new_controls": [
+        "dependency-missing",
+        "missing-dependency-before-projection",
+        "projection-after-restoration"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Keep CANNOT_RECOMPUTE pre-evaluation and state that later contradiction checks remain unresolved.",
+      "compatibility_impact": "No new presence or disclosure requirement. Withholding can change the observable disposition."
+    },
+    {
+      "id": "B3",
+      "question": "Incorrect dependency bytes and an alleged unsupported dialect",
+      "reviewer": "Toshikatsu Oga, second reading; CryptoGeekPT (Tiago Pinto), RVR issue #14",
+      "review_reference": "F6 / #14",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#dependency-resolution",
+        "clause": "hash-before-use and procedure steps 3–4"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Common procedure",
+      "new_controls": [
+        "dependency-wrong",
+        "wrong-dependency-before-dialect",
+        "wrong-dependency-before-projection"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Treat pin failure as inability to recompute. Interpret only authenticated bytes.",
+      "compatibility_impact": "Rejects any use of unverified schema metadata. Exact failure reason remains local."
+    },
+    {
+      "id": "B4",
+      "question": "Incorrect original resultDigest",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "F2",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#recomputation-procedure",
+        "clause": "step 4 and Identity rules"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Common procedure and opt-in diagnostics",
+      "new_controls": [
+        "original-result-digest",
+        "original-shape-before-digest",
+        "original-digest-before-projection",
+        "missing-payload-before-original-digest"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "State gate rejection and shape → resultDigest → projection after availability. Do not standardize ORIGINAL_RESULT_DIGEST_MISMATCH.",
+      "compatibility_impact": "Existing identity requirement remains. Diagnostic ordering for simultaneous original failures is now explicit."
+    },
+    {
+      "id": "B5",
+      "question": "Contradictory projection versus wrong resolved payload bytes",
+      "reviewer": "CryptoGeekPT (Tiago Pinto), RVR issue #14",
+      "review_reference": "#14",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#canonical-result-and-receipt-projections",
+        "clause": "projection and procedure steps 3–5"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Common procedure",
+      "new_controls": [
+        "projection-after-restoration",
+        "projection-before-resolved-payload-mismatch",
+        "resolved-payload-mismatch"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Distinguish availability from byte admission. Preserve projection before candidate closure.",
+      "compatibility_impact": "Implementations conflating absent payloads with wrong supplied bytes report the wrong boundary."
+    },
+    {
+      "id": "B6",
+      "question": "Malformed generic manifest and incorrect selected profile digest",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "F4",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#recomputation-procedure",
+        "clause": "steps 1–2"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Common procedure and bootstrap",
+      "new_controls": [
+        "generic-profile-schema",
+        "schema-before-profile-digest",
+        "selected-profile-digest",
+        "profile-digest-before-availability"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Use the trusted generic schema before canonical profile identity comparison. Reserve authenticated profile-specific constraints for step 4.",
+      "compatibility_impact": "Wrong identity cannot select profile semantics. Local first-failure diagnostics can change."
+    },
+    {
+      "id": "B7",
+      "question": "Determinism when dependency and payload availability both fail",
+      "reviewer": "Pavlo Tvardovskyi, consolidated candidate",
+      "review_reference": "consolidation",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#recomputation-procedure",
+        "clause": "step 3"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Common phase order / local tie-break",
+      "new_controls": [
+        "dependency-before-missing-payload"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Propose checking required dependency pins before PRESENT availability. Commit a tie-break only where a detailed single reason is exposed.",
+      "compatibility_impact": "The existing coarse status is the same. Which local diagnostic wins may change."
+    },
+    {
+      "id": "B8",
+      "question": "Malformed candidate locator inventory should not manufacture absence",
+      "reviewer": "Toshikatsu Oga, second reading; Pavlo Tvardovskyi, consolidated candidate",
+      "review_reference": "local closure observations",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#recomputation-procedure",
+        "clause": "steps 3 and 5"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Common procedure and local transport",
+      "new_controls": [
+        "bad-candidate-descriptors-deferred",
+        "bad-descriptors-do-not-mask-original",
+        "duplicate-descriptor",
+        "hidden-payload"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Defer unenumerable descriptions to closure; make no hypothetical missing-payload conclusion.",
+      "compatibility_impact": "Semantic clarification for malformed compound inputs. Omitted payload-map representation remains local."
+    },
+    {
+      "id": "C1",
+      "question": "CANNOT_RECOMPUTE and its evaluation flag",
+      "reviewer": "Toshikatsu Oga, second reading; CryptoGeekPT (Tiago Pinto), RVR issue #14",
+      "review_reference": "F3 / #14",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#independent-status-axes",
+        "clause": "CANNOT_RECOMPUTE and procedure"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Common disposition",
+      "new_controls": [
+        "absent-profile",
+        "dependency-wrong",
+        "present-missing",
+        "unsupported-dialect"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Make required-input and capability failures explicit. Report false if an evaluation flag is exposed.",
+      "compatibility_impact": "Expands specified cases for pre-evaluation result. Old exceptions or fallback evaluation do not match the candidate."
+    },
+    {
+      "id": "C2",
+      "question": "GATE_REJECTED is an admission disposition",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "report contract / F2",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#canonical-result-and-receipt-projections",
+        "clause": "invalid projections and procedure steps 1, 2, 4, 5"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Common disposition and local label",
+      "new_controls": [
+        "receipt-shape-before-profile-absence",
+        "original-result-digest",
+        "resolved-payload-mismatch"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Keep admission rejection outside the three recomputation statuses. Use GATE_REJECTED only as the example label.",
+      "compatibility_impact": "No new receipt field or universal report enum. Callers must keep admission errors out of semantic outcomes."
+    },
+    {
+      "id": "C3",
+      "question": "DIVERGED versus REPRODUCED; evaluate exact commitments",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "F7 / report contract",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#independent-status-axes",
+        "clause": "status table and procedure steps 6–10"
+      },
+      "disposition": "ALREADY_RESOLVED",
+      "scope": "Common procedure",
+      "new_controls": [
+        "healthy",
+        "exact-raw-payload-lf-evaluates",
+        "declared-unavailable-reproduced",
+        "declared-unavailable-diverged"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Keep identity comparison and derived diagnostic values; add full scoped examples.",
+      "compatibility_impact": "No change to identity rules or unconditional meaning of verified/reproduced."
+    },
+    {
+      "id": "C4",
+      "question": "evaluationPerformed and deterministic detailed reason mapping",
+      "reviewer": "Toshikatsu Oga, second reading; Pavlo Tvardovskyi, consolidated candidate",
+      "review_reference": "report contract",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#recomputation-procedure",
+        "clause": "step 3 flag and steps 7–10"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Optional report contract",
+      "new_controls": [
+        "healthy",
+        "present-missing",
+        "missing-dependency-before-projection",
+        "declared-unavailable-diverged"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Specify the flag's truthful value when exposed and require a deterministic tie-break if the contract claims one detailed reason.",
+      "compatibility_impact": "An authenticated report contract may need migration. No mandatory serialization, reason strings, or output members."
+    },
+    {
+      "id": "C5",
+      "question": "Full canonical reports for compound examples; secondary shape and caller mismatch",
+      "reviewer": "Toshikatsu Oga, second reading; CryptoGeekPT (Tiago Pinto), RVR issue #14",
+      "review_reference": "F2 / F6 / report contract / #14",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#test-cases",
+        "clause": "Status separation and original/candidate closure"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Illustrative report and local report contract",
+      "new_controls": [
+        "schema-before-profile-digest",
+        "missing-payload-before-original-digest",
+        "original-digest-before-projection",
+        "hidden-payload"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Add complete report UTF-8 examples. Leave external caller-pin disagreement, transport map omission and exact gate vocabulary to the selected interface.",
+      "compatibility_impact": "Examples do not change the historical opt-in report schema or let caller selection override receipt identity."
+    },
+    {
+      "id": "D1",
+      "question": "PROFILE_UNAVAILABLE after generic receipt ingress",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "F3",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#recomputation-procedure",
+        "clause": "step 1"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Common disposition and local name",
+      "new_controls": [
+        "absent-profile",
+        "profile-absence-before-bootstrap",
+        "receipt-shape-before-profile-absence"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "A missing required manifest gives CANNOT_RECOMPUTE after generic receipt ingress; concrete reason remains local.",
+      "compatibility_impact": "Existing adapters returning KeyError or another unstructured exception on absent profile differ from this procedure."
+    },
+    {
+      "id": "D2",
+      "question": "Unsupported profile versus unsupported authenticated dialect",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "F6",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#verification-profile",
+        "clause": "dependency and schema contracts; procedure steps 3–4"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Common capability disposition and local reasons",
+      "new_controls": [
+        "unsupported-profile",
+        "unsupported-dialect",
+        "wrong-dependency-before-dialect",
+        "missing-payload-before-dialect"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Use CANNOT_RECOMPUTE for unavailable required capabilities after the required byte checks. Do not prescribe a reason enum.",
+      "compatibility_impact": "Can change early route-specific behavior on compound failures; no new mandatory dialect or implementation."
+    },
+    {
+      "id": "D3",
+      "question": "Malformed authenticated schema versus capability absence",
+      "reviewer": "Toshikatsu Oga, second reading; Pavlo Tvardovskyi, consolidated candidate",
+      "review_reference": "F4 / F6",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#dependency-resolution",
+        "clause": "package pin, generic schema, and original checks"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Common order with profile constraints",
+      "new_controls": [
+        "malformed-authenticated-schema",
+        "malformed-authenticated-schema-json",
+        "constraint-violation",
+        "dependency-wrong"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Check pins and availability, then capability and supported schema validity. Gate on a malformed authenticated schema or profile constraint violation.",
+      "compatibility_impact": "Implementations that conflate corrupt bytes, missing capability and invalid schema may return a different disposition."
+    },
+    {
+      "id": "D4",
+      "question": "Numbers in JSON Schema documents versus identity-bearing JSON",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "F5",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#canonical-byte-contract",
+        "clause": "number domain and Dependency resolution"
+      },
+      "disposition": "NOT_CONFIRMED",
+      "scope": "Common formats",
+      "new_controls": [
+        "numeric-schema-keyword-and-raw-lf",
+        "decoded-duplicate-key"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Add an explanatory cross-reference for hash-pinned raw schema bytes and allowed numeric keywords; keep the canonical object domain.",
+      "compatibility_impact": "Editorial. No ban on valid numeric schema keywords or change to canonical object admission."
+    },
+    {
+      "id": "D5",
+      "question": "Full result for a committed UNAVAILABLE descriptor",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "F7",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#evidence-set",
+        "clause": "UNAVAILABLE semantics and test examples"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Profile semantics and scoped example",
+      "new_controls": [
+        "declared-unavailable-reproduced",
+        "declared-unavailable-diverged",
+        "unavailable-with-payload",
+        "present-missing"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Include the pinned 290-byte SHA256_EQUALS result and keep other profiles free to define their own shape, outcome and reason.",
+      "compatibility_impact": "No universal outcome imposed on a descriptor. A profile requiring proof of absence still commits that proof."
+    },
+    {
+      "id": "E1",
+      "question": "Leading BOM and malformed UTF-8 at canonical text ingress",
+      "reviewer": "CryptoGeekPT (Tiago Pinto), first pass and public PR #15 evidence",
+      "review_reference": "C1",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#canonical-byte-contract",
+        "clause": "strict parsing and UTF-8 output"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Common wire admission",
+      "new_controls": [
+        "identity-bom",
+        "identity-invalid-utf8",
+        "internal-feff-not-bom"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Explicitly reject initial UTF-8 BOM and invalid UTF-8 on the identity-text route. Preserve U+FEFF within strings.",
+      "compatibility_impact": "Semantic change for BOM-tolerant readers. Valid previously BOM-free canonical bytes retain their identities."
+    },
+    {
+      "id": "E2",
+      "question": "Terminal LF in decoded byteLength and digest",
+      "reviewer": "CryptoGeekPT (Tiago Pinto), first pass and public PR #15 evidence",
+      "review_reference": "C3 / N1",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#evidence-set",
+        "clause": "canonical decimal, lowercase hex and exact raw bytes"
+      },
+      "disposition": "ALREADY_RESOLVED",
+      "scope": "Implementation plus existing requirements",
+      "new_controls": [
+        "descriptor-decimal-terminal-lf",
+        "descriptor-digest-terminal-lf"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "No new field rule. Keep the corrected implementation evidence and regression vectors.",
+      "compatibility_impact": "Existing format already excludes terminal LF. CryptoGeekPT fix confirmed 48/48 and 90/90 public adapter executions."
+    },
+    {
+      "id": "E3",
+      "question": "Terminal LF in raw payload or after identity JSON",
+      "reviewer": "CryptoGeekPT (Tiago Pinto), first pass and public PR #15 evidence; Pavlo Tvardovskyi, consolidated candidate",
+      "review_reference": "terminal-LF follow-up",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#canonical-byte-contract",
+        "clause": "canonical bytes versus raw bytes"
+      },
+      "disposition": "ALREADY_RESOLVED",
+      "scope": "Byte identity",
+      "new_controls": [
+        "exact-raw-payload-lf-mismatch",
+        "exact-raw-payload-lf-evaluates",
+        "numeric-schema-keyword-and-raw-lf"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Cross-reference that raw payload hashes and byteLength include the actual LF. JSON transport whitespace does not enter canonical output.",
+      "compatibility_impact": "Editorial. No trimming, rehashing or new canonical serialization."
+    },
+    {
+      "id": "E4",
+      "question": "Unicode scalar ordering, escapes and absence of normalization",
+      "reviewer": "Toshikatsu Oga, second reading",
+      "review_reference": "ethereum/ERCs #2261 and TSUNAGI",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#canonical-byte-contract",
+        "clause": "steps 1–3, 7 and Canonical bytes examples"
+      },
+      "disposition": "ALREADY_RESOLVED",
+      "scope": "Canonical encoding",
+      "new_controls": [
+        "equivalent-escaped-receipt",
+        "decoded-duplicate-key",
+        "lone-surrogate"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "No new proposal. Use the merged text and TSUNAGI scalar order/normalization/escape controls.",
+      "compatibility_impact": "No profile reinterpretation or universal Unicode 17 repertoire constraint."
+    },
+    {
+      "id": "E5",
+      "question": "Non-object canonical values and object envelope admission",
+      "reviewer": "CryptoGeekPT (Tiago Pinto), first pass and public PR #15 evidence",
+      "review_reference": "C2",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#canonical-byte-contract",
+        "clause": "canonical domain versus Receipt and Verification Profile"
+      },
+      "disposition": "NOT_CONFIRMED",
+      "scope": "Canonical encoding and envelope boundary",
+      "new_controls": [
+        "receipt-shape-before-profile-absence",
+        "generic-profile-schema"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Keep arrays, booleans and null in the canonicalization domain. Require object shape only where the protocol says so.",
+      "compatibility_impact": "No compatibility change."
+    },
+    {
+      "id": "E6",
+      "question": "External runner exit code with printed failures",
+      "reviewer": "CryptoGeekPT (Tiago Pinto), first pass and public PR #15 evidence",
+      "review_reference": "terminal-LF follow-up",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#conformance-requirements",
+        "clause": "execute controls and identify the exact profile"
+      },
+      "disposition": "CONFIRMED",
+      "scope": "Tooling",
+      "new_controls": [],
+      "reproduction_evidence": [],
+      "minimal_candidate_correction": "Compare parsed rows and canonical bytes in reproduction tooling. No ERC exit-code rules.",
+      "compatibility_impact": "Historical exit 0 with two FAIL rows remains recorded and cannot signify pass."
+    },
+    {
+      "id": "E7",
+      "question": "Worked profile/receipt and multi-member example coverage",
+      "reviewer": "CryptoGeekPT (Tiago Pinto), first pass and public PR #15 evidence",
+      "review_reference": "T1–T6 / R4–R5",
+      "normative_reference": {
+        "url": "https://github.com/ethereum/ERCs/blob/9952d15e9791afe661e6e6d2510009d00e14035f/ERCS/erc-8404.md#identity-example",
+        "clause": "Identity example and conformance coverage"
+      },
+      "disposition": "PARTIAL",
+      "scope": "Examples and profile evidence",
+      "new_controls": [
+        "healthy",
+        "two-member-order",
+        "descriptor-decimal-terminal-lf"
+      ],
+      "reproduction_evidence": [
+        "FAILURE_PRECEDENCE_MATRIX.json",
+        "controls/RESULTS.json"
+      ],
+      "minimal_candidate_correction": "Provide fully specified receipts in scoped controls and full result examples. Larger profile examples and additional semantic suites can be reviewed separately.",
+      "compatibility_impact": "No added receipt fields or changes to historical suites."
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+# V5 normative decision matrix
+
+| ID | Classification | Decision | Evidence and review status |
+| --- | --- | --- | --- |
+| V5-1 | Candidate semantic change | Separate catalog byte integrity from schema applicability. Authenticate entry resources and validate the least applicable closure. | V5C, S3/S5 and X2. Applicability and complete document meta-schema coverage remain under OPEN-1. |
+| V5-2 | Candidate semantic change | Require authenticated base, resource bindings and one-hop aliases, with conflict detection before unsupported capability. Compare dialect tokens exactly except for an authenticated supported dialect alias. | V5A and S1–S8 validate the bounded graph. Full portable resource discovery remains under OPEN-1. |
+| V5-URI-Q | Implementation correction and normative clarification | Preserve the difference between absent and empty queries. A query-only reference replaces the query while keeping the base path. | Authenticated graph query regressions, direct query cases and RFC 3986 `5.4 examples. [RFC 3986 `5.2.2](https://www.rfc-editor.org/rfc/rfc3986.html#section-5.2.2). |
+| V5-URI-U | Implementation correction and normative clarification | Apply scheme-specific URN assigned-name equivalence. Preserve percent-encoded NSS octets and normalize their hexadecimal case. | Encoded-versus-literal and hex-case graph pairs cover the distinction. [RFC 8141 `3.1](https://www.rfc-editor.org/rfc/rfc8141.html#section-3.1). |
+| V5-3 | Candidate report-interface change | Give gate, hold, evaluator failure and result-bearing arms distinct output contracts. Record invocation and original scope. Exact result and candidate scope apply to the result-bearing arms. | V5R, R1–R8 and report-shape negatives. Portability across independent report adapters remains under OPEN-2. |
+| V5-N | Implementation correction and type clarification | Preserve JSON type and exact numeric value. Bind numeric tokens to source parser types rather than resembling objects. | V5N controls cover all JSON types, forged token shapes, exponent forms and precision boundaries. Other implementations require their own evidence. |
+
+The candidate retains the V4 receipt shape and prior precedence and result-validation commitments. A conformance claim identifies the procedure revision, profile, input envelope and comparison tier. See [open review status](OPEN_STATUS.md) and [compatibility](COMPATIBILITY_REPORT.md).

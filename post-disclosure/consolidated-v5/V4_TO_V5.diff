@@ -1,0 +1,158 @@
+--- a/ERC8404_CANDIDATE_V4.md
++++ b/ERC8404_CANDIDATE_V4.md
+@@ -90,7 +90,7 @@
+ 
+ When deriving an identity from JSON text bytes, ingress MUST reject invalid UTF-8 and an initial UTF-8 byte order mark (BOM). Strict JSON parsing MUST decode escapes in object keys and string values as specified in [RFC 8259, Section 7](https://www.rfc-editor.org/rfc/rfc8259.html#section-7). It MUST reject invalid JSON syntax, duplicate keys after decoding, JSON numbers, and lone surrogates. Alternative spellings of the same scalar sequence MUST produce identical canonical bytes. A U+FEFF inside a JSON string remains a scalar value.
+ 
+-The canonical number restriction applies to identity-bearing RVR JSON. For a dependency whose committed format is JSON, first verify the digest of its exact raw bytes. Then require UTF-8 JSON and reject a UTF-8 BOM, invalid UTF-8, UTF-16 input, invalid JSON syntax, duplicate decoded member names, and lone surrogates. Use the same verified bytes for parsing. Do not normalize, transcode, trim, replace invalid characters or canonicalize a raw dependency before verifying its digest. Exact raw identities include every supplied byte, including a terminal LF. Interpret numbers according to the authenticated format and selected dialect. Preserve exact numeric values for all applicable checks. An implementation MUST NOT change validation by rounding, truncation or substituting a host-language numeric type for the dialect rule. For example, a dialect defining integers as numeric values with zero fractional part accepts `1.0` as an integer and does not round `13.0000000000000001` into one.
++The canonical number restriction applies to identity-bearing RVR JSON. For a dependency whose committed format is JSON, first verify the digest of its exact raw bytes. Then require UTF-8 JSON and reject a UTF-8 BOM, invalid UTF-8, UTF-16 input, invalid JSON syntax, duplicate decoded member names, and lone surrogates. Use the same verified bytes for parsing. Do not normalize, transcode, trim, replace invalid characters or canonicalize a raw dependency before verifying its digest. Exact raw identities include every supplied byte, including a terminal LF. Interpret numbers according to the authenticated format and selected dialect. Preserve the JSON type and exact numeric value for all applicable checks. A numeric constraint MUST first establish that the parsed value is a JSON number. Objects, arrays, strings, booleans and null remain distinct types even if a host representation resembles a numeric token. Any parser token marker used to represent a number MUST be distinguishable from data originating in JSON. An implementation MUST NOT change validation by rounding, truncation or substituting a host-language numeric type for the dialect rule. For example, a dialect defining integers as numeric values with zero fractional part accepts `1.0` as an integer and does not round `13.0000000000000001` into one.
+ 
+ Canonicalization MUST apply these rules:
+ 
+@@ -337,6 +337,28 @@
+ 
+ The verifier MUST obtain both the trusted exact-byte digest and the generic profile manifest schema bytes independently of the supplied package and manifest. Cache and retrieval configuration MAY differ if each supplies the same independently authenticated bytes. The verifier MUST authenticate the schema bytes before parsing or using them. A package-only copy cannot satisfy bootstrap, even if it matches the trusted digest. The manifest pin MUST agree with the trusted digest at step 2. A manifest-committed package copy required for recomputation is independently resolved and verified at step 3. Differences in availability of authenticated bootstrap bytes or required capabilities can change the disposition. Under equal independently authenticated bootstrap inputs and equal capabilities, the package copy does not condition step-1 admission.
+ 
++### Applicable schema resources
++
++A verification specification using schemas MUST authenticate the inventory needed to locate schema documents, the roles used by each verification check, and the starting resource for each role. A role-to-resource mapping MUST identify its committed document, an applicable resource location and any initial base URI needed for resolution. Each check MUST use its committed roots. A report contract, supplied receipt or caller preference cannot reduce this set. Profiles without schema-based checks have an empty applicable set.
++
++A catalog entry can be committed for package integrity without being a schema input. Each dependency marked required still undergoes step-3 availability and raw-byte identity checks, including integrity-only catalog bytes. An integrity-only entry MUST NOT supply schema semantics or enter the applicable registry. The authenticated profile may separately require validation of an otherwise unused resource by declaring it as an entry. This declaration is part of the verification procedure and is independent of catalog membership. A dependency marked non-required cannot supply either a required schema resource or a validation input.
++
++The set of applicable schema resources is the least closure of the committed entry resources under the authenticated dialect and vocabulary rules for schema-bearing positions and required reference targets. For a static conformance suite, include each target that can participate in a required validation under those rules. Declarations under annotation data, and definitions that no applicable route can reach, do not enter this closure. An embedded resource enters the closure when it is reached as a schema-bearing operand or reference target. Discovering a candidate identity for lookup does not make that resource applicable. A cyclic reference graph MUST be traversed without repeatedly admitting the same resource and evaluation context. If a required vocabulary or capability prevents correct discovery or evaluation, return `CANNOT_RECOMPUTE` at step 4b after deciding any binding errors that can already be established. The profile MUST specify how instance-dependent references obtain all authenticated candidate resources.
++
++Resource resolution uses the applicable vocabulary's URI and base rules. URI-reference syntax is checked in components under [RFC 3986 sections 3 and 4](https://www.rfc-editor.org/rfc/rfc3986.html#section-3), and an applicable reference is resolved by [section 5](https://www.rfc-editor.org/rfc/rfc3986.html#section-5) using authenticated context. The initial base is a committed absolute base or a valid absolute declaration in authenticated bytes. Locator paths, process defaults and uncommitted retrieval locations do not supply a base. An intentionally empty component is distinct from an absent component. A query-only reference replaces the base query and retains the base path. An empty reference inherits the base query. A relative reference with a new nonempty path does not inherit the base query.
++
++Resolve the resource URI before comparing resource keys. The applicable vocabulary and authenticated profile MUST identify supported schemes and any additional equivalences used in comparison. A verifier MUST preserve distinctions outside those rules. In particular, URI query syntax alone establishes no form-decoding, parameter reordering or duplicate-parameter equivalence. Percent-encoded octets representing reserved characters MUST NOT be turned into structural delimiters during resolution or lookup. A syntactically valid applicable URI that needs an unavailable scheme or resolution capability follows the capability result in step 4b. A malformed applicable identifier or binding follows the binding gate. Identifying a URI grants no permission to retrieve or trust network content.
++
++Under the default URN assigned-name comparison in [RFC 8141 section 3.1](https://www.rfc-editor.org/rfc/rfc8141.html#section-3.1), normalize scheme and namespace identifier case and the hexadecimal case of percent escapes in the namespace-specific string. Preserve the encoded octets in that string. Further namespace equivalence requires an authenticated namespace rule.
++
++The fragment is a location selector under the applicable vocabulary and does not form part of the resource lookup key. Apply the selector only within the authenticated resource found by lookup. Under JSON Schema 2020-12, an empty fragment in an identifier is permitted and the fragment-free form is the resource identity. A nonempty fragment in an identifier is invalid. JSON Pointer fragment decoding follows [RFC 6901 section 6](https://www.rfc-editor.org/rfc/rfc6901.html#section-6). A profile implementing named anchors MUST preserve their case and reject ambiguous applicable selections. Resource URI comparison and selection leave exact dialect identifier comparison unchanged.
++
++An authenticated alias directly maps one resolved lookup key to one canonical resource identity. Alias keys MUST be unique and MUST NOT shadow canonical resource identities. Alias targets MUST resolve to a single authenticated resource. Chains, cycles, dangling targets and ambiguous aliases are invalid. A resource binding MUST name its resolved canonical identity. In an applicable lookup, coalesce repeated declarations only when the document pin, authenticated resource location within those bytes and effective dialect agree. Otherwise a duplicate resolved resource identity is a binding collision. This rule applies even when one conflicting document would require an unsupported capability. The profile specifies the declarative binding format and vocabularies. Local maps cannot supply mandatory authority.
++
++Each applicable resource MUST have one effective dialect derived from its authenticated binding, an applicable explicit declaration, or inheritance specified by the governing vocabulary. An authenticated binding and explicit declaration for the same resource MUST agree. Resource URI normalization does not apply to dialect identifiers. Compare dialect identifiers as exact decoded strings. An explicitly authenticated and supported dialect alias can map a distinct identifier to a known identifier. The alias rule MUST be unambiguous. Fragment removal, case folding and host-language defaults cannot establish implicit dialect equivalence.
++
++For each lookup, an authenticated resource outside the admitted catalog is an invalid binding when the verifier can establish that the required reference has no committed target. If a declared required dependency is unavailable or fails its byte pin, the earlier step-3 result applies. A syntactically valid and authenticated reference whose required semantics the verifier cannot implement is an unsupported capability at step 4b.
++
+ ### Canonical result and receipt projections
+ 
+ Each profile MUST define exactly one canonical-result contract. Every canonical result MUST contain profile-defined data sufficient to identify the exact proposition, semantic outcome, reason code, and relevant evaluation facts.
+@@ -354,9 +376,9 @@
+ 3. Resolve and hash-check the required profile dependencies listed by the admitted generic manifest. If any required dependency is unresolved or fails its pin, return `CANNOT_RECOMPUTE`. Profile-specific constraints cannot add to or remove this work. Then check candidate payload availability. Use the candidate descriptors only to enumerate statuses and locators. If any descriptor lacks a usable status or locator, or the sequence itself cannot be enumerated, defer the entire descriptor sequence to step 5 and perform no candidate payload availability checks. Otherwise an unresolved committed-`PRESENT` payload results in `CANNOT_RECOMPUTE`. Check resolved payload byte consistency in step 5. Except for independently authenticated bootstrap bytes used in step 1, do not interpret required dependency contents before this step has completed.
+ 4. Check the required profile implementation capability first. If unavailable, return `CANNOT_RECOMPUTE`. Then apply the schema and original-result checks in this order:
+ 
+-   a. Decode all applicable authenticated schema documents under the JSON dependency ingress rules and their committed formats before determining any unsupported-dialect disposition. A parse failure is a gate rejection. A required format declaration used in this step is subject to raw-byte authentication and its own required ingress.
+-
+-   b. Resolve the dialect of each applicable schema resource. Use its authenticated declaration or an authenticated role binding committed by the manifest through the pinned verification specification. A resource without a resolvable dialect, a malformed declaration or binding, or conflicting declarations for the same resource is a gate rejection. Determine whether any declaration or binding is invalid, unresolved, or contradictory across the applicable documents before returning for unsupported dialects. An applicable dialect or required dialect capability that the verifier cannot implement results in `CANNOT_RECOMPUTE`. This includes a required numeric capability that cannot preserve the exact semantics of permitted numeric values. A host default cannot establish the dialect. Resource-local and inherited dialects follow the authenticated contract and applicable dialect. A declaration gives no permission to retrieve uncommitted resources.
++   a. Decode the authenticated schema documents designated for schema discovery and committed metadata needed to locate those schemas. Apply the JSON dependency ingress rules before any unsupported-dialect disposition. A required format or discovery declaration MUST be authenticated. Failure of designated document ingress or malformed discovery metadata is a gate rejection. Integrity-only catalog bytes already checked in step 3 are outside schema ingress.
++
++   b. Resolve applicable schema resources, authenticated aliases and effective dialects under Applicable schema resources. Gate on an established invalid or ambiguous applicable resource identity, invalid authoritative binding, malformed applicable declaration or conflicting dialect before returning an unsupported-capability disposition. A required applicable capability the verifier cannot implement, including exact numeric capability or required reference discovery, results in `CANNOT_RECOMPUTE`. The unsupported vocabulary cannot silently exclude a required applicable resource.
+ 
+    c. Validate the schemas under their supported dialects and apply the profile-specific constraints. Invalid schemas or violated constraints are gate rejections. Perform all receipt checks under the selected profile that do not require the original result, including membership of the receipt's reason code in the verification namespace. A failure is a gate rejection.
+ 
+@@ -364,20 +386,44 @@
+ 
+ 5. Validate the candidate claim and evidence closure. Malformed objects, duplicate members, uncommitted outcome-relevant input, a resolved `PRESENT` payload whose byte length or digest does not match its descriptor, and an `UNAVAILABLE` member with a payload are gate rejections.
+ 6. Recompute the candidate `claimDigest` and `evidenceSetDigest`.
+-7. Execute the deterministic profile procedure and derive exactly one candidate result. When valid input records an `UNAVAILABLE` descriptor, the profile defines the result, including shape, outcome and reason.
+-8. Validate the derived result under the authenticated canonical-result contract and compute its exact canonical bytes and digest. Failure to produce a valid canonical result is an evaluation failure with no recomputation status or verification outcome.
++7. Invoke the deterministic profile procedure and derive exactly one candidate result. If invocation fails to produce a value due to an evaluator failure, record the local evaluation failure and end the procedure under Recomputation observation. When valid input records an `UNAVAILABLE` descriptor, the profile defines the result, including shape, outcome and reason.
++8. Validate the derived result under the authenticated canonical-result contract and compute its exact canonical bytes and digest. Failure to produce a valid canonical result is the evaluator-failure arm described in Recomputation observation.
+ 9. If original bytes were absent under step 4d, compare the candidate result digest to the committed `resultDigest`:
+ 
+-   - On mismatch, return `DIVERGED` for the candidate comparison. The original-result shape and projections remain unvalidated. This disposition establishes a difference from the committed result identity. It gives no admission or semantic determination of the original receipt. Preserve the candidate's derived outcome and reason as diagnostic data only.
++   - On mismatch, return `DIVERGED` for the candidate comparison. The original-result shape and projections remain unvalidated. This disposition establishes a difference from the committed result identity. It gives no admission or semantic determination of the original receipt. Preserve the derived outcome with candidate scope and associate the valid candidate result with the report. The candidate reason is supplied by the profile or a named diagnostic contract.
+    - On equality, use the exact recomputed canonical bytes as a reconstructed witness to the committed canonical result. This use of equality relies on SHA-256 collision and second-preimage resistance and on the same authenticated canonicalization and result contract. Apply the canonical ingress, shape, any other applicable canonical-result constraints, and both receipt-projection checks to that witness. Failure of these checks causes a gate rejection, even if candidate claim or evidence identities also differ. These checks apply to the matching witness. Validation of an original supplied representation was not performed.
+ 
+-10. After the supplied-original checks or matching-witness checks succeed, return `REPRODUCED` only if all four identities equal the receipt commitments. Otherwise return `DIVERGED` and preserve the derived candidate outcome and reason as diagnostic data.
++10. After the supplied-original checks or matching-witness checks succeed, return `REPRODUCED` only if all four identities equal the receipt commitments. Otherwise return `DIVERGED` and preserve the outcome with candidate scope. The candidate reason is supplied by the profile or a named diagnostic contract.
+ 
+ The first terminal check ends the procedure. The above order and disposition take precedence over any local reporting rule. Where failures share a stage or substep and disposition, a report contract explicitly selected for that report governs diagnostic selection and encoding. In its absence a committed profile reporting rule may supply the selection. A contract exposing a single reason MUST define a deterministic tie-break when needed. A report contract cannot change the canonical result, receipt projections, stage precedence, disposition, or whether evaluation actually ran.
+ 
+-The ERC does not prescribe local reason strings or a serialized report schema. A report MUST distinguish an admission disposition from the three recomputation statuses. If a report includes `evaluationPerformed`, it MUST reflect actual invocation of profile evaluation. It is false for every pre-evaluation disposition, including `CANNOT_RECOMPUTE`, and true for `REPRODUCED`, `DIVERGED` and a gate rejection reached after evaluation. A gate rejection carries no verification outcome or recomputation status. A report on an absent original MUST preserve the distinction between an unvalidated commitment, a validated matching witness, and validation of an actual supplied representation.
+-
+ A recomputer MUST NOT trust stored expected output in place of executing the verification procedure.
++
++### Recomputation observation
++
++A recomputer MUST be able to produce the semantic observation below. The field names identify information elements. A profile or an explicitly selected report contract MAY define an equivalent wire encoding with an unambiguous mapping. A JSON encoding claiming these field names MUST omit inapplicable fields. A null placeholder and an empty object cannot stand for an absent field or for an absent canonical result. These are recomputation observation fields. The receipt still has exactly six fields.
++
++All observations MUST carry the Boolean `evaluationPerformed` and an `originalValidationScope` describing the original checks actually performed. In the canonical named-field mapping, `originalValidationScope` contains `rawOriginal` and `originalChecks`.
++
++- `rawOriginal` is `NOT_PERFORMED`, `INGRESS_REJECTED`, or `INGRESS_PASSED`. Passing raw ingress states a parsing fact only. It does not attest to raw digest equality, canonical shape, issuer possession or delivery.
++- `originalChecks` is `NOT_REACHED` when validation of the supplied or reconstructed original has not been reached. Use `FAILED` when a check of the supplied representation, its canonical result or the matching witness fails. Use `SUPPLIED_VALIDATED` after the supplied-result checks succeed, `MATCHING_WITNESS_VALIDATED` after all matching-witness checks succeed, and `NO_MATCHING_WITNESS` when the original is absent and the candidate digest diverges. A validated witness describes reconstructed canonical content only. Independently required original-delivery evidence remains a separate profile obligation.
++
++The following table is exhaustive for completed semantic observations. Each row lists all required fields beyond the two common fields. Every other arm field is absent.
++
++| Terminal condition | `evaluationPerformed` | Required arm fields | Report-associated canonical result |
++| --- | --- | --- | --- |
++| Gate rejects before invocation | `false` | `admissionDisposition = GATE_REJECTED` | Absent |
++| Gate rejects after invocation | `true` | `admissionDisposition = GATE_REJECTED` | Absent |
++| Required input or capability blocks invocation | `false` | `recomputationStatus = CANNOT_RECOMPUTE` | Absent |
++| Invoked evaluator fails or fails to produce a valid canonical result | `true` | `localEvaluatorFailure = EVALUATION_FAILED` | Absent |
++| Valid candidate with identical identities and all required original checks satisfied | `true` | `recomputationStatus = REPRODUCED`, `verificationOutcome`, `verificationOutcomeScope = CANDIDATE`, `canonicalResultDigest` | Exact valid candidate bytes |
++| Valid candidate with a different committed identity | `true` | `recomputationStatus = DIVERGED`, `verificationOutcome`, `verificationOutcomeScope = CANDIDATE`, `canonicalResultDigest` | Exact valid candidate bytes |
++
++For the result-bearing arms, the outcome MUST be the profile-defined outcome of those exact candidate bytes and the canonical result digest MUST be their SHA-256. A `DIVERGED` observation with an absent original and no matching witness leaves original verification unresolved. An evaluator invocation that yields a profile-defined valid `UNVERIFIABLE` result uses a result-bearing arm. A local invocation failure occupies the evaluator-failure arm. A runner failure for which invocation or the report cannot be established is an incomplete run and supplies no completed observation. Application authorization is separate from every arm.
++
++`SUPPLIED_VALIDATED` requires `INGRESS_PASSED`. `MATCHING_WITNESS_VALIDATED` and `NO_MATCHING_WITNESS` require `NOT_PERFORMED` for raw ingress. A supplied ingress rejection requires `FAILED` and a pre-invocation gate. A post-invocation gate under this procedure denotes failed matching-witness checks, with raw ingress `NOT_PERFORMED`. The hold and evaluator-failure arms have either `NOT_REACHED` or `SUPPLIED_VALIDATED`. `REPRODUCED` requires `SUPPLIED_VALIDATED` or `MATCHING_WITNESS_VALIDATED`. `DIVERGED` also permits `NO_MATCHING_WITNESS`.
++
++Versioned diagnostic contracts MAY add reason codes, normalized stages, trace instrumentation or presentation fields in a separate layer. They MUST preserve the semantic field values and presence rules, the exact canonical result, invocation and validation scope, and the normative first terminal check. A named reason can describe a separately established fact of the same substep and disposition only when its encoding accurately describes the checks that were performed. Matching semantic observations does not imply identical reports under different contracts.
+ 
+ ### Conformance requirements
+ 
+@@ -399,6 +445,8 @@
+ - a hash-before-parse negative control for profile-specific constraints;
+ - at least one counterfactual demonstrating that the evaluator can fail for the intended semantic reason.
+ 
++A profile using schema resources MUST exercise applicable and integrity-only inputs, a reachable reference, an authenticated alias or an explicit no-alias policy, ambiguous or missing authority, and unsupported capability. When the dialect includes numeric assertions the suite MUST cover distinct JSON types and mathematically integral and fractional forms. The suite MUST exercise an evaluator failure and a late gate where the procedure supports such a gate. Compare a shared observation under at least two diagnostic selections when the profile implements them.
++
+ For a profile admitting reconstruction of an absent original, its suite MUST include a validated matching witness, a matching digest with a contradictory projection, and divergence from an unvalidated original commitment. Use otherwise valid and available inputs for those controls.
+ 
+ The local conformance entry point and continuous-integration entry point SHOULD execute the same logical gate.
+@@ -442,6 +490,8 @@
+ Observation commitments, inference-proof interfaces, input provenance, and authenticated requests address commitment, proof, provenance, and authorization layers. RVR addresses the distinct layer of reproducing a profile-defined semantic result over committed verification inputs.
+ 
+ ## Backwards Compatibility
++
++Reachable schema validation, authenticated resource binding and the normalized evaluator-failure arm can change acceptance or report shape relative to earlier candidate procedures. A conformance claim MUST identify the procedure revision and the authenticated profile. Historical profile identities and receipts retain their historical meaning. A distinct report version or a validated adapter is required when an existing report contract cannot encode the normalized observation.
+ 
+ This ERC introduces a new off-chain artifact format and does not change Ethereum consensus, transaction validity, existing contracts, or existing receipt formats.
+ 
+@@ -552,6 +602,35 @@
+ | `"8ed3f6ad685b959ead7022518e1af76cd816f8e8ec7ccdda1ed4018e8f2223f8\n"` | `digest` | Reject |
+ 
+ A line feed after the closing JSON quote is JSON framing whitespace. It is outside the decoded string and is not emitted in canonical bytes.
++
++### URI components and authenticated lookup examples
++
++The following examples assume a profile using JSON Schema 2020-12, authenticated HTTP(S) resource bindings and an entry with base `https://example.invalid/a?old=1`. The relevant targets are present under the stated resource keys except in the second row.
++
++| Reference or declaration | Required observation |
++| --- | --- |
++| Reference `?mode=read` with target `https://example.invalid/a?mode=read` | The query replaces the base query. Resolve the supplied target and apply its schema. |
++| Reference `?` with only `https://example.invalid/a` in the authenticated inventory | The explicit empty query is a distinct key under this profile. The requested target is unbound. |
++| Reference `?mode=read#/%24defs/item` | Resolve the resource with `?mode=read` first, then select the decoded pointer in that resource. |
++| Resource identifier `https://example.invalid:abc/a` | The authority's malformed port fails binding validation. |
++| Resource identifier `https://example.invalid/a#` | The 2020-12 resource identity is `https://example.invalid/a`. |
++| A syntactically valid applicable URI from a scheme that the verifier cannot implement | The required capability is unavailable. Preserve an earlier binding error when established. |
++
++### Resource applicability and observation counterexamples
++
++| Input combination | Required observation |
++| --- | --- |
++| Check succeeds with an authenticated integrity-only catalog member containing opaque bytes | `REPRODUCED` when the member's committed bytes match and all required validation succeeds |
++| The same member's bytes fail its required pin, with a different schema that also fails ingress | `CANNOT_RECOMPUTE` at step 3, with invocation false |
++| A required reference points to a declaration found only in an integrity-only catalog entry | Binding gate at step 4b when the unbound reference is established |
++| An applicable relative identity and another declaration resolve to the same resource key with incompatible committed declarations | Binding gate at step 4b in either document order |
++| An alias is authenticated but points to a second alias | Binding gate at step 4b |
++| A dialect declaration differs from its binding by one trailing fragment delimiter | Binding gate at step 4b unless the profile authenticates and supports the exact alias |
++| A JSON Schema integer-valued keyword receives the JSON object `{"lexeme":"0"}` | Invalid authenticated schema under a dialect requiring a non-negative integer |
++| A profile evaluator is invoked and returns an invalid result | `localEvaluatorFailure = EVALUATION_FAILED`, invocation true and no canonical result |
++| A matching reconstructed candidate contradicts the receipt projection | `admissionDisposition = GATE_REJECTED`, invocation true and no canonical result |
++
++The reduced reports in the following inherited examples illustrate selected fields of their named contracts. A complete V5 observation also carries the common scope and all applicable arm fields in Recomputation observation.
+ 
+ ### Status separation
+ 

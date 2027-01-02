@@ -1,0 +1,2872 @@
+{
+  "cases": {
+    "absent-plus-bootstrap-unavailable": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22424f4f5453545241505f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"BOOTSTRAP_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "bootstrap-missing"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "BOOTSTRAP_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "4e3a2824c6bf1355f9683d064950ca0823ee87b24c038ba3a271a49c4cb99acb",
+      "resultSha256": null
+    },
+    "absent-plus-constraint-violation": {
+      "alternatives": {
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a2250524f46494c455f434f4e53545241494e54535f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"PROFILE_CONSTRAINTS_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "constraint-violated"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "PROFILE_CONSTRAINTS_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "3315ef844eef3520d9686ceb2e58c8d6cfe931b7479c12f02ec577f85fb119c4",
+      "resultSha256": null
+    },
+    "absent-plus-different-shaped-commitment": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544954595f4449564552474544222c22737461747573223a224449564552474544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTITY_DIVERGED\",\"status\":\"DIVERGED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTITY_DIVERGED",
+            "status": "DIVERGED",
+            "verificationOutcome": "VERIFIED",
+            "verificationReason": "rvr.v0.digest_match"
+          },
+          "reportSha256": "35c31adddd3c93401383e82cbed5208ccbfece8e57e15174df631b45df9a6291",
+          "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        },
+        "step4-gate-on-absence": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "616193c19f8398c0ad26966e3c9c662ff4f0c3fb06f6214021a94e61c5102938",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "original-digest"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+      "resultSha256": null
+    },
+    "absent-plus-hidden-candidate-payload": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22434c4f535552455f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"CLOSURE_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "candidate-closure"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "CLOSURE_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9c082b0bde1804baa756330df0898c471fd43a5d63dd7d362cbd5990f559abfc",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        },
+        "step4-gate-on-absence": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "616193c19f8398c0ad26966e3c9c662ff4f0c3fb06f6214021a94e61c5102938",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "hidden"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+      "resultSha256": null
+    },
+    "absent-plus-invalid-receipt-digest-format": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22524543454950545f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"RECEIPT_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "invalid-result-format"
+      ],
+      "normativeTrace": [
+        "receipt"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "RECEIPT_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "3ab7eaec777f94125e2253bbc52a6a7849555e734bc2131732dd8126df2f3fac",
+      "resultSha256": null
+    },
+    "absent-plus-invalid-receipt-shape": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22524543454950545f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"RECEIPT_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "receipt-shape"
+      ],
+      "normativeTrace": [
+        "receipt"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "RECEIPT_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "3ab7eaec777f94125e2253bbc52a6a7849555e734bc2131732dd8126df2f3fac",
+      "resultSha256": null
+    },
+    "absent-plus-malformed-authenticated-schema": {
+      "alternatives": {
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"AUTHENTICATED_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "invalid-authenticated-schema"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "AUTHENTICATED_SCHEMA_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "1ae7ed2094341b4f72fb63bbcb382a3929577b8eabbfc76de48cdb3940342f5c",
+      "resultSha256": null
+    },
+    "absent-plus-missing-dependency": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22444550454e44454e43595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "dependency-missing"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "d48a2ebe00239189e918290350a489e430e0407402e126f5727688f8ff4b1e60",
+      "resultSha256": null
+    },
+    "absent-plus-missing-profile": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a2250524f46494c455f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"PROFILE_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "profile-absent"
+      ],
+      "normativeTrace": [
+        "receipt"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "PROFILE_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "cdf2ac015497d512510a0f24a43b3322751cc5c389ba95204db28e9fede13ca5",
+      "resultSha256": null
+    },
+    "absent-plus-missing-receipt-result-digest": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22524543454950545f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"RECEIPT_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "omit-result-digest"
+      ],
+      "normativeTrace": [
+        "receipt"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "RECEIPT_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "3ab7eaec777f94125e2253bbc52a6a7849555e734bc2131732dd8126df2f3fac",
+      "resultSha256": null
+    },
+    "absent-plus-unenumerable-descriptors": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22434c4f535552455f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"CLOSURE_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "candidate-closure"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "CLOSURE_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9c082b0bde1804baa756330df0898c471fd43a5d63dd7d362cbd5990f559abfc",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        },
+        "step4-gate-on-absence": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "616193c19f8398c0ad26966e3c9c662ff4f0c3fb06f6214021a94e61c5102938",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "malformed-descriptors"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+      "resultSha256": null
+    },
+    "absent-plus-unparseable-authenticated-schema": {
+      "alternatives": {
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a2241555448454e544943415445445f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"AUTHENTICATED_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "malformed-schema-json"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "AUTHENTICATED_SCHEMA_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "1ae7ed2094341b4f72fb63bbcb382a3929577b8eabbfc76de48cdb3940342f5c",
+      "resultSha256": null
+    },
+    "absent-plus-unsupported-dialect": {
+      "alternatives": {
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22554e535550504f525445445f4449414c454354222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"UNSUPPORTED_DIALECT\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "unknown-dialect"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "UNSUPPORTED_DIALECT",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "ae29dc23c179190662c49a8d8333973beea9e87c7c14bbf986c98bead85bbd3e",
+      "resultSha256": null
+    },
+    "absent-plus-unsupported-profile": {
+      "alternatives": {
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22554e535550504f525445445f50524f46494c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"UNSUPPORTED_PROFILE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "unknown-profile"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "UNSUPPORTED_PROFILE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "bf2351f2a46f6a1bd64d93575665b0e7fda36d2f25567667dad0888706d4bd0b",
+      "resultSha256": null
+    },
+    "absent-plus-unverified-receipt-projection": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTICAL",
+            "status": "REPRODUCED",
+            "verificationOutcome": "VERIFIED",
+            "verificationReason": "rvr.v0.digest_match"
+          },
+          "reportSha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+          "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        },
+        "step4-gate-on-absence": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "616193c19f8398c0ad26966e3c9c662ff4f0c3fb06f6214021a94e61c5102938",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "projection"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+      "resultSha256": null
+    },
+    "absent-plus-withheld-and-dependency": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22444550454e44454e43595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "missing-payload",
+        "dependency-missing"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "d48a2ebe00239189e918290350a489e430e0407402e126f5727688f8ff4b1e60",
+      "resultSha256": null
+    },
+    "absent-plus-withheld-present": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a2250524553454e545f5041594c4f41445f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"PRESENT_PAYLOAD_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "missing-payload"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "861ea39e6f463fe79aca73ab60bff7b03ea39eaa00f2b1fd906f0921023f2584",
+      "resultSha256": null
+    },
+    "absent-plus-wrong-dependency-pin": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22444550454e44454e43595f4449474553545f4d49534d41544348222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_DIGEST_MISMATCH\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "dependency-pin"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "DEPENDENCY_DIGEST_MISMATCH",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "3d50dc74ec86f960b69f51a043f26e88fcd57b5bdcdb870787cc857f61075b50",
+      "resultSha256": null
+    },
+    "absent-plus-wrong-resolved-payload": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a225041594c4f41445f4944454e544954595f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"PAYLOAD_IDENTITY_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "candidate-closure"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "PAYLOAD_IDENTITY_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "8ae447fd6a0ae3363de1c77c2642a317dd2892559162c1b566be27eb1ec15252",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        },
+        "step4-gate-on-absence": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "616193c19f8398c0ad26966e3c9c662ff4f0c3fb06f6214021a94e61c5102938",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "wrong-payload"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+      "resultSha256": null
+    },
+    "absent-plus-wrong-selected-profile": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a2253454c45435445445f50524f46494c455f4449474553545f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"SELECTED_PROFILE_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent",
+        "profile-digest"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "SELECTED_PROFILE_DIGEST_MISMATCH",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "ce3df05c84c6c56640cb02c1d53149453427f0be8dadcebbaf562ccefb3a0cfc",
+      "resultSha256": null
+    },
+    "absent-slot": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTICAL",
+            "status": "REPRODUCED",
+            "verificationOutcome": "VERIFIED",
+            "verificationReason": "rvr.v0.digest_match"
+          },
+          "reportSha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+          "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        },
+        "step4-gate-on-absence": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "616193c19f8398c0ad26966e3c9c662ff4f0c3fb06f6214021a94e61c5102938",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "absent"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+      "resultSha256": null
+    },
+    "dependency-before-supplied-malformed": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22444550454e44454e43595f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"DEPENDENCY_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "dependency-missing",
+        "syntax"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "DEPENDENCY_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "d48a2ebe00239189e918290350a489e430e0407402e126f5727688f8ff4b1e60",
+      "resultSha256": null
+    },
+    "digest-before-outcome-contradiction": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f4449474553545f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "12895b91782e2206c01ccd16a6c70bfbbfc78c5d059798f7cb982af8ab7c0844",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f4449474553545f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "12895b91782e2206c01ccd16a6c70bfbbfc78c5d059798f7cb982af8ab7c0844",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f4449474553545f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "original-digest",
+        "projection"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "12895b91782e2206c01ccd16a6c70bfbbfc78c5d059798f7cb982af8ab7c0844",
+      "resultSha256": null
+    },
+    "healthy": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTICAL",
+            "status": "REPRODUCED",
+            "verificationOutcome": "VERIFIED",
+            "verificationReason": "rvr.v0.digest_match"
+          },
+          "reportSha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+          "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTICAL",
+            "status": "REPRODUCED",
+            "verificationOutcome": "VERIFIED",
+            "verificationReason": "rvr.v0.digest_match"
+          },
+          "reportSha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+          "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+      "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+      "flags": [],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest",
+        "original-projection",
+        "candidate-closure",
+        "evaluate"
+      ],
+      "report": {
+        "evaluationPerformed": true,
+        "reason": "IDENTICAL",
+        "status": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReason": "rvr.v0.digest_match"
+      },
+      "reportSha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+      "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+    },
+    "matching-digest-contradictory-outcome": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_PROJECTION_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_PROJECTION_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "projection"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest",
+        "original-projection"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_PROJECTION_MISMATCH",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+      "resultSha256": null
+    },
+    "matching-digest-contradictory-reason": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_PROJECTION_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_PROJECTION_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "reason-projection"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest",
+        "original-projection"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_PROJECTION_MISMATCH",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+      "resultSha256": null
+    },
+    "omitted-slot": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTICAL",
+            "status": "REPRODUCED",
+            "verificationOutcome": "VERIFIED",
+            "verificationReason": "rvr.v0.digest_match"
+          },
+          "reportSha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+          "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+          "resultSha256": null
+        },
+        "step4-gate-on-absence": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-availability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "616193c19f8398c0ad26966e3c9c662ff4f0c3fb06f6214021a94e61c5102938",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "omitted"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "ee63ef9aaca89a48854311a9422511bd1a6ae5a89cee10f86e0876aff006d9a0",
+      "resultSha256": null
+    },
+    "present-candidate-diverged": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544954595f4449564552474544222c22737461747573223a224449564552474544222c22766572696669636174696f6e4f7574636f6d65223a22554e56455249464941424c45222c22766572696669636174696f6e526561736f6e223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTITY_DIVERGED\",\"status\":\"DIVERGED\",\"verificationOutcome\":\"UNVERIFIABLE\",\"verificationReason\":\"rvr.v0.required_evidence_unavailable\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a6e756c6c2c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a22554e56455249464941424c45222c22726561736f6e436f6465223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTITY_DIVERGED",
+            "status": "DIVERGED",
+            "verificationOutcome": "UNVERIFIABLE",
+            "verificationReason": "rvr.v0.required_evidence_unavailable"
+          },
+          "reportSha256": "8b87815a99ee6fae3c8a6214babdbbd8fc0516452d8f162c081ba86b68b8376a",
+          "resultSha256": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544954595f4449564552474544222c22737461747573223a224449564552474544222c22766572696669636174696f6e4f7574636f6d65223a22554e56455249464941424c45222c22766572696669636174696f6e526561736f6e223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTITY_DIVERGED\",\"status\":\"DIVERGED\",\"verificationOutcome\":\"UNVERIFIABLE\",\"verificationReason\":\"rvr.v0.required_evidence_unavailable\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a6e756c6c2c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a22554e56455249464941424c45222c22726561736f6e436f6465223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTITY_DIVERGED",
+            "status": "DIVERGED",
+            "verificationOutcome": "UNVERIFIABLE",
+            "verificationReason": "rvr.v0.required_evidence_unavailable"
+          },
+          "reportSha256": "8b87815a99ee6fae3c8a6214babdbbd8fc0516452d8f162c081ba86b68b8376a",
+          "resultSha256": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544954595f4449564552474544222c22737461747573223a224449564552474544222c22766572696669636174696f6e4f7574636f6d65223a22554e56455249464941424c45222c22766572696669636174696f6e526561736f6e223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTITY_DIVERGED\",\"status\":\"DIVERGED\",\"verificationOutcome\":\"UNVERIFIABLE\",\"verificationReason\":\"rvr.v0.required_evidence_unavailable\"}",
+      "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a6e756c6c2c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a22554e56455249464941424c45222c22726561736f6e436f6465223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+      "flags": [
+        "unavailable"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest",
+        "original-projection",
+        "candidate-closure",
+        "evaluate"
+      ],
+      "report": {
+        "evaluationPerformed": true,
+        "reason": "IDENTITY_DIVERGED",
+        "status": "DIVERGED",
+        "verificationOutcome": "UNVERIFIABLE",
+        "verificationReason": "rvr.v0.required_evidence_unavailable"
+      },
+      "reportSha256": "8b87815a99ee6fae3c8a6214babdbbd8fc0516452d8f162c081ba86b68b8376a",
+      "resultSha256": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+    },
+    "present-empty-bytes": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "empty"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_SCHEMA_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+      "resultSha256": null
+    },
+    "present-invalid-shape-plus-mismatch": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "original-shape",
+        "original-digest"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_SCHEMA_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+      "resultSha256": null
+    },
+    "present-invalid-utf8": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "utf8"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_SCHEMA_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+      "resultSha256": null
+    },
+    "present-json-null": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "json-null"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_SCHEMA_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+      "resultSha256": null
+    },
+    "present-json-null-matches-commitment": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "pin-json-null"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_SCHEMA_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+      "resultSha256": null
+    },
+    "present-json-syntax-error": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_SCHEMA_INVALID",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_SCHEMA_INVALID\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "syntax"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_SCHEMA_INVALID",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "9db63515a209e214d9446a76c34538fca05ec56a91920a36ae106fb6ec31df93",
+      "resultSha256": null
+    },
+    "present-unverifiable-original": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a22554e56455249464941424c45222c22766572696669636174696f6e526561736f6e223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"UNVERIFIABLE\",\"verificationReason\":\"rvr.v0.required_evidence_unavailable\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a6e756c6c2c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a22554e56455249464941424c45222c22726561736f6e436f6465223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTICAL",
+            "status": "REPRODUCED",
+            "verificationOutcome": "UNVERIFIABLE",
+            "verificationReason": "rvr.v0.required_evidence_unavailable"
+          },
+          "reportSha256": "f371145d24cb5d9c1cb7ab88292e907e9d31c9f6a59f367cb620a1ab965e8b77",
+          "resultSha256": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a22554e56455249464941424c45222c22766572696669636174696f6e526561736f6e223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"UNVERIFIABLE\",\"verificationReason\":\"rvr.v0.required_evidence_unavailable\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a6e756c6c2c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a22554e56455249464941424c45222c22726561736f6e436f6465223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTICAL",
+            "status": "REPRODUCED",
+            "verificationOutcome": "UNVERIFIABLE",
+            "verificationReason": "rvr.v0.required_evidence_unavailable"
+          },
+          "reportSha256": "f371145d24cb5d9c1cb7ab88292e907e9d31c9f6a59f367cb620a1ab965e8b77",
+          "resultSha256": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a22554e56455249464941424c45222c22766572696669636174696f6e526561736f6e223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"UNVERIFIABLE\",\"verificationReason\":\"rvr.v0.required_evidence_unavailable\"}",
+      "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a6e756c6c2c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a22554e56455249464941424c45222c22726561736f6e436f6465223a227276722e76302e72657175697265645f65766964656e63655f756e617661696c61626c65222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+      "flags": [
+        "unavailable-same"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest",
+        "original-projection",
+        "candidate-closure",
+        "evaluate"
+      ],
+      "report": {
+        "evaluationPerformed": true,
+        "reason": "IDENTICAL",
+        "status": "REPRODUCED",
+        "verificationOutcome": "UNVERIFIABLE",
+        "verificationReason": "rvr.v0.required_evidence_unavailable"
+      },
+      "reportSha256": "f371145d24cb5d9c1cb7ab88292e907e9d31c9f6a59f367cb620a1ab965e8b77",
+      "resultSha256": "7783903eeffeb867b67412894a54dddc8cec6979ef7ecf95d228f7abec2e3dd1"
+    },
+    "present-with-transport-lf": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTICAL",
+            "status": "REPRODUCED",
+            "verificationOutcome": "VERIFIED",
+            "verificationReason": "rvr.v0.digest_match"
+          },
+          "reportSha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+          "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+          "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure",
+            "evaluate"
+          ],
+          "report": {
+            "evaluationPerformed": true,
+            "reason": "IDENTICAL",
+            "status": "REPRODUCED",
+            "verificationOutcome": "VERIFIED",
+            "verificationReason": "rvr.v0.digest_match"
+          },
+          "reportSha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+          "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a747275652c22726561736f6e223a224944454e544943414c222c22737461747573223a22524550524f4455434544222c22766572696669636174696f6e4f7574636f6d65223a225645524946494544222c22766572696669636174696f6e526561736f6e223a227276722e76302e6469676573745f6d61746368227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":true,\"reason\":\"IDENTICAL\",\"status\":\"REPRODUCED\",\"verificationOutcome\":\"VERIFIED\",\"verificationReason\":\"rvr.v0.digest_match\"}",
+      "canonicalResultHex": "7b226576616c756174696f6e223a7b2265766964656e63654d656d626572223a226172746966616374222c226578706563746564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f62736572766564446967657374223a2262613738313662663866303163666561343134313430646535646165323232336230303336316133393631373761396362343130666636316632303031356164222c226f7065726174696f6e223a225348413235365f455155414c53227d2c226f7574636f6d65223a225645524946494544222c22726561736f6e436f6465223a227276722e76302e6469676573745f6d61746368222c22736368656d61223a227276722e63616e6f6e6963616c2d726573756c742e7630227d",
+      "flags": [
+        "original-transport-lf"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest",
+        "original-projection",
+        "candidate-closure",
+        "evaluate"
+      ],
+      "report": {
+        "evaluationPerformed": true,
+        "reason": "IDENTICAL",
+        "status": "REPRODUCED",
+        "verificationOutcome": "VERIFIED",
+        "verificationReason": "rvr.v0.digest_match"
+      },
+      "reportSha256": "fcc8d83ef59f05b052363a19bdbef645ed8d348f499e0f2c4145fedae32dd063",
+      "resultSha256": "8014663e07aad220c4ed010f494f82f8a2bac5fd217b491fc4e63d405517d8b4"
+    },
+    "restored-plus-wrong-payload": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a225041594c4f41445f4944454e544954595f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"PAYLOAD_IDENTITY_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "PAYLOAD_IDENTITY_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "8ae447fd6a0ae3363de1c77c2642a317dd2892559162c1b566be27eb1ec15252",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a225041594c4f41445f4944454e544954595f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"PAYLOAD_IDENTITY_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection",
+            "candidate-closure"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "PAYLOAD_IDENTITY_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "8ae447fd6a0ae3363de1c77c2642a317dd2892559162c1b566be27eb1ec15252",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a225041594c4f41445f4944454e544954595f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"PAYLOAD_IDENTITY_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "wrong-payload"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest",
+        "original-projection",
+        "candidate-closure"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "PAYLOAD_IDENTITY_MISMATCH",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "8ae447fd6a0ae3363de1c77c2642a317dd2892559162c1b566be27eb1ec15252",
+      "resultSha256": null
+    },
+    "supplied-projection-plus-wrong-payload": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_PROJECTION_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest",
+            "original-projection"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_PROJECTION_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f50524f4a454354494f4e5f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_PROJECTION_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "projection",
+        "wrong-payload"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest",
+        "original-projection"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_PROJECTION_MISMATCH",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "b53a854ad11051dda17551f1f29ba082c66a1f17c989bdc4ec0fb93d447fc15d",
+      "resultSha256": null
+    },
+    "unsupported-dialect-before-supplied-null": {
+      "alternatives": {
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22554e535550504f525445445f4449414c454354222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"UNSUPPORTED_DIALECT\",\"status\":\"CANNOT_RECOMPUTE\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "UNSUPPORTED_DIALECT",
+            "status": "CANNOT_RECOMPUTE"
+          },
+          "reportSha256": "ae29dc23c179190662c49a8d8333973beea9e87c7c14bbf986c98bead85bbd3e",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a22554e535550504f525445445f4449414c454354222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"UNSUPPORTED_DIALECT\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "unknown-dialect",
+        "json-null"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "UNSUPPORTED_DIALECT",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "ae29dc23c179190662c49a8d8333973beea9e87c7c14bbf986c98bead85bbd3e",
+      "resultSha256": null
+    },
+    "valid-shape-mismatched-digest": {
+      "alternatives": {
+        "skip-original-validation": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f4449474553545f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "12895b91782e2206c01ccd16a6c70bfbbfc78c5d059798f7cb982af8ab7c0844",
+          "resultSha256": null
+        },
+        "step3-end": {
+          "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f4449474553545f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+          "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+          "canonicalResultHex": null,
+          "normativeTrace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "original-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape",
+            "original-digest"
+          ],
+          "report": {
+            "evaluationPerformed": false,
+            "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+            "status": "GATE_REJECTED"
+          },
+          "reportSha256": "12895b91782e2206c01ccd16a6c70bfbbfc78c5d059798f7cb982af8ab7c0844",
+          "resultSha256": null
+        }
+      },
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f524553554c545f4449474553545f4d49534d41544348222c22737461747573223a22474154455f52454a4543544544227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"ORIGINAL_RESULT_DIGEST_MISMATCH\",\"status\":\"GATE_REJECTED\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "original-digest"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability",
+        "required-capability",
+        "profile-constraints",
+        "original-availability",
+        "original-shape",
+        "original-digest"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "ORIGINAL_RESULT_DIGEST_MISMATCH",
+        "status": "GATE_REJECTED"
+      },
+      "reportSha256": "12895b91782e2206c01ccd16a6c70bfbbfc78c5d059798f7cb982af8ab7c0844",
+      "resultSha256": null
+    },
+    "withheld-present-before-supplied-contradiction": {
+      "alternatives": {},
+      "canonicalReportHex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a2250524553454e545f5041594c4f41445f554e415641494c41424c45222c22737461747573223a2243414e4e4f545f5245434f4d50555445227d",
+      "canonicalReportUtf8": "{\"evaluationPerformed\":false,\"reason\":\"PRESENT_PAYLOAD_UNAVAILABLE\",\"status\":\"CANNOT_RECOMPUTE\"}",
+      "canonicalResultHex": null,
+      "flags": [
+        "missing-payload",
+        "projection"
+      ],
+      "normativeTrace": [
+        "receipt",
+        "bootstrap",
+        "profile-shape",
+        "profile-identity",
+        "dependency-pins",
+        "payload-availability"
+      ],
+      "report": {
+        "evaluationPerformed": false,
+        "reason": "PRESENT_PAYLOAD_UNAVAILABLE",
+        "status": "CANNOT_RECOMPUTE"
+      },
+      "reportSha256": "861ea39e6f463fe79aca73ab60bff7b03ea39eaa00f2b1fd906f0921023f2584",
+      "resultSha256": null
+    }
+  },
+  "compatibilityWithV2": {
+    "python-normal": {
+      "after": {
+        "exit": 0,
+        "normalizedSha256": "3aaf376592b44c0bebdbb5123b9c36e4bdda737257d7accab9e6a6faa038b157"
+      },
+      "before": {
+        "exit": 0,
+        "normalizedSha256": "9ab398d3cb2819ce5d2dd7028e349090614b40a74fe2c0b271b08be345953c75"
+      },
+      "controls": 53,
+      "differences": []
+    },
+    "python-optimized": {
+      "after": {
+        "exit": 0,
+        "normalizedSha256": "3aaf376592b44c0bebdbb5123b9c36e4bdda737257d7accab9e6a6faa038b157"
+      },
+      "before": {
+        "exit": 0,
+        "normalizedSha256": "9ab398d3cb2819ce5d2dd7028e349090614b40a74fe2c0b271b08be345953c75"
+      },
+      "controls": 53,
+      "differences": []
+    },
+    "python-repeat": {
+      "after": {
+        "exit": 0,
+        "normalizedSha256": "3aaf376592b44c0bebdbb5123b9c36e4bdda737257d7accab9e6a6faa038b157"
+      },
+      "before": {
+        "exit": 0,
+        "normalizedSha256": "9ab398d3cb2819ce5d2dd7028e349090614b40a74fe2c0b271b08be345953c75"
+      },
+      "controls": 53,
+      "differences": []
+    },
+    "typescript-normal": {
+      "after": {
+        "exit": 0,
+        "normalizedSha256": "3aaf376592b44c0bebdbb5123b9c36e4bdda737257d7accab9e6a6faa038b157"
+      },
+      "before": {
+        "exit": 0,
+        "normalizedSha256": "9ab398d3cb2819ce5d2dd7028e349090614b40a74fe2c0b271b08be345953c75"
+      },
+      "controls": 53,
+      "differences": []
+    },
+    "typescript-repeat": {
+      "after": {
+        "exit": 0,
+        "normalizedSha256": "3aaf376592b44c0bebdbb5123b9c36e4bdda737257d7accab9e6a6faa038b157"
+      },
+      "before": {
+        "exit": 0,
+        "normalizedSha256": "9ab398d3cb2819ce5d2dd7028e349090614b40a74fe2c0b271b08be345953c75"
+      },
+      "controls": 53,
+      "differences": []
+    }
+  },
+  "observed": {
+    "skip-original-validation": {
+      "python-normal": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "098c0dcebf42142c82d4bdd3476fc6e1307fb13b822279f2e98494db14ffd32b"
+      },
+      "python-optimized": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "098c0dcebf42142c82d4bdd3476fc6e1307fb13b822279f2e98494db14ffd32b"
+      },
+      "python-repeat": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "098c0dcebf42142c82d4bdd3476fc6e1307fb13b822279f2e98494db14ffd32b"
+      },
+      "typescript-normal": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "098c0dcebf42142c82d4bdd3476fc6e1307fb13b822279f2e98494db14ffd32b"
+      },
+      "typescript-repeat": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "098c0dcebf42142c82d4bdd3476fc6e1307fb13b822279f2e98494db14ffd32b"
+      }
+    },
+    "step3-end": {
+      "python-normal": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "86274cd1437b5bd6b55791ad2e15e70a387b0eb128549225405cbf7d54fc8928"
+      },
+      "python-optimized": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "86274cd1437b5bd6b55791ad2e15e70a387b0eb128549225405cbf7d54fc8928"
+      },
+      "python-repeat": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "86274cd1437b5bd6b55791ad2e15e70a387b0eb128549225405cbf7d54fc8928"
+      },
+      "typescript-normal": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "86274cd1437b5bd6b55791ad2e15e70a387b0eb128549225405cbf7d54fc8928"
+      },
+      "typescript-repeat": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "86274cd1437b5bd6b55791ad2e15e70a387b0eb128549225405cbf7d54fc8928"
+      }
+    },
+    "step4-before-original": {
+      "python-normal": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "08a8d2992f1f4efdd756723bf0db0791c5a33732a4b1431d0c7b12aba5797724"
+      },
+      "python-optimized": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "08a8d2992f1f4efdd756723bf0db0791c5a33732a4b1431d0c7b12aba5797724"
+      },
+      "python-repeat": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "08a8d2992f1f4efdd756723bf0db0791c5a33732a4b1431d0c7b12aba5797724"
+      },
+      "typescript-normal": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "08a8d2992f1f4efdd756723bf0db0791c5a33732a4b1431d0c7b12aba5797724"
+      },
+      "typescript-repeat": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "08a8d2992f1f4efdd756723bf0db0791c5a33732a4b1431d0c7b12aba5797724"
+      }
+    },
+    "step4-gate-on-absence": {
+      "python-normal": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "c388352331bb3530ca0a67f861d72679aa2b727774f41dd620d59ebfbff8ec4e"
+      },
+      "python-optimized": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "c388352331bb3530ca0a67f861d72679aa2b727774f41dd620d59ebfbff8ec4e"
+      },
+      "python-repeat": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "c388352331bb3530ca0a67f861d72679aa2b727774f41dd620d59ebfbff8ec4e"
+      },
+      "typescript-normal": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "c388352331bb3530ca0a67f861d72679aa2b727774f41dd620d59ebfbff8ec4e"
+      },
+      "typescript-repeat": {
+        "differences": [],
+        "exit": 0,
+        "matches": 41,
+        "normalizedSha256": "c388352331bb3530ca0a67f861d72679aa2b727774f41dd620d59ebfbff8ec4e"
+      }
+    }
+  },
+  "v2UnspecifiedInputProbes": {
+    "py:absent-slot": {
+      "observation": null,
+      "run": {
+        "exit": 1,
+        "stderr": "Traceback (most recent call last):\n  File \"legacy.py\", line 232, in <module>\n    main()\n  File \"legacy.py\", line 228, in main\n    print(json.dumps({case[\"id\"]: execute(case) for case in cases}, separators=(\",\", \":\")))\n                                  ^^^^^^^^^^^^^\n  File \"legacy.py\", line 165, in execute\n    original = parse(raw(case[\"original_hex\"]))\n               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"legacy.py\", line 33, in parse\n    if identity and data.startswith(b\"/xef/xbb/xbf\"):\n                    ^^^^^^^^^^^^^^^\nAttributeError: 'NoneType' object has no attribute 'startswith'\n",
+        "stdout": ""
+      }
+    },
+    "py:omitted-slot": {
+      "observation": null,
+      "run": {
+        "exit": 1,
+        "stderr": "Traceback (most recent call last):\n  File \"legacy.py\", line 232, in <module>\n    main()\n  File \"legacy.py\", line 228, in main\n    print(json.dumps({case[\"id\"]: execute(case) for case in cases}, separators=(\",\", \":\")))\n                                  ^^^^^^^^^^^^^\n  File \"legacy.py\", line 165, in execute\n    original = parse(raw(case[\"original_hex\"]))\n                         ~~~~^^^^^^^^^^^^^^^^\nKeyError: 'original_hex'\n",
+        "stdout": ""
+      }
+    },
+    "py:present-empty-bytes": {
+      "observation": {
+        "present-empty-bytes": {
+          "report_hex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "result_hex": null,
+          "trace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ]
+        }
+      },
+      "run": {
+        "exit": 0,
+        "normalizedSha256": "ebaa1677fc9e8e506d091b8642e708fd19745b12ee35b421de021ecc17328da0"
+      }
+    },
+    "ts:absent-slot": {
+      "observation": {
+        "absent-slot": {
+          "report_hex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "result_hex": null,
+          "trace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ]
+        }
+      },
+      "run": {
+        "exit": 0,
+        "normalizedSha256": "2a6bce0ee660b544fc8a4f2e85bb4d9f1bbef5192bf5c812460f1635abc4a4f1"
+      }
+    },
+    "ts:omitted-slot": {
+      "observation": {
+        "omitted-slot": {
+          "report_hex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "result_hex": null,
+          "trace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ]
+        }
+      },
+      "run": {
+        "exit": 0,
+        "normalizedSha256": "a2cfb249b099eed9be9f545b4511dc5d51912eb623a26f5b5fb5dab03ee9db80"
+      }
+    },
+    "ts:present-empty-bytes": {
+      "observation": {
+        "present-empty-bytes": {
+          "report_hex": "7b226576616c756174696f6e506572666f726d6564223a66616c73652c22726561736f6e223a224f524947494e414c5f534348454d415f494e56414c4944222c22737461747573223a22474154455f52454a4543544544227d",
+          "result_hex": null,
+          "trace": [
+            "receipt",
+            "bootstrap",
+            "profile-shape",
+            "profile-identity",
+            "dependency-pins",
+            "payload-availability",
+            "required-capability",
+            "profile-constraints",
+            "original-shape"
+          ]
+        }
+      },
+      "run": {
+        "exit": 0,
+        "normalizedSha256": "ebaa1677fc9e8e506d091b8642e708fd19745b12ee35b421de021ecc17328da0"
+      }
+    }
+  }
+}

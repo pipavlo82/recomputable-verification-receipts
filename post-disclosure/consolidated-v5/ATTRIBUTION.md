@@ -1,0 +1,8 @@
+# ERC-8404 V5 attribution
+
+- **Toshikatsu Oga (THEHORIZONS INC)** supplied independent ERC-8404 reviews, a V4 reader and URI identity evidence. His work sharpened the distinction between resource applicability, resource identity, and dialect binding. The public compatibility report records only the authorized aggregate comparison across the 17 vectors. The reader, fixture corpus, correspondence and case-level observations remain restricted.
+- **Federico (@babyblueviper1)** identified the absent-original case and reviewed the boundary around early digest diagnostics. V5 preserves those historical contributions. [Absent-original review](https://github.com/pipavlo82/recomputable-verification-receipts/pull/17#issuecomment-7414661206) · [Early-check review](https://github.com/pipavlo82/recomputable-verification-receipts/pull/17#issuecomment-7395653288)
+- **CryptoGeekPT** contributed the negative precedence comparisons, original-result availability issue and terminal-LF analysis. V5 preserves their provenance and the V3 attribution correction. [Issue #14](https://github.com/pipavlo82/recomputable-verification-receipts/issues/14) · [V3 review](https://github.com/pipavlo82/recomputable-verification-receipts/pull/17#issuecomment-7409978536)
+- **Pavlo Tvardovskyi with Codex assistance** authored the local V5 synthesis, independently specified synthetic corpus, bounded lab implementations and publication tooling. RFC 3986 reference-resolution examples are attributed in the corpus to the RFC Editor publication. [RFC 3986 `5.4](https://www.rfc-editor.org/rfc/rfc3986.html#section-5.4)
+
+These credits describe inputs and contributions. Independent approval and full implementation conformance remain open.

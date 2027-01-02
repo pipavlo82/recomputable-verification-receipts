@@ -1,0 +1,12 @@
+{
+  "candidateSha256": "56276bd522a0672daf7e1b938e70c6ae4fda5ee42f6ae091d28ccedee7ff59ee",
+  "format": "erc8404-rvr-v5-public-1",
+  "frozenV4Commit": "20227d884145cae1547898bcf2c10de6406bec4f",
+  "questionCount": 331,
+  "sourceRFC3986Sha256": "3102dae4b68cebe40337730312fcb612297b8928547267e8b3d1ee6002b2d683",
+  "sourceSha256": {
+    "EXPECTED.json": "a451fe79a445d036ea325d440929541eab817de32d76a642cdfea3f51639b175",
+    "INPUTS.json": "ef5c47be36ae2d60380c8aa4d2da8833077b0f4765311c36df01bbcfbd0acbd0",
+    "NEGATIVE_REPORTS.json": "1eb1d648e12ce6ae83eebc7e797a96bfb5da26a6e3970ea200656ea8d4943787"
+  }
+}
