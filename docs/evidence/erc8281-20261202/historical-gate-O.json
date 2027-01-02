@@ -1,0 +1,168 @@
+﻿{
+  "cases": {
+    "CANNOT_RECOMPUTE": {
+      "evaluationPerformed": false,
+      "reasonCode": "rvr.recompute.committed_snapshot_unavailable",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "CLOSED_PROJECTION_EXTENSION_REJECTED": {
+      "gateStatus": "REJECTED",
+      "reasonCode": "rvr.gate.schema_invalid"
+    },
+    "DIVERGED": {
+      "canonicalResult": {
+        "evaluation": {
+          "blockHash": "0x31147401e22d1747af6e1411cf8837a12f27a08d6397e363cd93230059557c3d",
+          "blockNumber": "352800417",
+          "chainId": "42161",
+          "committer": "0xc0aa17de0000000000000000000000000000beef",
+          "emittingContract": "0x0c0117ac70000000000000000000000000000001",
+          "envelopeDigest": "9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+          "hashFunction": "sha2-256",
+          "observationDigest": "ba13a16f8532cc9c1a94df0179cd3859bf12b9841eaf28f2e803b44c9294d361",
+          "onChainDigest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+          "procedure": "ERC8281_RECOMPUTE_COMPARE_CONFIRM_INCLUSION",
+          "receiptLogPosition": "0",
+          "receiptSnapshotDigest": "d24f0205dc33c88108f1fa0caaf2d45c286298f72083fd4545cd5fe28ef7776d",
+          "snapshotAssurance": "COMMITTED_RECEIPT_SNAPSHOT",
+          "transactionHash": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854"
+        },
+        "outcome": "REFUTED",
+        "proposition": "rvr.erc8281.v0.observation_commitment_at_committed_receipt_snapshot",
+        "reasonCode": "rvr.erc8281.v0.observation_digest_mismatch",
+        "schema": "rvr.canonical-result.erc8281-committed-receipt-snapshot.v0"
+      },
+      "evaluationPerformed": true,
+      "reasonCode": "rvr.recompute.canonical_result_diverged",
+      "recomputationStatus": "DIVERGED",
+      "verificationOutcome": "REFUTED",
+      "verificationReasonCode": "rvr.erc8281.v0.observation_digest_mismatch"
+    },
+    "HIDDEN_STATE_NEGATIVE_CONTROL": {
+      "evaluationPerformed": false,
+      "gateStatus": "REJECTED",
+      "reasonCode": "rvr.gate.evidence_closure_incomplete"
+    },
+    "IGNORED_EXTENSION_PROJECTION_IDENTITY": {
+      "sameClaimDigest": true,
+      "sameProjection": true
+    },
+    "INVALID_EIP55_NEGATIVE_CONTROL": {
+      "gateStatus": "REJECTED",
+      "reasonCode": "rvr.gate.schema_invalid"
+    },
+    "NORMATIVE_DEPENDENCY_CANNOT_RECOMPUTE": {
+      "evaluationPerformed": false,
+      "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "PRESENT_OBSERVATION_UNRESOLVED": {
+      "evaluationPerformed": false,
+      "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+      "recomputationStatus": "CANNOT_RECOMPUTE"
+    },
+    "PROJECTION_NEGATIVE_CONTROL": {
+      "gateStatus": "REJECTED",
+      "reasonCode": "rvr.gate.result_projection_mismatch"
+    },
+    "REPRODUCED": {
+      "canonicalResult": {
+        "evaluation": {
+          "blockHash": "0x31147401e22d1747af6e1411cf8837a12f27a08d6397e363cd93230059557c3d",
+          "blockNumber": "352800417",
+          "chainId": "42161",
+          "committer": "0xc0aa17de0000000000000000000000000000beef",
+          "emittingContract": "0x0c0117ac70000000000000000000000000000001",
+          "envelopeDigest": "9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+          "hashFunction": "sha2-256",
+          "observationDigest": "9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+          "onChainDigest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+          "procedure": "ERC8281_RECOMPUTE_COMPARE_CONFIRM_INCLUSION",
+          "receiptLogPosition": "0",
+          "receiptSnapshotDigest": "d24f0205dc33c88108f1fa0caaf2d45c286298f72083fd4545cd5fe28ef7776d",
+          "snapshotAssurance": "COMMITTED_RECEIPT_SNAPSHOT",
+          "transactionHash": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854"
+        },
+        "outcome": "VERIFIED",
+        "proposition": "rvr.erc8281.v0.observation_commitment_at_committed_receipt_snapshot",
+        "reasonCode": "rvr.erc8281.v0.commitment_verified",
+        "schema": "rvr.canonical-result.erc8281-committed-receipt-snapshot.v0"
+      },
+      "evaluationPerformed": true,
+      "reasonCode": "rvr.recompute.identical",
+      "recomputationStatus": "REPRODUCED",
+      "verificationOutcome": "VERIFIED",
+      "verificationReasonCode": "rvr.erc8281.v0.commitment_verified"
+    },
+    "TAMPERED_PROFILE_CONSTRAINTS_PIN": {
+      "constraintsApplied": false,
+      "gateStatus": "REJECTED",
+      "reasonCode": "rvr.gate.identity_mismatch"
+    },
+    "UNVERIFIABLE_REPRODUCED": {
+      "canonicalResult": {
+        "evaluation": {
+          "blockHash": "0x31147401e22d1747af6e1411cf8837a12f27a08d6397e363cd93230059557c3d",
+          "blockNumber": "352800417",
+          "chainId": "42161",
+          "committer": "0xc0aa17de0000000000000000000000000000beef",
+          "emittingContract": "0x0c0117ac70000000000000000000000000000001",
+          "envelopeDigest": "9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+          "hashFunction": "sha2-256",
+          "observationDigest": null,
+          "onChainDigest": "0x9f7f3830e030fd0c326a1f4e231c65b97583f06f264dfae60d02a6f8b775445d",
+          "procedure": "ERC8281_RECOMPUTE_COMPARE_CONFIRM_INCLUSION",
+          "receiptLogPosition": "0",
+          "receiptSnapshotDigest": "d24f0205dc33c88108f1fa0caaf2d45c286298f72083fd4545cd5fe28ef7776d",
+          "snapshotAssurance": "COMMITTED_RECEIPT_SNAPSHOT",
+          "transactionHash": "0x2ad1a7bbf87df18e6fc0c190aa6fa5639cdef2bdc94a3765f7c2e789ea877854"
+        },
+        "outcome": "UNVERIFIABLE",
+        "proposition": "rvr.erc8281.v0.observation_commitment_at_committed_receipt_snapshot",
+        "reasonCode": "rvr.erc8281.v0.required_observation_unavailable",
+        "schema": "rvr.canonical-result.erc8281-committed-receipt-snapshot.v0"
+      },
+      "evaluationPerformed": true,
+      "reasonCode": "rvr.recompute.identical",
+      "recomputationStatus": "REPRODUCED",
+      "verificationOutcome": "UNVERIFIABLE",
+      "verificationReasonCode": "rvr.erc8281.v0.required_observation_unavailable"
+    }
+  },
+  "gate": "RVR_ERC8281_COMMITTED_RECEIPT_SNAPSHOT_PASS",
+  "hashFunctionCases": {
+    "passed": 3,
+    "total": 3
+  },
+  "packageDigest": "dadc31725fa9f5a5cfb3e20c6849b4043e78d29b30bd7a016aca9184cb8588ba",
+  "packageMembers": 12,
+  "profileId": "rvr-erc8281-committed-receipt-snapshot-v0",
+  "semanticFailures": {
+    "passed": 12,
+    "results": {
+      "block-hash-mismatch": "rvr.erc8281.v0.block_hash_mismatch",
+      "block-number-mismatch": "rvr.erc8281.v0.block_number_mismatch",
+      "chain-id-mismatch": "rvr.erc8281.v0.chain_id_mismatch",
+      "committer-mismatch": "rvr.erc8281.v0.committer_mismatch",
+      "contract-mismatch": "rvr.erc8281.v0.contract_mismatch",
+      "log-position-out-of-range": "rvr.erc8281.v0.log_position_out_of_range",
+      "observation-digest-mismatch": "rvr.erc8281.v0.observation_digest_mismatch",
+      "onchain-digest-mismatch": "rvr.erc8281.v0.onchain_digest_mismatch",
+      "receipt-reverted": "rvr.erc8281.v0.receipt_reverted",
+      "topic-count-invalid": "rvr.erc8281.v0.topic_count_invalid",
+      "topic0-mismatch": "rvr.erc8281.v0.topic0_mismatch",
+      "transaction-hash-mismatch": "rvr.erc8281.v0.transaction_hash_mismatch"
+    },
+    "total": 12
+  },
+  "snapshotAssurance": "COMMITTED_RECEIPT_SNAPSHOT",
+  "upstream": {
+    "repository": "damonzwicker/ERCs",
+    "revision": "552350e0fb59d5a929f8470b6db6141ec9d244b8",
+    "specificationPath": "ERCS/erc-8281.md",
+    "specificationSha256": "8036fb5e232f4f01591d58efd920defd696211b7a5f91d425d672a75890f7bb4",
+    "vectorPath": "assets/erc-8281/test-vectors.json",
+    "vectorSha256": "ab50fa0dfbad2966ac998b78d34cdab05e110870ee98f3a9bbe6c944e75da31f"
+  },
+  "verificationProfileDigest": "cb7cc9ab4e544a56c0272a260990152f4af4060f2977a8550ecc3e6f14e5de6a"
+}

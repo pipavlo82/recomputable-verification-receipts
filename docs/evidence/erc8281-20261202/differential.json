@@ -1,0 +1,464 @@
+[
+  {
+    "id": "01",
+    "expected": "pass",
+    "expected_reason": null,
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "VERIFIED",
+      "rvr.erc8281.v0.commitment_verified; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "02",
+    "expected": "pass",
+    "expected_reason": null,
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "VERIFIED",
+      "rvr.erc8281.v0.commitment_verified; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "03",
+    "expected": "pass",
+    "expected_reason": null,
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "VERIFIED",
+      "rvr.erc8281.v0.commitment_verified; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "03b",
+    "expected": "reject",
+    "expected_reason": "digest_mismatch",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.observation_digest_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "04",
+    "expected": "reject",
+    "expected_reason": "digest_mismatch",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.observation_digest_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "05",
+    "expected": "reject",
+    "expected_reason": "onchain_digest_mismatch",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.onchain_digest_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "06",
+    "expected": "reject",
+    "expected_reason": "committer_mismatch",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.committer_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "07",
+    "expected": "reject",
+    "expected_reason": "block_number_mismatch",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.block_number_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "08",
+    "expected": "reject",
+    "expected_reason": "hash_function_not_allowed",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $.hash_function: value not in enum"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "09",
+    "expected": "reject",
+    "expected_reason": "receipt_reverted",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.receipt_reverted; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "10",
+    "expected": "reject",
+    "expected_reason": "log_position_out_of_range",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.log_position_out_of_range; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "11",
+    "expected": "reject",
+    "expected_reason": "contract_mismatch",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.contract_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "12",
+    "expected": "reject",
+    "expected_reason": "block_hash_mismatch",
+    "raw": [
+      "REFUTED",
+      "rvr.erc8281.v0.block_hash_mismatch; REPRODUCED"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.block_hash_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": true
+  },
+  {
+    "id": "13",
+    "expected": "reject",
+    "expected_reason": "eip55_checksum_invalid",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: contract or committer has an invalid EIP-55 checksum"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "14",
+    "expected": "constants",
+    "expected_reason": null,
+    "raw": [
+      "CONSTANTS_MATCH",
+      ""
+    ],
+    "snapshot_projection": [
+      "CONSTANTS_MATCH",
+      ""
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "15",
+    "expected": "pass",
+    "expected_reason": null,
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "VERIFIED",
+      "rvr.erc8281.v0.commitment_verified; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "16",
+    "expected": "reject",
+    "expected_reason": "chain_id_mismatch",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.chain_id_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "17",
+    "expected": "reject",
+    "expected_reason": "topic_count_invalid",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.topic_count_invalid; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "18",
+    "expected": "reject",
+    "expected_reason": "topic0_mismatch",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.topic0_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "19",
+    "expected": "reject",
+    "expected_reason": "topic_count_invalid",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.topic_count_invalid; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "20",
+    "expected": "reject",
+    "expected_reason": "onchain_digest_mismatch",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "REFUTED",
+      "rvr.erc8281.v0.onchain_digest_mismatch; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "21",
+    "expected": "pass",
+    "expected_reason": null,
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "VERIFIED",
+      "rvr.erc8281.v0.commitment_verified; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "22",
+    "expected": "pass",
+    "expected_reason": null,
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "VERIFIED",
+      "rvr.erc8281.v0.commitment_verified; REPRODUCED"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "23",
+    "expected": "reject",
+    "expected_reason": "version_not_supported",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $.version: const mismatch"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "24",
+    "expected": "reject",
+    "expected_reason": "version_not_supported",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $.version: const mismatch"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "25",
+    "expected": "reject",
+    "expected_reason": "digest_format_invalid",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $.digest: pattern mismatch"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "26",
+    "expected": "reject",
+    "expected_reason": "chain_id_format_invalid",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $.chain_id: pattern mismatch"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "27",
+    "expected": "reject",
+    "expected_reason": "tx_hash_format_invalid",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "28",
+    "expected": "reject",
+    "expected_reason": "block_number_format_invalid",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $.block_number: pattern mismatch"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "29",
+    "expected": "reject",
+    "expected_reason": "log_position_format_invalid",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $.receipt_log_position: pattern mismatch"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "30",
+    "expected": "reject",
+    "expected_reason": "block_hash_format_invalid",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $.block_hash: pattern mismatch"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $.block_hash: pattern mismatch"
+    ],
+    "upstream_block_hash_present": true
+  },
+  {
+    "id": "31",
+    "expected": "reject",
+    "expected_reason": "receipt_not_found",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "upstream_block_hash_present": false
+  },
+  {
+    "id": "32",
+    "expected": "reject",
+    "expected_reason": "receipt_status_missing",
+    "raw": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: raw ERC-8281 envelope missing fields: ['block_hash']"
+    ],
+    "snapshot_projection": [
+      "GATE_REJECTED",
+      "rvr.gate.schema_invalid: $: missing status"
+    ],
+    "upstream_block_hash_present": false
+  }
+]
