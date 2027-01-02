@@ -65,7 +65,17 @@ For report comparison, `comparison.py` and `comparison.ts` expose `compare(left,
 
 ## Coverage and limits
 
-The decision suite contains 183 named tests and 720 combinations, covering 884 distinct input packages across 903 executions per implementation. The suite checks the nine combined failures, the three original availability reports, all sixteen paired-control decisions, the three UNAVAILABLE cases, and additional gate, evaluation, policy, comparison and serialization cases. See [the exact examples](https://github.com/ethereum/ERCs/blob/1325d22d77de61030c2a4b7fe26a7b74c286486a/ERCS/erc-8404.md#L708-L765). Each example is instantiated as concrete input. The test driver maps the richer observations back to the illustrative fields. It also checks exact independent expected bytes, the actual invocation counter, dependency reads and cross-runtime issuance.
+The decision suite contains 185 named tests and 720 combinations, covering 886 distinct input packages across 905 executions per implementation. The suite checks the nine combined failures, the three original availability reports, all sixteen paired-control decisions, the three UNAVAILABLE cases, and additional gate, evaluation, policy, comparison and serialization cases. See [the exact examples](https://github.com/ethereum/ERCs/blob/1325d22d77de61030c2a4b7fe26a7b74c286486a/ERCS/erc-8404.md#L708-L765). Each example is instantiated as concrete input. The test driver maps the richer observations back to the illustrative fields. It also checks exact independent expected bytes, the actual invocation counter, dependency reads and cross-runtime issuance.
+
+The [hidden-state control](https://github.com/ethereum/ERCs/blob/1325d22d77de61030c2a4b7fe26a7b74c286486a/ERCS/erc-8404.md#L486) reuses the value from v0. All three requests keep the receipt, supplied original result and evidence bytes fixed.
+
+| Case | Change from `base` | Decision | Evaluator calls |
+| --- | --- | --- | --- |
+| `base` | None. The payload is `alpha`. | `REPRODUCED`, `VERIFIED` | 1 |
+| `hidden` | Supply SHA-256 of `beta` as an uncommitted `expectedDigestOverride` in `candidate.context`. | Step 5, `GATE_REJECTED`, `CLOSURE_INVALID` | 0 |
+| `hidden-declared` | Change only `candidate.claim.expectedDigest` to that same value. | `DIVERGED`, `REFUTED`, `rvr.v0.digest_mismatch` | 1 |
+
+The last row demonstrates why that value matters. Both evaluations observe SHA-256 of `alpha`. Both adapters reject the extra `context` field before evaluation. The original generic context case remains as `hidden-unbound`. These controls exercise the test harness and leave the pinned profile package unchanged.
 
 - The profile adopts the v0 data shapes and the stable reason labels for this proposition. Its own committed specification, schema roots, procedure and identity are distinct.
 - The only installed profile is the one above. The adapters pin the generic bootstrap schema independently of the supplied package. Required files are read relative to an explicit root, cached and authenticated before interpretation. Use an immutable local package during a run.

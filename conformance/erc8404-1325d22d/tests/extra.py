@@ -86,9 +86,20 @@ def core():
                 c.no_original()
             c.meta["failure"] = mode
             yield c.done(phase, F, reason, "ok" if supplied else "skip")
-    for name in ["hidden", "extra", "flag"]:
+    # Use the v0 value in two separate requests. Only the explicit claim is evaluated.
+    override = {"name": "expectedDigestOverride", "value": sha(b"beta"), "commitment": None}
+    c = Case("hidden")
+    c.c["context"] = override
+    yield c.done("5", G, "CLOSURE_INVALID", "ok")
+    c = Case("hidden-declared")
+    c.c["claim"]["expectedDigest"] = override["value"]
+    changed = deepcopy(VECTORS["canonicalResult"])
+    changed["evaluation"]["expectedDigest"] = override["value"]
+    changed.update(outcome="REFUTED", reasonCode="rvr.v0.digest_mismatch")
+    yield c.done("10", D, "IDENTITY_DIVERGED", "ok", changed)
+    for name in ["hidden-unbound", "extra", "flag"]:
         c = Case(name)
-        if name == "hidden":
+        if name == "hidden-unbound":
             c.c["context"] = {"unbound": True}
         elif name == "extra":
             c.c["payloadsBase64"]["shadow"] = "AA=="

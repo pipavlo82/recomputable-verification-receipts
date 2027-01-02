@@ -109,6 +109,33 @@ def check_rows(reports):
     assert reports["base"] == reports["no-optional"] == reports["wrong-optional"]
 
 
+def check_hidden(rows, reports):
+    """Show why the rejected value matters, with no change to the payload."""
+    packets = {name: test for name, test, _ in rows}
+
+    def request(name):
+        packet = packets[name]
+        assert set(packet) == {"request", "files"} and packet["files"] == {}
+        return json.loads(base64.b64decode(packet["request"], validate=True))
+
+    def result(name):
+        raw = json.loads(reports[name])["canonicalResultBase64"]
+        return json.loads(base64.b64decode(raw, validate=True))
+
+    hidden = request("hidden")
+    override = hidden["candidate"].pop("context")
+    assert override == {"name": "expectedDigestOverride", "value": sha(b"beta"), "commitment": None}
+    assert encode(hidden) == encode(request("base")) == encode(ALPHA)
+    hidden["candidate"]["claim"]["expectedDigest"] = override["value"]
+    assert encode(hidden) == encode(request("hidden-declared"))
+
+    before, after = result("base"), result("hidden-declared")
+    assert before["outcome"] == "VERIFIED" and after["outcome"] == "REFUTED"
+    assert after["evaluation"] == {**before["evaluation"], "expectedDigest": override["value"]}
+    assert reports["hidden"] == reports["hidden-unbound"]
+    assert json.loads(reports["hidden"])["observation"]["evaluationPerformed"] is False
+
+
 def run_both(items):
     packet = encode(items)
     out = []
@@ -128,7 +155,7 @@ def exercise():
     listed = [*examples(), *controls(), *extra()]
     grid = list(matrix())
     rows = listed + grid
-    assert len(listed) == 183 and len(grid) == 720
+    assert len(listed) == 185 and len(grid) == 720
     assert len(rows) == len({name for name, _, _ in rows})
     answers = run_both([test for _, test, _ in rows])
     evidence = {}
@@ -143,6 +170,7 @@ def exercise():
         evidence[name] = {"inputSha256":sha(encode(test)), "reportSha256":sha(actual),
                           "calls":output["called"], "read":output["read"], "report":json.loads(actual)}
     check_rows(reports)
+    check_hidden(listed, reports)
     codecs = list(codec_cases())
     comparisons = list(comparison_cases(reports, evidence))
     results = run_both([{"codec":b64(raw)} for _,raw,_ in codecs] + [c for _,c,_ in comparisons])
