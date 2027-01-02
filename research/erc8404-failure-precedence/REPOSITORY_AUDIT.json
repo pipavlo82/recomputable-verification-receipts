@@ -1,0 +1,76 @@
+{
+  "authors": [
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Vijaygopal B <balasavijaytheking@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>",
+    "Pavlo Tvardovskyi <shtomko@gmail.com>"
+  ],
+  "author_counts": {
+    "Pavlo Tvardovskyi <shtomko@gmail.com>": 24,
+    "Vijaygopal B <balasavijaytheking@gmail.com>": 1
+  },
+  "hardening_commit": "commit 48cb0692716afc18a81c0128e330f3e88f610f48\nAuthor:     Pavlo Tvardovskyi <shtomko@gmail.com>\nAuthorDate: Sun Aug 30 17:33:58 2026 -0400\nCommit:     Pavlo Tvardovskyi <shtomko@gmail.com>\nCommitDate: Sun Aug 30 17:33:58 2026 -0400\n\n    fix: harden post-RC2 recomputation boundaries\n\n conformance/rvr-v0/README.md                 |  10 +-\n conformance/rvr-v0/adapter.py                | 152 +++++++++++++++++++++++++--\n conformance/rvr-v0/adapter.ts                | 122 +++++++++++++++++++--\n conformance/rvr-v0/expected.json             |  21 ++++\n conformance/rvr-v0/manifest.json             |  16 +--\n conformance/rvr-v0/vectors.json              |  25 +++++\n conformance/rvr-v0/verification-profile.json |  12 ++-\n 7 files changed, 327 insertions(+), 31 deletions(-)\n",
+  "full_receipt_or_schema_key_objects": [
+    {
+      "path": "conformance/rvr-v0/rvr.schema.json",
+      "pointer": "$/properties",
+      "exact_six": true
+    },
+    {
+      "path": "profiles/erc8281-committed-receipt-snapshot-v0/rvr.schema.json",
+      "pointer": "$/properties",
+      "exact_six": true
+    },
+    {
+      "path": "profiles/invinoveritas-signed-verdict-v0/rvr.schema.json",
+      "pointer": "$/properties",
+      "exact_six": true
+    },
+    {
+      "path": "profiles/invinoveritas-signed-verdict-v1/rvr.schema.json",
+      "pointer": "$/properties",
+      "exact_six": true
+    },
+    {
+      "path": "profiles/judge-protocol-rvr-v0/rvr.schema.json",
+      "pointer": "$/properties",
+      "exact_six": true
+    }
+  ],
+  "published_profile_digest_literal_mentions": [],
+  "base_cases": {
+    "reproduced": [
+      {
+        "id": "subject",
+        "status": "PRESENT"
+      }
+    ],
+    "unverifiableReproduced": [
+      {
+        "id": "subject",
+        "status": "UNAVAILABLE"
+      }
+    ]
+  }
+}

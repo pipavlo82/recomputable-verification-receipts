@@ -1,0 +1,218 @@
+{
+  "pr11": {
+    "archive_sha256": "b6c6ce8f07ed64f8d3b9e3acbc9b9482238a593c616365c56a009a59f24990a5",
+    "rows": [
+      {
+        "id": "control",
+        "receipt": {
+          "claimDigest": "e8858511b804cc649de9cfc2f1521aefb3d5282596666f94bc0e1237412b04d1",
+          "evidenceSetDigest": "4ab815fb7385aa3ca00beae2fd1741ac3b67ba277591e7783e3275b1e4dc7146",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "d53f4fe3a2e22bb2e38dc9d34e680b7243646b953bfdb60c03dc8b0124187538",
+          "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+        },
+        "status": "VERIFIED"
+      },
+      {
+        "id": "document-lf",
+        "receipt": {
+          "claimDigest": "e8858511b804cc649de9cfc2f1521aefb3d5282596666f94bc0e1237412b04d1",
+          "evidenceSetDigest": "4ab815fb7385aa3ca00beae2fd1741ac3b67ba277591e7783e3275b1e4dc7146",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "d53f4fe3a2e22bb2e38dc9d34e680b7243646b953bfdb60c03dc8b0124187538",
+          "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+        },
+        "status": "VERIFIED"
+      },
+      {
+        "id": "quantity-short",
+        "status": "rvr.gate.schema_invalid"
+      },
+      {
+        "id": "quantity-unicode",
+        "status": "rvr.gate.schema_invalid"
+      },
+      {
+        "id": "digest-short",
+        "status": "rvr.gate.schema_invalid"
+      },
+      {
+        "id": "digest-unicode",
+        "status": "rvr.gate.schema_invalid"
+      }
+    ],
+    "runs": [
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "python-normal"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "python-repeat"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "python-optimized"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "typescript-normal"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "typescript-repeat"
+      }
+    ]
+  },
+  "published": {
+    "archive_sha256": "d009c5685efadf6c21c0fb5a1df81694f89b4b47d4188a8f3883c0b3243ca3ad",
+    "rows": [
+      {
+        "id": "control",
+        "receipt": {
+          "claimDigest": "e8858511b804cc649de9cfc2f1521aefb3d5282596666f94bc0e1237412b04d1",
+          "evidenceSetDigest": "4ab815fb7385aa3ca00beae2fd1741ac3b67ba277591e7783e3275b1e4dc7146",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "d53f4fe3a2e22bb2e38dc9d34e680b7243646b953bfdb60c03dc8b0124187538",
+          "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+        },
+        "status": "VERIFIED"
+      },
+      {
+        "id": "document-lf",
+        "receipt": {
+          "claimDigest": "e8858511b804cc649de9cfc2f1521aefb3d5282596666f94bc0e1237412b04d1",
+          "evidenceSetDigest": "4ab815fb7385aa3ca00beae2fd1741ac3b67ba277591e7783e3275b1e4dc7146",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "d53f4fe3a2e22bb2e38dc9d34e680b7243646b953bfdb60c03dc8b0124187538",
+          "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948"
+        },
+        "status": "VERIFIED"
+      },
+      {
+        "id": "quantity-short",
+        "status": "rvr.gate.schema_invalid"
+      },
+      {
+        "id": "quantity-unicode",
+        "status": "rvr.gate.schema_invalid"
+      },
+      {
+        "id": "digest-short",
+        "status": "rvr.gate.schema_invalid"
+      },
+      {
+        "id": "digest-unicode",
+        "status": "rvr.gate.schema_invalid"
+      }
+    ],
+    "runs": [
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "python-normal"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "python-repeat"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "python-optimized"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "typescript-normal"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "typescript-repeat"
+      }
+    ]
+  },
+  "rc2": {
+    "archive_sha256": "ef91c239c43c30792fddf9dc7373295c1816b2047719587668d3dc370a95a74b",
+    "rows": [
+      {
+        "id": "control",
+        "receipt": {
+          "claimDigest": "e8858511b804cc649de9cfc2f1521aefb3d5282596666f94bc0e1237412b04d1",
+          "evidenceSetDigest": "4ab815fb7385aa3ca00beae2fd1741ac3b67ba277591e7783e3275b1e4dc7146",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "d53f4fe3a2e22bb2e38dc9d34e680b7243646b953bfdb60c03dc8b0124187538",
+          "verificationProfileDigest": "ac16ba13abe00d8b7fac14bf5c35ee3175de3dbd7d70a296be27a094a99ef29c"
+        },
+        "status": "VERIFIED"
+      },
+      {
+        "id": "document-lf",
+        "receipt": {
+          "claimDigest": "e8858511b804cc649de9cfc2f1521aefb3d5282596666f94bc0e1237412b04d1",
+          "evidenceSetDigest": "4ab815fb7385aa3ca00beae2fd1741ac3b67ba277591e7783e3275b1e4dc7146",
+          "outcome": "VERIFIED",
+          "reasonCode": "rvr.v0.digest_match",
+          "resultDigest": "d53f4fe3a2e22bb2e38dc9d34e680b7243646b953bfdb60c03dc8b0124187538",
+          "verificationProfileDigest": "ac16ba13abe00d8b7fac14bf5c35ee3175de3dbd7d70a296be27a094a99ef29c"
+        },
+        "status": "VERIFIED"
+      },
+      {
+        "id": "quantity-short",
+        "status": "rvr.gate.schema_invalid"
+      },
+      {
+        "id": "quantity-unicode",
+        "status": "rvr.gate.schema_invalid"
+      },
+      {
+        "id": "digest-short",
+        "status": "rvr.gate.schema_invalid"
+      },
+      {
+        "id": "digest-unicode",
+        "status": "rvr.gate.schema_invalid"
+      }
+    ],
+    "runs": [
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "python-normal"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "python-repeat"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "python-optimized"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "typescript-normal"
+      },
+      {
+        "cases": 6,
+        "exit": 0,
+        "mode": "typescript-repeat"
+      }
+    ]
+  }
+}

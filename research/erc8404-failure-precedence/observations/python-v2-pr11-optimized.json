@@ -1,0 +1,204 @@
+{
+  "version": "pr11",
+  "rows": [
+    {
+      "id": "positive",
+      "expected": "REPRODUCED",
+      "actual": "REPRODUCED",
+      "result": {
+        "verificationOutcome": "VERIFIED",
+        "verificationReasonCode": "rvr.v0.digest_match",
+        "recomputationStatus": "REPRODUCED",
+        "reasonCode": "rvr.recompute.identical",
+        "evaluationPerformed": true,
+        "canonicalResultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "outcome-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "reason-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "result-digest-only",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.committed_evidence_unavailable",
+        "unavailableEvidenceMemberId": "subject",
+        "evidenceFailureKind": "UNRESOLVED_COMMITTED_PRESENT",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "dependency-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.normative_dependency_unavailable",
+        "dependencyId": "verification-profile-manifest-schema",
+        "dependencyFailureKind": "UNRESOLVED",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "dependency-mismatch",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "CANNOT_RECOMPUTE",
+      "result": {
+        "recomputationStatus": "CANNOT_RECOMPUTE",
+        "reasonCode": "rvr.recompute.normative_dependency_identity_mismatch",
+        "dependencyId": "verification-profile-manifest-schema",
+        "dependencyFailureKind": "IDENTITY_MISMATCH",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "payload-mismatch",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "outcome+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "reason+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "result-digest+payload-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+dependency-missing",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+dependency-mismatch",
+      "expected": "CANNOT_RECOMPUTE",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": false
+    },
+    {
+      "id": "outcome+payload-mismatch",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.result_projection_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "malformed+payload-missing",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.schema_invalid",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    },
+    {
+      "id": "profile+payload-missing",
+      "expected": "GATE_REJECTED",
+      "actual": "GATE_REJECTED",
+      "result": {
+        "reasonCode": "rvr.gate.identity_mismatch",
+        "evaluationPerformed": false
+      },
+      "error": null,
+      "match": true
+    }
+  ],
+  "profileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+  "positive_receipt": {
+    "claimDigest": "f78fe1440441acfecc29e43d807e3a3d4751fab83bb9df56cfbcfa787dcc7ebf",
+    "evidenceSetDigest": "595eb30c62c3a51abf017be75389eca0d3851b8cbe04ffc5535eb216127658db",
+    "verificationProfileDigest": "51f79442e96339ca45e9e6cc0c8232833efbee20e7480df00987dbc97da72948",
+    "outcome": "VERIFIED",
+    "reasonCode": "rvr.v0.digest_match",
+    "resultDigest": "d666e5fd313adff2c87c80b6789c217dd127d47d1b0902cc79107b82de9ddb46"
+  },
+  "source_sha256": "03505efc8ee993f118fad2c71f706870d25de0da61a393a1f18f7b310bded235"
+}
