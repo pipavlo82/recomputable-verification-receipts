@@ -128,7 +128,7 @@ def exercise():
     listed = [*examples(), *controls(), *extra()]
     grid = list(matrix())
     rows = listed + grid
-    assert len(listed) == 183 and len(grid) == 720
+    assert len(listed) == 184 and len(grid) == 720
     assert len(rows) == len({name for name, _, _ in rows})
     answers = run_both([test for _, test, _ in rows])
     evidence = {}

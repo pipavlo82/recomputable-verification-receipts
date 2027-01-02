@@ -5,7 +5,7 @@ import sys
 import tempfile
 from pathlib import Path
 
-from cases import ALPHA, HERE, PKG, PROFILE, SCHEMA, Case, deepcopy, encode, json
+from cases import ALPHA, HERE, PKG, PROFILE, SCHEMA, SPEC, Case, deepcopy, encode, json
 from extra import statement
 
 BUN = shutil.which("bun")
@@ -48,6 +48,25 @@ def check_cli(reports):
             assert py == ts == encode(req), name
             for verifier, producer in zip(CLI, (ts, py)):
                 assert call(verifier + ["--verify", "-", *root_arg], producer, cwd=work) == reports[name]
+
+        def assert_report(raw, name):
+            for cmd in CLI:
+                actual = call(cmd + ["--verify", "-", *root_arg], raw, cwd=work)
+                assert actual == reports[name], (name, cmd[0])
+
+        # GitSerge-crypto's #14 replay keeps the contradictory request fixed across both runs.
+        conflict = deepcopy(ALPHA)
+        conflict["receipt"]["outcome"] = "REFUTED"
+        request = encode(conflict)
+        spec = package / SPEC
+        spec.unlink()
+        assert_report(request, "issue14-spec")
+        shutil.copyfile(PKG / SPEC, spec)
+        assert_report(request, "C4-restored")
+
+        conflict["candidate"]["payloadsBase64"] = {}
+        assert_report(encode(conflict), "issue14")
+
         dependency = package / SCHEMA
         saved = dependency.read_bytes()
         dependency.unlink()
