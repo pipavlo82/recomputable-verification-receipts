@@ -1,0 +1,1 @@
+{"evaluation":{"evidenceMember":"artifact","expectedDigest":"ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad","observedDigest":null,"operation":"SHA256_EQUALS"},"outcome":"UNVERIFIABLE","reasonCode":"rvr.v0.required_evidence_unavailable","schema":"rvr.canonical-result.v0"}
